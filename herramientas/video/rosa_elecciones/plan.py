@@ -86,12 +86,12 @@ P = [
         rotulos=[R(T('mayúscula') - b, 'MAYÚSCULA', 1450, 'negro', 110), R(T('número') - b, 'NÚMERO', 1580, 'negro', 110),
                  R(T('esperanza') - b, 'Y ESPERANZA', 1710, 'rojo', 120)]),
     # «Así que esta noche me acuesto tranquilo. Ha cambiado todo para que yo siga exactamente igual. Pero con ilusión.»
-    esc('es_noche', T('así') - c, rosa('es_noche', capa='es_noche'), cambios=[ch(T('ilusión') - c, 'es_noche_b')]),
-    esc('es_noche', T('exactamente') - c, rosa('es_noche', capa='es_noche'), zoom=1.4, cy=0.42,
+    esc('es_noche', T('así') - c, {'ROSA': {'es_noche': 'es_noche', 'es_noche_b': 'es_noche_b'}}, cambios=[ch(T('ilusión') - c, 'es_noche_b')]),
+    esc('es_noche', T('exactamente') - c, {'ROSA': {'es_noche': 'es_noche', 'es_noche_b': 'es_noche_b'}}, zoom=1.4, cy=0.42,
         cambios=[ch(T('ilusión') - c, 'es_noche_b')]),
 ]
 GOLPES = [(T('más') - c, 1.6, 0.4, 0.45), (T('españa') - c, 1.4, 0.5, 0.3), (T('nunca') - c, 1.35, 0.5, 0.35),
-          (T('detrás') - c, 1.5, 0.45, 0.45), (T('posible') - c, 1.3, 0.5, 0.4), (T('ordenador') - c, 1.4, 0.55, 0.5)]
+          (T('detrás') - c, 1.5, 0.45, 0.45), (T('posible') - c, 1.3, 0.5, 0.4), (T('ordenador') - c, 1.5, 0.5, 0.64)]
 nuevos = []
 for t, z, gx, gy in GOLPES:
     base = [p for p in P if p['t0'] <= t][-1]

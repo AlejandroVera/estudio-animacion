@@ -586,9 +586,9 @@
   {
    "t0": 43.116,
    "fondo": "img/br_contrasena.jpg",
-   "zoom": 1.4,
-   "cx": 0.55,
-   "cy": 0.5,
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.64,
    "bocas": {},
    "habla": true,
    "hablan": {
@@ -694,6 +694,9 @@
     "ROSA": {
      "img/es_noche.jpg": [
       "img/es_noche_boca.png"
+     ],
+     "img/es_noche_b.jpg": [
+      "img/es_noche_b_boca.png"
      ]
     }
    },
@@ -716,6 +719,9 @@
     "ROSA": {
      "img/es_noche.jpg": [
       "img/es_noche_boca.png"
+     ],
+     "img/es_noche_b.jpg": [
+      "img/es_noche_b_boca.png"
      ]
     }
    },
