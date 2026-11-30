@@ -7,12 +7,13 @@ from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
 
 BASES = {n: n for n in ['es_despierta', 'es_arriba', 'es_ventana', 'br_vecino', 'es_emocion', 'br_perro', 'br_panaderia',
-                         'es_oficina', 'es_sueldo', 'br_contrasena', 'es_teclea', 'es_noche']}
+                         'es_oficina', 'es_sueldo', 'br_contrasena', 'es_teclea', 'es_noche', 'es_cocina']}
 VARIANTES = {'es_despierta_b': 'es_despierta', 'es_arriba_b': 'es_arriba', 'es_arriba_c': 'es_arriba', 'es_ventana_b': 'es_ventana',
              'es_ventana_c': 'es_ventana', 'br_vecino_b': 'br_vecino', 'es_emocion_b': 'es_emocion', 'br_perro_b': 'br_perro',
              'br_panaderia_b': 'br_panaderia', 'br_panaderia_c': 'br_panaderia', 'es_oficina_b': 'es_oficina',
-             'es_sueldo_b': 'es_sueldo', 'br_contrasena_b': 'br_contrasena', 'es_teclea_b': 'es_teclea', 'es_noche_b': 'es_noche'}
+             'es_sueldo_b': 'es_sueldo', 'br_contrasena_b': 'br_contrasena', 'es_teclea_b': 'es_teclea', 'es_noche_b': 'es_noche', 'es_cocina_b': 'es_cocina'}
 HASTA_Y = {}
+EROSION = {}   # boca pegada al contorno: casi sin recortar (si no, se corta)
 DESDE_Y = {}   # solo la mano: la IA cambió también el color de los ojos
 DESDE_X = {}   # a la derecha de esto, la base (la IA cambió el color de la silla de Ana)
 # capa de boca: base -> (edición con la boca abierta en crudo/, caja x0 x1 y0 y1 donde buscarla)
@@ -20,7 +21,7 @@ BOCAS = {'es_despierta': ('es_despierta_bk', (0.25, 0.5, 0.35, 0.5)), 'es_arriba
          'es_ventana': ('es_ventana_bk', (0.3, 0.7, 0.2, 0.42)), 'es_ventana_b': ('es_ventana_b_bk', (0.3, 0.7, 0.2, 0.42)),
          'es_ventana_c': ('es_ventana_c_bk', (0.3, 0.7, 0.2, 0.42)), 'es_emocion': ('es_emocion_bk', (0.2, 0.8, 0.2, 0.55)),
          'es_oficina': ('es_oficina_bk', (0.3, 0.75, 0.55, 0.8)), 'es_sueldo': ('es_sueldo_bk', (0.45, 0.8, 0.5, 0.75)),
-         'es_teclea': ('es_teclea_bk', (0.3, 0.75, 0.5, 0.75)), 'es_noche': ('es_noche_bk', (0.3, 0.65, 0.45, 0.65)), 'es_noche_b': ('es_noche_b_bk', (0.2, 0.6, 0.45, 0.65)),
+         'es_teclea': ('es_teclea_bk', (0.3, 0.75, 0.5, 0.75)), 'es_noche': ('es_noche_bk', (0.3, 0.65, 0.45, 0.65)), 'es_cocina': ('es_cocina_bk', (0.25, 0.75, 0.15, 0.45)), 'es_noche_b': ('es_noche_b_bk', (0.2, 0.6, 0.45, 0.65)),
          'br_vecino': ('br_vecino_bk', (0.05, 0.45, 0.3, 0.5)), 'br_perro': ('br_perro_bk', (0.3, 0.7, 0.35, 0.55)),
          'br_panaderia': ('br_panaderia_bk', (0.0, 0.4, 0.45, 0.62)), 'br_contrasena': ('br_contrasena_bk', (0.35, 0.75, 0.55, 0.75))}
 
@@ -134,7 +135,7 @@ for base, (fuente, (x0, x1, y0, y1)) in BOCAS.items():
     lab2, _ = ndi.label(cab)
     k2 = lab2[int(my), int(mx)]
     if k2:
-        m &= ndi.binary_erosion(lab2 == k2, iterations=10)
+        m &= ndi.binary_erosion(lab2 == k2, iterations=EROSION.get(base, 10))
     al = np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(2)))
     out = np.dstack([b.astype('uint8'), al]); out[al == 0, :3] = 0
     Image.fromarray(out, 'RGBA').save(f'img/{base}_boca.png', optimize=True)

@@ -45,3 +45,7 @@ es_ventana_b_bk eb32cf54-592a-4050-b8c5-d6fe4d651bc4
 es_ventana_c_bk b1890034-7c3d-4663-a8ec-968e3949c378
 es_noche_bk 94f29823-f145-45fe-996c-effb82c7fa69
 es_noche_b_bk b3c18645-1bf7-46d8-9a0e-42fbe522570f
+es_cocina 61d277f8-f469-40f6-9047-495a79e03446
+es_cocina_b 929c4550-4c3b-4899-89e5-7702e1e0fa52
+es_cocina_bk 4086a1ac-7c69-4aa2-8ba5-017df69e511e
+es_despierta_bk 9552967d-eacf-4f71-a51f-9195e4b7358d (pequeña)

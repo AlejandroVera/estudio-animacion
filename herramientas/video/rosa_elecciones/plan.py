@@ -52,12 +52,13 @@ P = [
     # «Me he levantado de un salto y he dicho: «¡Arriba, que hay que levantar España!»»
     esc('es_arriba', T('me') - c, rosa('es_arriba', 'es_arriba_b', 'es_arriba_c', capa='es_arriba'),
         cambios=[ch(T('arriba') - c, 'es_arriba_b'), ch(T('levantar') - c, 'es_arriba_c')]),
-    # «Han sido las elecciones y ya se nota el cambio. Lo noto en el aire.»
-    esc('es_ventana', T('han') - c, {'ROSA': {'es_ventana': 'es_ventana', 'es_ventana_b': 'es_ventana_b'}}, zoom=1.15, cy=0.42,
-        alterna=alt(['es_ventana', 'es_ventana_b'], 0.6), rotulos=[R(T('cambio') - b, 'EL CAMBIO', 1650, 'azul', 140)]),
-    # «Abro la ventana y el aire huele igual, pero con otro espíritu.»
-    esc('es_ventana_b', T('abro') - c, {'ROSA': {'es_ventana_b': 'es_ventana_b', 'es_ventana_c': 'es_ventana_c'}},
-        cambios=[ch(T('espíritu') - c, 'es_ventana_c')]),
+    # «Han sido las elecciones y ya se nota el cambio. Lo noto en el aire.»: en la cocina, olfateando como un sabueso
+    esc('es_cocina', T('han') - c, {'ROSA': {'es_cocina': 'es_cocina', 'es_cocina_b': 'es_cocina'}}, zoom=1.3, cy=0.36,
+        cambios=[ch(T('elecciones') - c, 'es_cocina_b'), ch(T('noto') - c, 'es_cocina')],
+        rotulos=[R(T('cambio') - b, 'EL CAMBIO', 1600, 'azul', 140)]),
+    # «Abro la ventana y el aire huele igual, pero con otro espíritu.»: un cambio en cada golpe de la frase
+    esc('es_ventana', T('abro') - c, {'ROSA': {'es_ventana': 'es_ventana', 'es_ventana_b': 'es_ventana_b', 'es_ventana_c': 'es_ventana_c'}},
+        zoom=1.1, cy=0.42, cambios=[ch(T('igual') - c, 'es_ventana_b'), ch(T('espíritu') - c, 'es_ventana_c')]),
     # «Bajo a la calle y me cruzo con el vecino del quinto. Me dice: «Buenos días».»
     esc('br_vecino', T('bajo') - c, rosa('br_vecino'), cambios=[ch(T('buenos') - c, 'br_vecino_b')],
         rotulos=[R(T('quinto') - b, '5.º', 300, 'negro', 150, T('buenos') - 0.05)]),
