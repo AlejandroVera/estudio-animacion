@@ -26,7 +26,7 @@
    ]
   }
  },
- "duracion": 71.57,
+ "duracion": 71.49,
  "planos": [
   {
    "t0": 0,
@@ -222,9 +222,9 @@
   {
    "t0": 10.543,
    "fondo": "img/br_comida_b.jpg",
-   "zoom": 1.5,
-   "cx": 0.62,
-   "cy": 0.42,
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.68,
    "bocas": {},
    "habla": true,
    "hablan": {
@@ -971,7 +971,7 @@
    }
   },
   {
-   "t0": 68.63799999999999,
+   "t0": 68.55799999999999,
    "fondo": "img/br_boda.jpg",
    "zoom": 1.5,
    "cx": 0.62,

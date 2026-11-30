@@ -115,7 +115,7 @@ P = [
 P[1]['t0'] = Tt('que', T('mes')) - c
 
 # GOLPES de zoom en los remates (copian el plano y sus rótulos)
-GOLPES = [(T('adelgazar') - c, 1.5, 0.32, 0.33), (T('prima') - c, 1.6, 0.3, 0.44), (T('rellenita') - c, 1.5, 0.62, 0.42), (T('boca') - c, 1.3, 0.5, 0.36),
+GOLPES = [(T('adelgazar') - c, 1.5, 0.32, 0.33), (T('prima') - c, 1.6, 0.3, 0.44), (T('rellenita') - c, 1.6, 0.5, 0.68), (T('boca') - c, 1.3, 0.5, 0.36),
           (T('abducción') + 0.4, 1.4, 0.5, 0.5), (T('mantenimiento') - c, 1.45, 0.5, 0.32), (T('pajita') - c, 1.5, 0.5, 0.25),
           (T('espere') - c, 1.7, 0.33, 0.42), (T('nariz') - c, 1.6, 0.33, 0.4), (T('enrollar') - c, 1.3, 0.5, 0.4),
           (T('batidos', 1) - c, 1.5, 0.62, 0.22)]

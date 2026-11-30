@@ -22,7 +22,7 @@ HASTA_Y = {}
 DESDE_Y = {'es_cerca_b': 0.43}   # solo la mano: la IA cambió también el color de los ojos
 DESDE_X = {'es_pide2_b': 0.8}   # a la derecha de esto, la base (la IA cambió el color de la silla de Ana)
 # capa de boca: base -> (edición con la boca abierta en crudo/, caja x0 x1 y0 y1 donde buscarla)
-BOCAS = {'es_pide': ('es_pide_bk', (0.55, 0.85, 0.38, 0.52)), 'br_comida': ('br_comida_bk', (0.5, 0.85, 0.36, 0.52)),
+BOCAS = {'es_pide': ('es_pide_bk', (0.55, 0.85, 0.38, 0.52)), 'br_comida': ('br_comida_bk', (0.45, 0.85, 0.55, 0.75)),
          'br_banco': ('br_banco_bk', (0.3, 0.7, 0.15, 0.4)), 'es_bisuteria': ('es_bisuteria_bk', (0.25, 0.75, 0.15, 0.42)),
          'es_audio': ('es_audio_bk', (0.2, 0.7, 0.15, 0.42)), 'es_kilo': ('es_kilo_bk', (0.25, 0.75, 0.15, 0.42)),
          'es_ironica': ('es_ironica_bk', (0.25, 0.75, 0.15, 0.42)),
