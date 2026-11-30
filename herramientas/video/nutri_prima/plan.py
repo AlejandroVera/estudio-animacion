@@ -46,45 +46,50 @@ def R(t0, txt, y, col='negro', tam=120, t1=None, x=540):
 
 P = [
     # «Hoy en consulta una paciente me dice que quiere adelgazar. Ocho kilos. En un mes.»
-    esc('es_pide', 0, ana('es_pide', 'es_pide2'), zoom=1.25, cx=0.55, cy=0.33,
+    esc('es_pide_b2', 0, ana('es_pide_b2', 'es_pide2', capa='es_pide'), zoom=1.15, cx=0.55, cy=0.36,
         cambios=[ch(T('ocho') - c, 'es_pide2')],
         rotulos=[R(T('ocho') - b, '8 KG', 1480, 'rojo', 170), R(Tt('en', T('ocho')) - b, 'EN 1 MES', 1680, 'rojo', 140)]),
     # «Que no es por ella, es por su prima.»
-    esc('es_pide2_b', T('que') - c, ana('es_pide2_b', capa='es_pide'), zoom=1.35, cx=0.5, cy=0.33),
+    esc('es_pide2_b', T('que') - c, ana('es_pide2_b', 'es_pide2', capa='es_pide'), zoom=1.35, cx=0.5, cy=0.33,
+        alterna=alt(['es_pide2_b', 'es_pide2'], 0.45)),
     # «Que en cada comida familiar su prima le suelta: «Uy, estás más rellenita, ¿no?»»
     esc('br_comida', Tt('que', T('prima')) - c, {'PRIMA': {'br_comida': 'br_comida', 'br_comida_b': 'br_comida'}},
-        cambios=[ch(T('rellenita') - c, 'br_comida_b')]),
+        alterna=alt(['br_comida', 'br_comida_c'], 0.5, hasta=T('uy') - c), cambios=[ch(T('rellenita') - c, 'br_comida_b')]),
     # «La prima se casa en enero.»
-    esc('br_novia', Tt('la', T('no', 1)) - c, alterna=alt(['br_novia', 'br_novia_b'], 0.6),
+    esc('br_novia', Tt('la', T('no', 1)) - c, alterna=alt(['br_novia', 'br_novia_b', 'br_novia_c'], 0.45),
         rotulos=[R(T('casa') - b, 'ENERO', 1650, 'rojo', 160)]),
     # «O sea, que no quiere adelgazar ella. Quiere adelgazarle la boca a su prima.»
-    esc('es_ironica', T('o') - c, ana('es_ironica', 'es_ironica_b'), cambios=[ch(T('boca') - c, 'es_ironica_b')]),
+    esc('es_cerca', T('o') - c, ana('es_cerca', 'es_cerca_b', capa='es_cerca'), zoom=1.45, cy=0.3,
+        alterna=alt(['es_cerca', 'es_cerca_b'], 0.7)),
+    esc('es_ironica_b', T('quiere', 1) - c, ana('es_ironica_b', capa='es_ironica'), zoom=1.1, cy=0.42),
     # «Le explico que ocho kilos en un mes no es una dieta, es una abducción.»
-    esc('es_explica', T('le', 1) - c, ana('es_explica', capa='es_ironica'), zoom=1.15, cy=0.42),
+    esc('es_explica', T('le', 1) - c, ana('es_explica', 'es_ironica_c', capa='es_ironica'), zoom=1.15, cy=0.42,
+        alterna=alt(['es_explica', 'es_ironica_c'], 0.7)),
     esc('br_ovni', T('abducción') - 0.35, alterna=alt(['br_ovni', 'br_ovni_b'], 0.45)),
     # «Que lo sano es medio kilo a la semana, un kilo como mucho.»
-    esc('es_explica', Tt('que', T('abducción')) - c, ana('es_explica', 'es_ironica', capa='es_ironica'),
-        alterna=alt(['es_explica', 'es_ironica'], 0.9),
+    esc('es_ironica_c', Tt('que', T('abducción')) - c, ana('es_ironica_c', 'es_explica', capa='es_ironica'), zoom=1.2, cy=0.4,
+        alterna=alt(['es_ironica_c', 'es_explica'], 0.6),
         rotulos=[R(T('sano') - b, '½ KG / SEMANA', 1560, 'verde', 120, Tt('un', T('semana')) - 0.02),
                  R(Tt('un', T('semana')) - b, 'MÁX. 1 KG', 1560, 'verde', 130)]),
     # «Y me mira como yo miro…»
-    esc('es_mirada', Tt('y', T('mucho')) - c, alterna=alt(['es_mirada', 'es_mirada_b'], 0.5), zoom=1.08, cy=0.42),
+    esc('es_mirada', Tt('y', T('mucho')) - c, alterna=alt(['es_mirada', 'es_mirada_b'], 0.35), zoom=1.08, cy=0.42),
     # «…al banco cuando me cobra la comisión de mantenimiento.»
     esc('br_banco', T('banco') - c, ana('br_banco', 'br_banco_b', capa='br_banco'), zoom=1.15, cy=0.4,
         cambios=[ch(T('comisión') - c, 'br_banco_b')],
         rotulos=[R(T('comisión') - b, '-15 €', 1600, 'rojo', 170)]),
     # «Me dice que una amiga suya perdió diez en tres semanas con unos batidos.»
-    esc('es_pide2_b', Tt('me', T('mantenimiento')) - c, ana('es_pide2_b', capa='es_pide'), zoom=1.35, cy=0.33),
-    esc('br_amiga', T('perdió') - c, rotulos=[R(T('diez') - b, '-10 KG', 1480, 'rojo', 150),
+    esc('es_pide2_b', Tt('me', T('mantenimiento')) - c, ana('es_pide2_b', capa='es_pide'), zoom=1.2, cx=0.4, cy=0.36),
+    esc('br_amiga', T('perdió') - c, alterna=alt(['br_amiga', 'br_amiga_b', 'br_amiga_c'], 0.45), rotulos=[R(T('diez') - b, '-10 KG', 1480, 'rojo', 150),
                                              R(T('tres') - b, 'EN 3 SEMANAS', 1650, 'rojo', 120)]),
     # «Con descuento si traes a tres amigas más.»
     esc('br_tres', Tt('con', T('batidos')) - c, alterna=alt(['br_tres', 'br_tres_b'], 0.4),
         rotulos=[R(T('descuento') - b, '-20 %', 250, 'rojo', 150)]),
     # «Eso no es una dieta, es una estafa piramidal con pajita.»
-    esc('es_ironica', T('eso') - c, ana('es_ironica', capa='es_ironica'), zoom=1.2, cy=0.38),
-    esc('br_piramide', T('estafa') - c, cambios=[ch(T('pajita') - c, 'br_piramide_b')]),
+    esc('es_cerca_b', T('eso') - c, ana('es_cerca_b', capa='es_cerca'), zoom=1.5, cy=0.3),
+    esc('br_piramide', T('estafa') - c, alterna=alt(['br_piramide', 'br_piramide_c'], 0.4, hasta=T('pajita') - c),
+        cambios=[ch(T('pajita') - c, 'br_piramide_b')]),
     # «Al final la peso. Y me dice que espere.»
-    esc('es_bascula', Tt('al', T('pajita')) - c, zoom=1.1, cy=0.55),
+    esc('es_bascula', Tt('al', T('pajita')) - c, zoom=1.1, cy=0.55, cambios=[ch(T('espere') - c, 'es_bascula_b')]),
     # «Se quita los pendientes. El reloj. Las gafas. Se suena la nariz.»
     esc('es_bascula_p', T('pendientes') - c, zoom=1.35, cx=0.36, cy=0.4,
         cambios=[ch(T('reloj') - c, 'es_bascula_r'), ch(T('gafas') - c, 'es_bascula_g'), ch(T('suena') - c, 'es_bascula_n')]),
@@ -96,20 +101,21 @@ P = [
     esc('br_puerta', Tt('se', T('bisutería')) - c, alterna=alt(['br_puerta', 'br_puerta_b'], 0.4)),
     # «A la semana me manda un audio. Siete minutos. Que empieza: «Bueno, que no me quiero enrollar».»
     esc('es_audio', T('a', -3) if False else Tt('a', T('mes', 2)) - c, ana('es_audio', 'es_audio_b', capa='es_audio'),
-        cambios=[ch(T('siete') - c, 'es_audio_b')], zoom=1.1, cy=0.42,
+        cambios=[ch(T('siete') - c, 'es_audio_c'), ch(T('minutos') + 0.3, 'es_audio_b')], zoom=1.1, cy=0.42,
         rotulos=[R(T('siete') - b, '7:00', 1600, 'negro', 170)]),
     # «Ha bajado un kilo. Bien hecho, como le dije.»
     esc('es_kilo', T('ha', 1) - c, ana('es_kilo', 'es_kilo_b', capa='es_kilo'), cambios=[ch(T('bien') - c, 'es_kilo_b')],
         rotulos=[R(T('kilo', 2) - b, '-1 KG', 1620, 'verde', 160)]),
     # «Ocho kilos en un mes no los baja nadie.»
-    esc('es_ironica', T('ocho', 2) - c, ana('es_ironica', capa='es_ironica'), zoom=1.2, cy=0.38),
+    esc('es_ironica_c', T('ocho', 2) - c, ana('es_ironica_c', 'es_ironica', capa='es_ironica'), zoom=1.2, cy=0.38,
+        alterna=alt(['es_ironica_c', 'es_ironica'], 0.6)),
     # «Y la boca de la prima no la adelgaza ni la amiga de los batidos.»
-    esc('br_boda', Tt('y', T('nadie')) - c, alterna=alt(['br_boda', 'br_boda_b'], 0.22)),
+    esc('br_boda', Tt('y', T('nadie')) - c, alterna=alt(['br_boda', 'br_boda_b', 'br_boda_c'], 0.3)),
 ]
 P[1]['t0'] = Tt('que', T('mes')) - c
 
 # GOLPES de zoom en los remates (copian el plano y sus rótulos)
-GOLPES = [(T('prima') - c, 1.6, 0.25, 0.3), (T('rellenita') - c, 1.5, 0.62, 0.42), (T('boca') - c, 1.3, 0.5, 0.36),
+GOLPES = [(T('adelgazar') - c, 1.5, 0.32, 0.33), (T('prima') - c, 1.6, 0.25, 0.3), (T('rellenita') - c, 1.5, 0.62, 0.42), (T('boca') - c, 1.3, 0.5, 0.36),
           (T('abducción') + 0.4, 1.4, 0.5, 0.5), (T('mantenimiento') - c, 1.45, 0.5, 0.32), (T('pajita') - c, 1.5, 0.5, 0.25),
           (T('espere') - c, 1.7, 0.33, 0.42), (T('nariz') - c, 1.6, 0.33, 0.4), (T('enrollar') - c, 1.3, 0.5, 0.4),
           (T('batidos', 1) - c, 1.5, 0.62, 0.22)]
@@ -121,7 +127,7 @@ for t, z, gx, gy in GOLPES:
     for cmb in g.get('cambios', []):
         if cmb['t'] <= t:
             f = cmb['fondo']
-    g.update(t0=t, zoom=z, cx=gx, cy=gy, fondo=f, cambios=[], golpe=True)
+    g.update(t0=t, zoom=z, cx=gx, cy=gy, fondo=f, cambios=[x for x in g.get('cambios', []) if x['t'] > t], golpe=True)
     if g.get('alterna', {}).get('hasta', 999) < t:
         g.pop('alterna')
     nuevos.append(g)

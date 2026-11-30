@@ -6,21 +6,26 @@ import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
 
-BASES = {n: n for n in ['es_pide', 'br_comida', 'br_novia', 'br_ovni', 'es_mirada', 'br_banco', 'br_tres', 'br_piramide',
+BASES = {n: n for n in ['es_pide', 'br_comida', 'br_novia', 'br_ovni', 'es_mirada', 'br_banco', 'br_tres', 'br_piramide', 'es_cerca',
                          'es_bascula', 'es_bisuteria', 'br_puerta', 'es_audio', 'es_kilo', 'es_ironica', 'br_boda']}
 BASES['br_amiga'] = 'br_amiga2'      # la primera salió en la consulta de Ana
-VARIANTES = {'es_pide2': 'es_pide', 'es_pide2_b': 'es_pide', 'br_comida_b': 'br_comida', 'br_novia_b': 'br_novia', 'br_ovni_b': 'br_ovni',
+VARIANTES = {'es_pide2': 'es_pide', 'es_pide2_b': 'es_pide', 'es_pide_b2': 'es_pide', 'br_comida_b': 'br_comida', 'br_novia_b': 'br_novia', 'br_ovni_b': 'br_ovni',
              'es_mirada_b': 'es_mirada', 'br_banco_b': 'br_banco', 'br_tres_b': 'br_tres', 'br_piramide_b': 'br_piramide',
              'es_bascula_p': 'es_bascula', 'es_bascula_r': 'es_bascula', 'es_bascula_g': 'es_bascula', 'es_bascula_n': 'es_bascula',
              'es_ironica_b': 'es_ironica', 'es_explica': 'es_ironica', 'es_kilo_b': 'es_kilo', 'br_boda_b': 'br_boda',
-             'br_puerta_b': 'br_puerta', 'es_bisuteria_b': 'es_bisuteria', 'es_audio_b': 'es_audio'}
+             'br_puerta_b': 'br_puerta', 'es_bisuteria_b': 'es_bisuteria', 'es_audio_b': 'es_audio',
+             # segunda tanda: más gestos para que nadie se quede quieto
+             'br_comida_c': 'br_comida', 'br_amiga_b': 'br_amiga', 'br_amiga_c': 'br_amiga',
+             'es_bascula_b': 'es_bascula', 'es_audio_c': 'es_audio', 'br_boda_c': 'br_boda', 'es_ironica_c': 'es_ironica',
+             'br_piramide_c': 'br_piramide', 'br_novia_c': 'br_novia', 'es_cerca_b': 'es_cerca'}
 HASTA_Y = {}
 DESDE_X = {'es_pide2_b': 0.8}   # a la derecha de esto, la base (la IA cambió el color de la silla de Ana)
 # capa de boca: base -> (edición con la boca abierta en crudo/, caja x0 x1 y0 y1 donde buscarla)
 BOCAS = {'es_pide': ('es_pide_bk', (0.55, 0.85, 0.38, 0.52)), 'br_comida': ('br_comida_bk', (0.5, 0.85, 0.36, 0.52)),
          'br_banco': ('br_banco_bk', (0.3, 0.7, 0.15, 0.4)), 'es_bisuteria': ('es_bisuteria_bk', (0.25, 0.75, 0.15, 0.42)),
          'es_audio': ('es_audio_bk', (0.2, 0.7, 0.15, 0.42)), 'es_kilo': ('es_kilo_bk', (0.25, 0.75, 0.15, 0.42)),
-         'es_ironica': ('es_ironica_bk', (0.25, 0.75, 0.15, 0.42))}
+         'es_ironica': ('es_ironica_bk', (0.25, 0.75, 0.15, 0.42)),
+         'es_cerca': ('es_cerca_bk', (0.25, 0.75, 0.15, 0.42))}
 
 
 def carga(n, tam=None):

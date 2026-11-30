@@ -46,3 +46,18 @@ es_audio_bk 83eab24d-e377-420e-b648-842c671c10a5
 es_audio_b d84f4a70-98e9-4047-9e87-0625e9b0928c
 es_pide2 71de22da-0d9a-4743-b92a-d6a85466dc5d
 es_pide2_b 248765b7-cd4c-4d89-8098-fdf86ce51dc9
+es_pide_c 01b8210e-db49-43a7-9c11-d580efe7f566
+br_comida_c ff339f41-5489-41a6-948c-ba7d1b9d9ed0
+es_cerca 8e7aea94-a85f-4b16-9682-7da4682f2da3
+es_explica_c ed397bf1-7f6e-479f-8646-fc89a169a4fb
+br_amiga_b df98e703-6f60-4b46-82e8-7f84679cd2b1
+br_amiga_c 44d3d2a4-29de-4cfd-bde8-f70b22d10bce
+es_bascula_b 7047ea84-0ecb-44c8-83c8-b3aac3211666
+es_audio_c af65eaa9-fa1f-4fca-ba5b-be541a68d590
+br_boda_c 237722c8-219b-451c-9802-349e6075ab4f
+es_ironica_c e8475248-3b25-4528-a14d-2ac89ec6b6dd
+br_piramide_c ec58478a-527d-4624-8976-6a86e1d63925
+br_novia_c d63f7b9b-d258-4e39-8175-16726feb598f
+es_cerca_bk a688d32f-c439-486b-822c-ebdee269e068
+es_cerca_b 3bb46342-fa2d-4f4a-b18a-f9ffc5892847
+es_pide_b2 5de05a47-2640-4902-96ae-287bb1250997 (suplica, sobre es_pide2)
