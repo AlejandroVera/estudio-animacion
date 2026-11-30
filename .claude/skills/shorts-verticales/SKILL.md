@@ -263,3 +263,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   al narrador mientras habla necesita su capa de boca, también los de gag con más gente (vecino, panadería, reunión): no
   solo los planos «es_». Revisar con la hoja de (dibujo + capa) que ninguna capa sea una boca enorme (la edición «boca
   abierta» de un primer plano llorando salió gigante: pedir «SMALL open mouth, same size as his current smile»).
+- 2026-11-30 («la boca en la cama y la ventana ocupa espacios que no debería»): 1) la capa de boca se recorta SIEMPRE al
+  interior de la cabeza magenta erosionada 10 px (`preparar.py` de rosa_elecciones): así nunca pisa el contorno, la
+  almohada ni la ventana; 2) pedir la boca abierta «SMALL… same place and same size as his current mouth» (la IA la
+  dibuja enorme); 3) si el gesto alterno mueve o inclina la cabeza, ese dibujo lleva SU propia capa de boca (no la de la base).

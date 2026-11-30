@@ -53,10 +53,10 @@ P = [
     esc('es_arriba', T('me') - c, rosa('es_arriba', 'es_arriba_b', 'es_arriba_c', capa='es_arriba'),
         cambios=[ch(T('arriba') - c, 'es_arriba_b'), ch(T('levantar') - c, 'es_arriba_c')]),
     # «Han sido las elecciones y ya se nota el cambio. Lo noto en el aire.»
-    esc('es_ventana', T('han') - c, rosa('es_ventana', 'es_ventana_b', capa='es_ventana'), zoom=1.15, cy=0.42,
+    esc('es_ventana', T('han') - c, {'ROSA': {'es_ventana': 'es_ventana', 'es_ventana_b': 'es_ventana_b'}}, zoom=1.15, cy=0.42,
         alterna=alt(['es_ventana', 'es_ventana_b'], 0.6), rotulos=[R(T('cambio') - b, 'EL CAMBIO', 1650, 'azul', 140)]),
     # «Abro la ventana y el aire huele igual, pero con otro espíritu.»
-    esc('es_ventana_b', T('abro') - c, rosa('es_ventana_b', 'es_ventana_c', capa='es_ventana'),
+    esc('es_ventana_b', T('abro') - c, {'ROSA': {'es_ventana_b': 'es_ventana_b', 'es_ventana_c': 'es_ventana_c'}},
         cambios=[ch(T('espíritu') - c, 'es_ventana_c')]),
     # «Bajo a la calle y me cruzo con el vecino del quinto. Me dice: «Buenos días».»
     esc('br_vecino', T('bajo') - c, rosa('br_vecino'), cambios=[ch(T('buenos') - c, 'br_vecino_b')],

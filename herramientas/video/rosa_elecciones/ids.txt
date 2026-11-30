@@ -40,3 +40,7 @@ br_perro_bk 8aa485a0-1d3b-4f26-b581-97dab8e3b942
 br_panaderia_bk 04f161b4-db30-4358-b39a-681a205c0faa
 br_contrasena_bk 60096b92-40c6-4362-8d69-503e560c91bc
 es_emocion_bk c0a6d770-3c69-4965-9235-3b3350fb4d6b
+es_ventana_bk f870a8d7-ac57-47bd-b408-337f5bf3623c
+es_ventana_b_bk eb32cf54-592a-4050-b8c5-d6fe4d651bc4
+es_ventana_c_bk b1890034-7c3d-4663-a8ec-968e3949c378
+es_noche_bk 94f29823-f145-45fe-996c-effb82c7fa69

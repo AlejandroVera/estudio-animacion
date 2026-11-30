@@ -210,7 +210,7 @@
       "img/es_ventana_boca.png"
      ],
      "img/es_ventana_b.jpg": [
-      "img/es_ventana_boca.png"
+      "img/es_ventana_b_boca.png"
      ]
     }
    },
@@ -248,10 +248,10 @@
    "hablan": {
     "ROSA": {
      "img/es_ventana_b.jpg": [
-      "img/es_ventana_boca.png"
+      "img/es_ventana_b_boca.png"
      ],
      "img/es_ventana_c.jpg": [
-      "img/es_ventana_boca.png"
+      "img/es_ventana_c_boca.png"
      ]
     }
    },

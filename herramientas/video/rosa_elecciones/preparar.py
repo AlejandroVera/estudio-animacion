@@ -17,7 +17,8 @@ DESDE_Y = {}   # solo la mano: la IA cambió también el color de los ojos
 DESDE_X = {}   # a la derecha de esto, la base (la IA cambió el color de la silla de Ana)
 # capa de boca: base -> (edición con la boca abierta en crudo/, caja x0 x1 y0 y1 donde buscarla)
 BOCAS = {'es_despierta': ('es_despierta_bk', (0.25, 0.5, 0.35, 0.5)), 'es_arriba': ('es_arriba_bk', (0.25, 0.7, 0.15, 0.4)),
-         'es_ventana': ('es_ventana_bk', (0.3, 0.7, 0.2, 0.42)), 'es_emocion': ('es_emocion_bk', (0.2, 0.8, 0.2, 0.55)),
+         'es_ventana': ('es_ventana_bk', (0.3, 0.7, 0.2, 0.42)), 'es_ventana_b': ('es_ventana_b_bk', (0.3, 0.7, 0.2, 0.42)),
+         'es_ventana_c': ('es_ventana_c_bk', (0.3, 0.7, 0.2, 0.42)), 'es_emocion': ('es_emocion_bk', (0.2, 0.8, 0.2, 0.55)),
          'es_oficina': ('es_oficina_bk', (0.3, 0.75, 0.55, 0.8)), 'es_sueldo': ('es_sueldo_bk', (0.45, 0.8, 0.5, 0.75)),
          'es_teclea': ('es_teclea_bk', (0.3, 0.75, 0.5, 0.75)), 'es_noche': ('es_noche_bk', (0.3, 0.65, 0.45, 0.65)),
          'br_vecino': ('br_vecino_bk', (0.05, 0.45, 0.3, 0.5)), 'br_perro': ('br_perro_bk', (0.3, 0.7, 0.35, 0.55)),
@@ -127,6 +128,13 @@ for base, (fuente, (x0, x1, y0, y1)) in BOCAS.items():
     rx, ry = (xs.max() - xs.min()) / 2 + 10, (ys.max() - ys.min()) / 2 + 10
     yy, xx = np.ogrid[:H, :W]
     m = ((xx - mx) / rx) ** 2 + ((yy - my) / ry) ** 2 <= 1
+    # la capa nunca sale del interior de la cabeza magenta (si no, pisa el contorno, la almohada o la ventana)
+    mag = lambda q: (q[..., 0] > 150) & (q[..., 2] > 110) & (q[..., 1] < 120)
+    cab = ndi.binary_fill_holes(ndi.binary_closing(mag(a) | mag(b), iterations=4))
+    lab2, _ = ndi.label(cab)
+    k2 = lab2[int(my), int(mx)]
+    if k2:
+        m &= ndi.binary_erosion(lab2 == k2, iterations=10)
     al = np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(2)))
     out = np.dstack([b.astype('uint8'), al]); out[al == 0, :3] = 0
     Image.fromarray(out, 'RGBA').save(f'img/{base}_boca.png', optimize=True)
