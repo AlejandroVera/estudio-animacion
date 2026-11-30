@@ -259,3 +259,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   dibujos usados (bases, gestos, cambios) recortando la mitad de arriba a ~480 px y contar manos uno a uno. Además: los
   GOLPES de zoom deben conservar los rótulos (si no, borran el rótulo a medio escribir), y buscar por código destellos de
   un fotograma y rótulos que se ven enteros menos de 0,9 s.
+- 2026-11-30 («Elecciones», chico rosa: «algunas partes no están bien animadas la boca»): TODO plano donde se le ve la cara
+  al narrador mientras habla necesita su capa de boca, también los de gag con más gente (vecino, panadería, reunión): no
+  solo los planos «es_». Revisar con la hoja de (dibujo + capa) que ninguna capa sea una boca enorme (la edición «boca
+  abierta» de un primer plano llorando salió gigante: pedir «SMALL open mouth, same size as his current smile»).

@@ -35,3 +35,8 @@ es_despierta_bk a434415a-0a12-4bc8-bc46-d74fbb16c5f7
 es_sueldo_bk f1b9477a-6303-48de-8ed2-e5ad892912ca
 es_teclea_b cb2a1e07-93c9-476b-9dc3-d6616ef1f0f5
 es_teclea_bk 5793f761-2740-45ee-a518-921acd2ffe25
+br_vecino_bk aa6791b6-fb61-4afc-9c66-6a1ad757a323
+br_perro_bk 8aa485a0-1d3b-4f26-b581-97dab8e3b942
+br_panaderia_bk 04f161b4-db30-4358-b39a-681a205c0faa
+br_contrasena_bk 60096b92-40c6-4362-8d69-503e560c91bc
+es_emocion_bk c0a6d770-3c69-4965-9235-3b3350fb4d6b

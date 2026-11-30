@@ -59,18 +59,18 @@ P = [
     esc('es_ventana_b', T('abro') - c, rosa('es_ventana_b', 'es_ventana_c', capa='es_ventana'),
         cambios=[ch(T('espíritu') - c, 'es_ventana_c')]),
     # «Bajo a la calle y me cruzo con el vecino del quinto. Me dice: «Buenos días».»
-    esc('br_vecino', T('bajo') - c, cambios=[ch(T('buenos') - c, 'br_vecino_b')],
+    esc('br_vecino', T('bajo') - c, rosa('br_vecino'), cambios=[ch(T('buenos') - c, 'br_vecino_b')],
         rotulos=[R(T('quinto') - b, '5.º', 300, 'negro', 150, T('buenos') - 0.05)]),
     # «A mí. En cuatro años no me había saludado nunca. Esto es un país nuevo.»
     esc('es_emocion', T('a', 3) if False else Tt('a', T('días')) - c, rosa('es_emocion', 'es_emocion_b', capa='es_emocion'),
         zoom=1.1, cy=0.4, alterna=alt(['es_emocion', 'es_emocion_b'], 0.7),
         rotulos=[R(T('país') - b, 'UN PAÍS NUEVO', 1680, 'verde', 120)]),
     # «Luego me entero de que se lo dijo al del perro, que iba detrás.»
-    esc('br_perro', T('luego') - c, cambios=[ch(T('perro') - c, 'br_perro_b')]),
+    esc('br_perro', T('luego') - c, rosa('br_perro'), cambios=[ch(T('perro') - c, 'br_perro_b')]),
     # «En la panadería, la barra a un euro con diez. Igual que ayer.»
-    esc('br_panaderia', T('panadería') - 0.3, alterna=alt(['br_panaderia', 'br_panaderia_c'], 0.7, hasta=T('congelada') - c),
-        cambios=[ch(T('congelada') - c, 'br_panaderia_b'), ch(T('medidas') - 0.5, 'br_panaderia_c')],
-        rotulos=[R(T('euro') - b, '1,10 €', 300, 'rojo', 170, T('congelada') - 0.05)]),
+    esc('br_panaderia', T('panadería') - 0.3, rosa('br_panaderia', 'br_panaderia_c', capa='br_panaderia'),
+        cambios=[ch(T('precio') - c, 'br_panaderia_b'), ch(T('medidas') - 0.5, 'br_panaderia_c')],
+        rotulos=[R(T('euro') - b, '1,10 €', 300, 'rojo', 170, T('precio') - 0.05)]),
     # «En la oficina, me convocan a una reunión.»
     esc('es_oficina', T('oficina') - c, rosa('es_oficina', 'es_oficina_b', capa='es_oficina'),
         cambios=[ch(T('convocan') - c, 'es_oficina_b')]),
@@ -78,7 +78,7 @@ P = [
     esc('es_sueldo', Tt('y', T('reunión')) - c, rosa('es_sueldo', 'es_sueldo_b', capa='es_sueldo'),
         alterna=alt(['es_sueldo', 'es_sueldo_b'], 0.55)),
     # «Era para cambiar la contraseña del ordenador. Cada noventa días, como siempre.»
-    esc('br_contrasena', T('era') - c, cambios=[ch(T('siempre') - c, 'br_contrasena_b')],
+    esc('br_contrasena', T('era') - c, rosa('br_contrasena'), cambios=[ch(T('siempre') - c, 'br_contrasena_b')],
         rotulos=[R(T('noventa') - b, 'CADA 90 DÍAS', 1650, 'negro', 120)]),
     # «Pero ahora la cambio con otra actitud. Mayúscula, número y esperanza.»
     esc('es_teclea', Tt('pero', T('siempre')) - c, rosa('es_teclea', 'es_teclea_b', capa='es_teclea'),
@@ -86,8 +86,8 @@ P = [
         rotulos=[R(T('mayúscula') - b, 'MAYÚSCULA', 1450, 'negro', 110), R(T('número') - b, 'NÚMERO', 1580, 'negro', 110),
                  R(T('esperanza') - b, 'Y ESPERANZA', 1710, 'rojo', 120)]),
     # «Así que esta noche me acuesto tranquilo. Ha cambiado todo para que yo siga exactamente igual. Pero con ilusión.»
-    esc('es_noche', T('así') - c, rosa('es_noche', 'es_noche_b', capa='es_noche'), cambios=[ch(T('ilusión') - c, 'es_noche_b')]),
-    esc('es_noche', T('exactamente') - c, rosa('es_noche', 'es_noche_b', capa='es_noche'), zoom=1.4, cy=0.42,
+    esc('es_noche', T('así') - c, rosa('es_noche', capa='es_noche'), cambios=[ch(T('ilusión') - c, 'es_noche_b')]),
+    esc('es_noche', T('exactamente') - c, rosa('es_noche', capa='es_noche'), zoom=1.4, cy=0.42,
         cambios=[ch(T('ilusión') - c, 'es_noche_b')]),
 ]
 GOLPES = [(T('más') - c, 1.6, 0.4, 0.45), (T('españa') - c, 1.4, 0.5, 0.3), (T('nunca') - c, 1.35, 0.5, 0.35),
@@ -119,7 +119,7 @@ for i, p in enumerate(P):
     prev = p['fondo']
 EF += [[0.0, 'despertador', -12, 2.0], [T('arriba') - 0.1, 'heroico', -12], [T('abro') - 0.1, 'ventana', -14],
        [T('espíritu') - 0.1, 'magia', -12], [T('perro'), 'perro', -12], [T('detrás') + 0.1, 'suspiro', -12],
-       [T('congelada') - 0.05, 'hielo', -11], [T('medidas') - 0.4, 'metro', -11], [T('sueldo'), 'monedas', -14, 1.2],
+       [T('congelado') - 0.05, 'hielo', -11], [T('medidas') - 0.4, 'metro', -11], [T('sueldo'), 'monedas', -14, 1.2],
        [T('siempre') + 0.1, 'grillos', -16, 1.0], [Tt('pero', T('siempre')), 'teclado', -14, 3.0], [T('ilusión'), 'campanilla', -12]]
 json.dump({'nivel': -24, 'efectos': [[round(e[0], 2)] + e[1:] for e in sorted(EF)]}, open('efectos/efectos.json', 'w'))
 json.dump({'alineacion': 'voz/re.json', 'audio': 'voz/re.mp3', 'vel_letra': 0.03, 'sin_recolor': ['es_', 'br_'],

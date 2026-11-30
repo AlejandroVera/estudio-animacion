@@ -19,7 +19,9 @@ DESDE_X = {}   # a la derecha de esto, la base (la IA cambió el color de la sil
 BOCAS = {'es_despierta': ('es_despierta_bk', (0.25, 0.5, 0.35, 0.5)), 'es_arriba': ('es_arriba_bk', (0.25, 0.7, 0.15, 0.4)),
          'es_ventana': ('es_ventana_bk', (0.3, 0.7, 0.2, 0.42)), 'es_emocion': ('es_emocion_bk', (0.2, 0.8, 0.2, 0.55)),
          'es_oficina': ('es_oficina_bk', (0.3, 0.75, 0.55, 0.8)), 'es_sueldo': ('es_sueldo_bk', (0.45, 0.8, 0.5, 0.75)),
-         'es_teclea': ('es_teclea_bk', (0.3, 0.75, 0.5, 0.75)), 'es_noche': ('es_noche_bk', (0.3, 0.65, 0.45, 0.65))}
+         'es_teclea': ('es_teclea_bk', (0.3, 0.75, 0.5, 0.75)), 'es_noche': ('es_noche_bk', (0.3, 0.65, 0.45, 0.65)),
+         'br_vecino': ('br_vecino_bk', (0.05, 0.45, 0.3, 0.5)), 'br_perro': ('br_perro_bk', (0.3, 0.7, 0.35, 0.55)),
+         'br_panaderia': ('br_panaderia_bk', (0.0, 0.4, 0.45, 0.62)), 'br_contrasena': ('br_contrasena_bk', (0.35, 0.75, 0.55, 0.75))}
 
 
 def carga(n, tam=None):
