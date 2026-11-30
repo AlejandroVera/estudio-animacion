@@ -78,12 +78,12 @@ P = [
         cambios=[ch(T('comisión') - c, 'br_banco_b')],
         rotulos=[R(T('comisión') - b, '-15 €', 1600, 'rojo', 170)]),
     # «Me dice que una amiga suya perdió diez en tres semanas con unos batidos.»
-    esc('es_pide2_b', Tt('me', T('mantenimiento')) - c, ana('es_pide2_b', capa='es_pide'), zoom=1.2, cx=0.4, cy=0.36),
+    esc('es_pide2_b', Tt('me', T('mantenimiento')) - c, ana('es_pide2_b', capa='es_pide'), zoom=1.2, cx=0.5, cy=0.38),
     esc('br_amiga', T('perdió') - c, alterna=alt(['br_amiga', 'br_amiga_b', 'br_amiga_c'], 0.45), rotulos=[R(T('diez') - b, '-10 KG', 1480, 'rojo', 150),
                                              R(T('tres') - b, 'EN 3 SEMANAS', 1650, 'rojo', 120)]),
     # «Con descuento si traes a tres amigas más.»
     esc('br_tres', Tt('con', T('batidos')) - c, alterna=alt(['br_tres', 'br_tres_b'], 0.4),
-        rotulos=[R(T('descuento') - b, '-20 %', 250, 'rojo', 150)]),
+        rotulos=[R(T('descuento') - b, '-20 %', 300, 'rojo', 130, x=250)]),
     # «Eso no es una dieta, es una estafa piramidal con pajita.»
     esc('es_cerca_b', T('eso') - c, ana('es_cerca_b', capa='es_cerca'), zoom=1.5, cy=0.3),
     esc('br_piramide', T('estafa') - c, alterna=alt(['br_piramide', 'br_piramide_c'], 0.4, hasta=T('pajita') - c),
@@ -115,7 +115,7 @@ P = [
 P[1]['t0'] = Tt('que', T('mes')) - c
 
 # GOLPES de zoom en los remates (copian el plano y sus rótulos)
-GOLPES = [(T('adelgazar') - c, 1.5, 0.32, 0.33), (T('prima') - c, 1.6, 0.25, 0.3), (T('rellenita') - c, 1.5, 0.62, 0.42), (T('boca') - c, 1.3, 0.5, 0.36),
+GOLPES = [(T('adelgazar') - c, 1.5, 0.32, 0.33), (T('prima') - c, 1.6, 0.3, 0.44), (T('rellenita') - c, 1.5, 0.62, 0.42), (T('boca') - c, 1.3, 0.5, 0.36),
           (T('abducción') + 0.4, 1.4, 0.5, 0.5), (T('mantenimiento') - c, 1.45, 0.5, 0.32), (T('pajita') - c, 1.5, 0.5, 0.25),
           (T('espere') - c, 1.7, 0.33, 0.42), (T('nariz') - c, 1.6, 0.33, 0.4), (T('enrollar') - c, 1.3, 0.5, 0.4),
           (T('batidos', 1) - c, 1.5, 0.62, 0.22)]

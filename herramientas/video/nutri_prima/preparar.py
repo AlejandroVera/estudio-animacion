@@ -19,6 +19,7 @@ VARIANTES = {'es_pide2': 'es_pide', 'es_pide2_b': 'es_pide', 'es_pide_b2': 'es_p
              'es_bascula_b': 'es_bascula', 'es_audio_c': 'es_audio', 'br_boda_c': 'br_boda', 'es_ironica_c': 'es_ironica',
              'br_piramide_c': 'br_piramide', 'br_novia_c': 'br_novia', 'es_cerca_b': 'es_cerca'}
 HASTA_Y = {}
+DESDE_Y = {'es_cerca_b': 0.43}   # solo la mano: la IA cambió también el color de los ojos
 DESDE_X = {'es_pide2_b': 0.8}   # a la derecha de esto, la base (la IA cambió el color de la silla de Ana)
 # capa de boca: base -> (edición con la boca abierta en crudo/, caja x0 x1 y0 y1 donde buscarla)
 BOCAS = {'es_pide': ('es_pide_bk', (0.55, 0.85, 0.38, 0.52)), 'br_comida': ('br_comida_bk', (0.5, 0.85, 0.36, 0.52)),
@@ -109,7 +110,9 @@ for nom, base in VARIANTES.items():
     lab, n = ndi.label(ndi.binary_dilation(d, iterations=8))
     m = np.isin(lab, [i + 1 for i, t in enumerate(ndi.sum(d, lab, range(1, n + 1))) if t > 1500]) if n else d
     m = ndi.binary_fill_holes(m)
-    m[:16] = False; m[-16:] = False; m[:, :16] = False; m[:, -16:] = False   # los bordes, siempre de la base (la afín deja rayas)
+    m[:60] = False; m[-60:] = False; m[:, :60] = False; m[:, -60:] = False   # los bordes, siempre de la base (la afín deja rayas)
+    if nom in DESDE_Y:
+        m[:int(DESDE_Y[nom] * m.shape[0])] = False
     if nom in DESDE_X:
         m[:, int(DESDE_X[nom] * m.shape[1]):] = False
     if nom in HASTA_Y:

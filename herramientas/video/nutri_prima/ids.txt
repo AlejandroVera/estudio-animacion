@@ -61,3 +61,4 @@ br_novia_c d63f7b9b-d258-4e39-8175-16726feb598f
 es_cerca_bk a688d32f-c439-486b-822c-ebdee269e068
 es_cerca_b 3bb46342-fa2d-4f4a-b18a-f9ffc5892847
 es_pide_b2 5de05a47-2640-4902-96ae-287bb1250997 (suplica, sobre es_pide2)
+es_pide2 77fff675-f60d-4398-8868-0f34d21eb0ca (rehecho: 5+3 dedos claros)

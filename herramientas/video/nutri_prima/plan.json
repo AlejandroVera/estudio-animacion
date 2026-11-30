@@ -159,8 +159,8 @@
    "t0": 6.745,
    "fondo": "img/es_pide2_b.jpg",
    "zoom": 1.6,
-   "cx": 0.25,
-   "cy": 0.3,
+   "cx": 0.3,
+   "cy": 0.44,
    "bocas": {},
    "habla": true,
    "hablan": {
@@ -547,8 +547,8 @@
    "t0": 29.407,
    "fondo": "img/es_pide2_b.jpg",
    "zoom": 1.2,
-   "cx": 0.4,
-   "cy": 0.36,
+   "cx": 0.5,
+   "cy": 0.38,
    "bocas": {},
    "habla": true,
    "hablan": {
@@ -623,10 +623,10 @@
     {
      "t0": 33.652,
      "texto": "-20 %",
-     "x": 540,
-     "y": 250,
+     "x": 250,
+     "y": 300,
      "color": "rojo",
-     "tam": 150,
+     "tam": 130,
      "centro": true,
      "fijo": true,
      "caja": true
