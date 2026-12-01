@@ -1,44 +1,58 @@
-"""Portada de «El banco» (1080x1920): el plano de los dos en el banco frente a la obra, título arriba y remate en rojo
-abajo, en carteles blancos centrados (sin girar, a petición de Alejandro)."""
+"""Portada de «El banco» (1080x1920): un único título, integrado en el dibujo: escrito en la valla de la promotora
+(crudo/portada_4.png, edición del plano fijo con la valla en blanco) y la valla en el centro de la imagen."""
 import sys, os
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'shorts', 'portadas'))
-import portadas as P
-from PIL import Image, ImageDraw
-im = Image.open('img/es_charla.jpg').convert('RGB')
-c = Image.open('img/cv_s_tu.png'); im.paste(c, (0, 0), c)          # el señor le señala
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+from scipy import ndimage as ndi
+F = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'shorts', 'ComingSoon.ttf')
+im = Image.open('crudo/portada_4.png').convert('RGB')
+a = np.asarray(im).astype(int)
+# panel blanco de la valla: la mancha blanca más grande de la mitad de arriba
+blanco = a.min(2) > 235; blanco[a.shape[0] // 2:] = False
+lab, n = ndi.label(blanco); k = int(np.argmax(ndi.sum(blanco, lab, range(1, n + 1)))) + 1
+ys, xs = np.nonzero(lab == k); x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
+d = ImageDraw.Draw(im)
+
+
+def linea(txt, cy, alto, col):
+    tam = alto
+    while True:
+        f = ImageFont.truetype(F, tam)
+        bb = d.textbbox((0, 0), txt, font=f)
+        if bb[2] - bb[0] <= (x1 - x0) * 0.9: break
+        tam -= 4
+    w, h = bb[2] - bb[0], bb[3] - bb[1]
+    x, y = (x0 + x1) / 2 - w / 2 - bb[0], cy - h / 2 - bb[1]
+    g = max(3, tam // 16)
+    for dx in range(g):
+        for dy in range(g):
+            d.text((x + dx, y + dy), txt, font=f, fill=col)
+
+
+h = y1 - y0
+linea('120 PiSOS', y0 + h * 0.3, int(h * 0.38), (25, 70, 150))
+linea('¿PARA QUiÉN?', y0 + h * 0.72, int(h * 0.34), (205, 40, 40))
+# a 1080 de ancho, bajando el dibujo para que la valla quede en el centro; arriba, el cielo
 im = im.resize((1080, round(im.height * 1080 / im.width)), Image.LANCZOS)
-y0 = (im.height - 1920) // 2
-im = im.crop((0, y0, 1080, y0 + 1920)).convert('RGBA')
-
-
-def cartel(caja):
-    x0, y0, x1, y1 = caja
-    capa = Image.new('RGBA', im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
-    d.rounded_rectangle((x0 + 12, y0 + 14, x1 + 12, y1 + 14), radius=34, fill=(0, 0, 0, 110))
-    d.rounded_rectangle(caja, radius=34, fill=(255, 255, 255, 255), outline=(25, 25, 25, 255), width=8)
-    im.alpha_composite(capa)
-
-
-cartel((60, 60, 1020, 320))
-cartel((60, 1600, 1020, 1860))
-def centrada(texto, y, tam, color, semilla):
-    # P.linea deja el halo en la capa y las letras en P.PENDIENTES: se mide SOLO la tinta de las letras y se
-    # desplazan halo y letras juntos al centro exacto
-    capa = Image.new('RGBA', im.size, (0, 0, 0, 0))
-    P.linea(capa, texto, y, tam, color, semilla)
-    letras = P.PENDIENTES.pop()
-    bb = letras.getbbox()
-    dx = round(540 - (bb[0] + bb[2]) / 2)
-    for src in (capa, letras):
-        mov = Image.new('RGBA', im.size, (0, 0, 0, 0)); mov.paste(src, (dx, 0), src)
-        if src is capa:
-            im.alpha_composite(mov)
-        else:
-            P.PENDIENTES.append(mov)
-
-centrada('120 PiSOS NUEVOS', 88, 82, 'negro', 3)
-centrada('¿PARA QUiÉN?', 195, 100, 'negro', 5)
-centrada('PARA ALQUiLÁRTELOS', 1630, 74, 'rojo', 7)
-centrada('A Ti', 1735, 105, 'rojo', 9)
-P.letras(im)
-im.convert('RGB').save('entrega/Portada-El-banco.jpg', quality=92)
+s = 1080 / a.shape[1]
+cy = (y0 + y1) / 2 * s
+B = int(960 - cy)
+cielo = tuple(int(v) for v in np.median(np.asarray(im)[5:40, 200:880].reshape(-1, 3), 0))
+out = Image.new('RGB', (1080, 1920), cielo)
+out.paste(im.crop((0, 0, 1080, 1920 - B)), (0, B))
+# transición suave del cielo de relleno al dibujo
+o = np.asarray(out).astype(float); t = np.linspace(0, 1, 60)[:, None, None]
+o[B:B + 60] = o[B:B + 60] * t + np.array(cielo) * (1 - t)
+fin = Image.fromarray(o.astype('uint8'))
+# unas nubes en el cielo de relleno, copiadas de las del propio dibujo (sin ellas el cielo quedaba liso)
+nubes = fin.crop((0, B + 40, 1080, B + 160))
+_q = np.asarray(nubes).astype(int)
+_mk = ndi.binary_opening((_q.min(2) > 240) & (_q.max(2) - _q.min(2) < 12), iterations=4)
+_lb, _n = ndi.label(_mk); _mk = np.isin(_lb, [i + 1 for i, t in enumerate(ndi.sum(_mk, _lb, range(1, _n + 1))) if t > 800])
+_mk = ndi.binary_dilation(ndi.binary_fill_holes(_mk), iterations=3)
+m = Image.fromarray(_mk.astype('uint8') * 255).filter(__import__('PIL.ImageFilter', fromlist=['x']).GaussianBlur(2))
+for (x, y, esp) in [(120, int(B * 0.25), True), (-260, int(B * 0.6), False)]:
+    n = nubes.transpose(Image.FLIP_LEFT_RIGHT) if esp else nubes; mm = m.transpose(Image.FLIP_LEFT_RIGHT) if esp else m
+    fin.paste(n, (x, y), mm)
+fin.save('entrega/Portada-El-banco.jpg', quality=92)
+print('valla', x0, x1, y0, y1, 'baja', B)

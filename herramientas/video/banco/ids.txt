@@ -38,3 +38,7 @@ es_hucha 79472447-65d4-46d6-a17c-09ca1ca378b6
 es_hucha_bk 04ea6baf-08ed-490c-9675-12bd2f9ddfbc
 es_hucha_b 1fcdde94-3490-4b3f-874a-a512fcaf2263
 br_alquiler_b feeff04f-2d3e-4eec-adb1-b625b44cc118
+portada_1 715c827d-5274-4d60-b05b-b39fe918fb1f
+portada_2 c4c16065-9956-4ad6-95bb-f0570c747f5b
+portada_3 c2f286db-411c-4c13-ac21-9a53c42eb99b
+portada_4 3ff65216-07f7-42dc-bf05-b7b1d98ca143
