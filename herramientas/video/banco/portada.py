@@ -22,15 +22,21 @@ def cartel(caja):
 cartel((60, 60, 1020, 320))
 cartel((60, 1600, 1020, 1860))
 def centrada(texto, y, tam, color, semilla):
-    # se dibuja aparte, se mide lo pintado y se pega en el centro exacto
+    # P.linea deja el halo en la capa y las letras en P.PENDIENTES: se mide SOLO la tinta de las letras y se
+    # desplazan halo y letras juntos al centro exacto
     capa = Image.new('RGBA', im.size, (0, 0, 0, 0))
     P.linea(capa, texto, y, tam, color, semilla)
-    bb = capa.getbbox()
+    letras = P.PENDIENTES.pop()
+    bb = letras.getbbox()
     dx = round(540 - (bb[0] + bb[2]) / 2)
-    im.alpha_composite(capa, (dx, 0))
+    for src in (capa, letras):
+        mov = Image.new('RGBA', im.size, (0, 0, 0, 0)); mov.paste(src, (dx, 0), src)
+        if src is capa:
+            im.alpha_composite(mov)
+        else:
+            P.PENDIENTES.append(mov)
 
-
-centrada('120 PiSOS NUEVOS', 85, 92, 'negro', 3)
+centrada('120 PiSOS NUEVOS', 88, 82, 'negro', 3)
 centrada('¿PARA QUiÉN?', 195, 100, 'negro', 5)
 centrada('PARA ALQUiLÁRTELOS', 1630, 74, 'rojo', 7)
 centrada('A Ti', 1735, 105, 'rojo', 9)
