@@ -1,0 +1,497 @@
+{
+ "alineacion": "voz/bc.json",
+ "audio": "voz/bc.mp3",
+ "vel_letra": 0.03,
+ "sin_recolor": [
+  "es_",
+  "br_"
+ ],
+ "subtitulos": {
+  "y": 250,
+  "tam": 88,
+  "max": 3,
+  "contorno": 14,
+  "mayusculas": true,
+  "cola": 0.2,
+  "colores": {
+   "ROSA": [
+    255,
+    100,
+    205
+   ],
+   "SENOR": [
+    255,
+    226,
+    40
+   ]
+  }
+ },
+ "duracion": 45.29,
+ "planos": [
+  {
+   "t0": 0,
+   "fondo": "img/es_charla.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.6,
+   "hablan": {
+    "ROSA": {
+     "img/es_charla.jpg": [
+      "img/cv_rboca.png"
+     ]
+    },
+    "SENOR": {
+     "img/es_charla.jpg": [
+      "img/cv_sboca.png"
+     ]
+    }
+   },
+   "vivas": {
+    "SENOR": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_s_parp.png"
+    },
+    "ROSA": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_r_parp.png"
+    }
+   },
+   "gestos": [
+    {
+     "t0": 0,
+     "t1": 1.4729999999999999,
+     "quien": "ROSA",
+     "img": "img/cv_r_senala.png"
+    },
+    {
+     "t0": 1.4729999999999999,
+     "t1": 4.004,
+     "quien": "SENOR",
+     "img": "img/cv_s_baston.png"
+    }
+   ],
+   "sub_y": 300
+  },
+  {
+   "t0": 5.745,
+   "fondo": "img/br_primera.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 6.885,
+   "fondo": "img/es_charla.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.6,
+   "hablan": {
+    "ROSA": {
+     "img/es_charla.jpg": [
+      "img/cv_rboca.png"
+     ]
+    },
+    "SENOR": {
+     "img/es_charla.jpg": [
+      "img/cv_sboca.png"
+     ]
+    }
+   },
+   "vivas": {
+    "SENOR": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_s_parp.png"
+    },
+    "ROSA": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_r_parp.png"
+    }
+   },
+   "gestos": [
+    {
+     "t0": 6.885,
+     "t1": 8.345,
+     "quien": "ROSA",
+     "img": "img/cv_r_palmas.png"
+    },
+    {
+     "t0": 8.345,
+     "t1": 9.216,
+     "quien": "SENOR",
+     "img": "img/cv_s_dedo.png"
+    }
+   ],
+   "sub_y": 300
+  },
+  {
+   "t0": 9.216,
+   "fondo": "img/br_pesetas.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 10.784,
+   "fondo": "img/es_charla.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.6,
+   "hablan": {
+    "ROSA": {
+     "img/es_charla.jpg": [
+      "img/cv_rboca.png"
+     ]
+    },
+    "SENOR": {
+     "img/es_charla.jpg": [
+      "img/cv_sboca.png"
+     ]
+    }
+   },
+   "vivas": {
+    "SENOR": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_s_parp.png"
+    },
+    "ROSA": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_r_parp.png"
+    }
+   },
+   "gestos": [
+    {
+     "t0": 10.784,
+     "t1": 14.102,
+     "quien": "ROSA",
+     "img": "img/cv_r_ilusion.png"
+    },
+    {
+     "t0": 14.102,
+     "t1": 14.81,
+     "quien": "SENOR",
+     "img": "img/cv_s_dedo.png"
+    }
+   ],
+   "sub_y": 300
+  },
+  {
+   "t0": 14.81,
+   "fondo": "img/br_proteccion.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 17.099,
+   "fondo": "img/es_charla.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.6,
+   "hablan": {
+    "ROSA": {
+     "img/es_charla.jpg": [
+      "img/cv_rboca.png"
+     ]
+    },
+    "SENOR": {
+     "img/es_charla.jpg": [
+      "img/cv_sboca.png"
+     ]
+    }
+   },
+   "vivas": {
+    "SENOR": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_s_parp.png"
+    },
+    "ROSA": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_r_parp.png"
+    }
+   },
+   "gestos": [
+    {
+     "t0": 17.099,
+     "t1": 18.374000000000002,
+     "quien": "ROSA",
+     "img": "img/cv_r_palmas.png"
+    },
+    {
+     "t0": 18.374000000000002,
+     "t1": 20.522000000000002,
+     "quien": "SENOR",
+     "img": "img/cv_s_dagual.png"
+    }
+   ],
+   "sub_y": 300
+  },
+  {
+   "t0": 20.522000000000002,
+   "fondo": "img/br_fondo.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 23.831000000000003,
+     "fondo": "img/br_fondo_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 24.981,
+   "fondo": "img/es_charla.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.6,
+   "hablan": {
+    "ROSA": {
+     "img/es_charla.jpg": [
+      "img/cv_rboca.png"
+     ]
+    },
+    "SENOR": {
+     "img/es_charla.jpg": [
+      "img/cv_sboca.png"
+     ]
+    }
+   },
+   "vivas": {
+    "SENOR": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_s_parp.png"
+    },
+    "ROSA": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_r_parp.png"
+    }
+   },
+   "gestos": [
+    {
+     "t0": 24.981,
+     "t1": 27.602,
+     "quien": "ROSA",
+     "img": "img/cv_r_palmas.png"
+    },
+    {
+     "t0": 27.602,
+     "t1": 29.217000000000002,
+     "quien": "SENOR",
+     "img": "img/cv_s_tu.png"
+    }
+   ],
+   "sub_y": 300
+  },
+  {
+   "t0": 28.659000000000002,
+   "fondo": "img/es_charla.jpg",
+   "zoom": 1.55,
+   "cx": 0.6,
+   "cy": 0.5,
+   "hablan": {
+    "ROSA": {
+     "img/es_charla.jpg": [
+      "img/cv_rboca.png"
+     ]
+    },
+    "SENOR": {
+     "img/es_charla.jpg": [
+      "img/cv_sboca.png"
+     ]
+    }
+   },
+   "vivas": {
+    "SENOR": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_s_parp.png"
+    },
+    "ROSA": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_r_parp.png"
+    }
+   },
+   "gestos": [
+    {
+     "t0": 28.659000000000002,
+     "t1": 29.217000000000002,
+     "quien": "SENOR",
+     "img": "img/cv_s_tu.png"
+    }
+   ],
+   "sub_y": 300
+  },
+  {
+   "t0": 29.217000000000002,
+   "fondo": "img/es_pprosa.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_pprosa.jpg": [
+      "img/es_pprosa_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 31.134,
+   "fondo": "img/es_charla.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.6,
+   "hablan": {
+    "ROSA": {
+     "img/es_charla.jpg": [
+      "img/cv_rboca.png"
+     ]
+    },
+    "SENOR": {
+     "img/es_charla.jpg": [
+      "img/cv_sboca.png"
+     ]
+    }
+   },
+   "vivas": {
+    "SENOR": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_s_parp.png"
+    },
+    "ROSA": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_r_parp.png"
+    }
+   },
+   "gestos": [
+    {
+     "t0": 31.134,
+     "t1": 99,
+     "quien": "SENOR",
+     "img": "img/cv_s_pecho.png"
+    }
+   ],
+   "sub_y": 300
+  },
+  {
+   "t0": 32.446000000000005,
+   "fondo": "img/br_sarten.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 36.370000000000005,
+     "fondo": "img/br_sarten_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 37.289,
+   "fondo": "img/es_pprosa.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_pprosa.jpg": [
+      "img/es_pprosa_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 39.539,
+   "fondo": "img/es_charla.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.6,
+   "hablan": {
+    "ROSA": {
+     "img/es_charla.jpg": [
+      "img/cv_rboca.png"
+     ]
+    },
+    "SENOR": {
+     "img/es_charla.jpg": [
+      "img/cv_sboca.png"
+     ]
+    }
+   },
+   "vivas": {
+    "SENOR": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_s_parp.png"
+    },
+    "ROSA": {
+     "habla": [],
+     "escucha": [],
+     "parpadeo": "img/cv_r_parp.png"
+    }
+   },
+   "gestos": [
+    {
+     "t0": 39.539,
+     "t1": 99,
+     "quien": "SENOR",
+     "img": "img/cv_s_pecho.png"
+    }
+   ],
+   "sub_y": 300
+  },
+  {
+   "t0": 42.151,
+   "fondo": "img/es_llaves.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "SENOR": {
+     "img/es_llaves.jpg": [
+      "img/es_llaves_boca.png"
+     ],
+     "img/es_llaves_b.jpg": [
+      "img/es_llaves_boca.png"
+     ]
+    }
+   },
+   "alterna": {
+    "imgs": [
+     "img/es_llaves.jpg",
+     "img/es_llaves_b.jpg"
+    ],
+    "cada": 0.45
+   }
+  }
+ ]
+}

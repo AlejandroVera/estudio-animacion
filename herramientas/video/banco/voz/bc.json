@@ -1,0 +1,951 @@
+{
+"palabras": [
+{
+"texto": "¿Qué",
+"inicio": 0.0,
+"fin": 0.151,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "están",
+"inicio": 0.174,
+"fin": 0.372,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "construyendo?",
+"inicio": 0.418,
+"fin": 1.393,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Pisos.",
+"inicio": 1.553,
+"fin": 2.308,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Ciento",
+"inicio": 2.517,
+"fin": 2.969,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "veinte.",
+"inicio": 3.027,
+"fin": 3.643,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Vengo",
+"inicio": 4.084,
+"fin": 4.363,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "a",
+"inicio": 4.386,
+"fin": 4.409,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "verlos",
+"inicio": 4.444,
+"fin": 4.85,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "desde",
+"inicio": 4.908,
+"fin": 5.129,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "que",
+"inicio": 5.187,
+"fin": 5.268,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "pusieron",
+"inicio": 5.315,
+"fin": 5.709,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "la",
+"inicio": 5.733,
+"fin": 5.779,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "primera",
+"inicio": 5.825,
+"fin": 6.116,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "piedra.",
+"inicio": 6.162,
+"fin": 6.685,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "¿Y",
+"inicio": 6.965,
+"fin": 7.174,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "cuándo",
+"inicio": 7.255,
+"fin": 7.511,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "fue",
+"inicio": 7.569,
+"fin": 7.754,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "eso?",
+"inicio": 7.778,
+"fin": 8.265,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Cuando",
+"inicio": 8.425,
+"fin": 8.704,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "todavía",
+"inicio": 8.75,
+"fin": 9.11,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "se",
+"inicio": 9.156,
+"fin": 9.249,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "pagaba",
+"inicio": 9.296,
+"fin": 9.586,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "en",
+"inicio": 9.621,
+"fin": 9.667,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "pesetas.",
+"inicio": 9.737,
+"fin": 10.584,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "¡Pues",
+"inicio": 10.864,
+"fin": 11.189,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "igual",
+"inicio": 11.259,
+"fin": 11.456,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "me",
+"inicio": 11.503,
+"fin": 11.561,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "apunto",
+"inicio": 11.584,
+"fin": 11.886,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "a",
+"inicio": 11.944,
+"fin": 11.967,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "uno!",
+"inicio": 12.037,
+"fin": 12.269,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "¿Son",
+"inicio": 12.304,
+"fin": 12.547,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "de",
+"inicio": 12.594,
+"fin": 12.652,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "protección",
+"inicio": 12.698,
+"fin": 13.105,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "oficial?",
+"inicio": 13.14,
+"fin": 14.022,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Sí,",
+"inicio": 14.182,
+"fin": 14.472,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "sí.",
+"inicio": 14.495,
+"fin": 14.809,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Protegen",
+"inicio": 14.89,
+"fin": 15.343,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "el",
+"inicio": 15.401,
+"fin": 15.447,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "precio,",
+"inicio": 15.494,
+"fin": 15.912,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "para",
+"inicio": 15.935,
+"fin": 16.098,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "que",
+"inicio": 16.132,
+"fin": 16.202,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "no",
+"inicio": 16.249,
+"fin": 16.318,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "baje.",
+"inicio": 16.365,
+"fin": 16.899,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "¿Y",
+"inicio": 17.179,
+"fin": 17.423,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "cuánto",
+"inicio": 17.504,
+"fin": 17.759,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "cuestan?",
+"inicio": 17.806,
+"fin": 18.294,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Da",
+"inicio": 18.454,
+"fin": 18.628,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "igual,",
+"inicio": 18.651,
+"fin": 19.104,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "ya",
+"inicio": 19.185,
+"fin": 19.302,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "no",
+"inicio": 19.336,
+"fin": 19.406,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "queda",
+"inicio": 19.441,
+"fin": 19.603,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "ninguno.",
+"inicio": 19.638,
+"fin": 20.184,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Se",
+"inicio": 20.428,
+"fin": 20.567,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "vendieron",
+"inicio": 20.602,
+"fin": 21.008,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "todos",
+"inicio": 21.078,
+"fin": 21.461,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "antes",
+"inicio": 21.507,
+"fin": 21.844,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "de",
+"inicio": 21.879,
+"fin": 21.925,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "hacer",
+"inicio": 21.96,
+"fin": 22.169,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "el",
+"inicio": 22.204,
+"fin": 22.25,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "agujero.",
+"inicio": 22.297,
+"fin": 22.924,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "A",
+"inicio": 23.133,
+"fin": 23.214,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "un",
+"inicio": 23.33,
+"fin": 23.423,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "fondo",
+"inicio": 23.493,
+"fin": 23.771,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "de",
+"inicio": 23.818,
+"fin": 23.876,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Luxemburgo.",
+"inicio": 23.911,
+"fin": 24.781,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "¿Y",
+"inicio": 25.061,
+"fin": 25.305,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "para",
+"inicio": 25.386,
+"fin": 25.549,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "qué",
+"inicio": 25.595,
+"fin": 25.665,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "quiere",
+"inicio": 25.711,
+"fin": 25.874,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "un",
+"inicio": 25.897,
+"fin": 25.943,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "fondo",
+"inicio": 26.001,
+"fin": 26.234,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "ciento",
+"inicio": 26.268,
+"fin": 26.512,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "veinte",
+"inicio": 26.535,
+"fin": 26.733,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "pisos?",
+"inicio": 26.768,
+"fin": 27.522,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Para",
+"inicio": 27.682,
+"fin": 27.937,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "alquilártelos",
+"inicio": 27.961,
+"fin": 28.599,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "a",
+"inicio": 28.657,
+"fin": 28.68,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "ti.",
+"inicio": 28.739,
+"fin": 29.017,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Así",
+"inicio": 29.297,
+"fin": 29.564,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "no",
+"inicio": 29.622,
+"fin": 29.692,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "hay",
+"inicio": 29.727,
+"fin": 29.808,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "quién",
+"inicio": 29.854,
+"fin": 30.028,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "ahorre",
+"inicio": 30.086,
+"fin": 30.319,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "para",
+"inicio": 30.354,
+"fin": 30.493,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "comprar.",
+"inicio": 30.528,
+"fin": 30.934,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Yo",
+"inicio": 31.214,
+"fin": 31.4,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "me",
+"inicio": 31.458,
+"fin": 31.539,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "compré",
+"inicio": 31.586,
+"fin": 31.887,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "el",
+"inicio": 31.911,
+"fin": 31.98,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "mío",
+"inicio": 32.062,
+"fin": 32.224,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "a",
+"inicio": 32.247,
+"fin": 32.271,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "los",
+"inicio": 32.305,
+"fin": 32.456,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "veinticinco.",
+"inicio": 32.526,
+"fin": 33.397,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Con",
+"inicio": 33.513,
+"fin": 33.675,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "tres",
+"inicio": 33.757,
+"fin": 33.989,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "años",
+"inicio": 34.035,
+"fin": 34.279,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "de",
+"inicio": 34.314,
+"fin": 34.372,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "sueldo.",
+"inicio": 34.43,
+"fin": 34.999,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Y",
+"inicio": 35.115,
+"fin": 35.185,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "el",
+"inicio": 35.254,
+"fin": 35.324,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "banco",
+"inicio": 35.394,
+"fin": 35.777,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "me",
+"inicio": 35.835,
+"fin": 35.893,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "regaló",
+"inicio": 35.951,
+"fin": 36.23,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "una",
+"inicio": 36.264,
+"fin": 36.404,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "sartén.",
+"inicio": 36.45,
+"fin": 37.089,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "¿Y",
+"inicio": 37.369,
+"fin": 37.555,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "usted",
+"inicio": 37.601,
+"fin": 37.81,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "qué",
+"inicio": 37.833,
+"fin": 37.903,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "hace",
+"inicio": 37.926,
+"fin": 38.077,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "aquí",
+"inicio": 38.112,
+"fin": 38.251,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "todos",
+"inicio": 38.286,
+"fin": 38.449,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "los",
+"inicio": 38.472,
+"fin": 38.576,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "días,",
+"inicio": 38.6,
+"fin": 38.797,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "entonces?",
+"inicio": 38.82,
+"fin": 39.459,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "¿Yo?",
+"inicio": 39.619,
+"fin": 40.176,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Vigilando",
+"inicio": 40.501,
+"fin": 41.001,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "mi",
+"inicio": 41.047,
+"fin": 41.105,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "inversión.",
+"inicio": 41.14,
+"fin": 41.86,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "Me",
+"inicio": 42.011,
+"fin": 42.115,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "he",
+"inicio": 42.138,
+"fin": 42.185,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "comprado",
+"inicio": 42.231,
+"fin": 42.638,
+"tipo": "word",
+"quien": "SENOR"
+},
+{
+"texto": "tres.",
+"inicio": 42.696,
+"fin": 43.288,
+"tipo": "word",
+"quien": "SENOR"
+}
+],
+"frases": [
+{
+"quien": "ROSA",
+"texto": "¿Qué están construyendo?",
+"inicio": 0.0,
+"fin": 1.393
+},
+{
+"quien": "SENOR",
+"texto": "Pisos. Ciento veinte. Vengo a verlos desde que pusieron la primera piedra.",
+"inicio": 1.553,
+"fin": 6.805
+},
+{
+"quien": "ROSA",
+"texto": "¿Y cuándo fue eso?",
+"inicio": 6.965,
+"fin": 8.265
+},
+{
+"quien": "SENOR",
+"texto": "Cuando todavía se pagaba en pesetas.",
+"inicio": 8.425,
+"fin": 10.704
+},
+{
+"quien": "ROSA",
+"texto": "¡Pues igual me apunto a uno! ¿Son de protección oficial?",
+"inicio": 10.864,
+"fin": 14.022
+},
+{
+"quien": "SENOR",
+"texto": "Sí, sí. Protegen el precio, para que no baje.",
+"inicio": 14.182,
+"fin": 17.019
+},
+{
+"quien": "ROSA",
+"texto": "¿Y cuánto cuestan?",
+"inicio": 17.179,
+"fin": 18.294
+},
+{
+"quien": "SENOR",
+"texto": "Da igual, ya no queda ninguno. Se vendieron todos antes de hacer el agujero. A un fondo de Luxemburgo.",
+"inicio": 18.454,
+"fin": 24.901
+},
+{
+"quien": "ROSA",
+"texto": "¿Y para qué quiere un fondo ciento veinte pisos?",
+"inicio": 25.061,
+"fin": 27.522
+},
+{
+"quien": "SENOR",
+"texto": "Para alquilártelos a ti.",
+"inicio": 27.682,
+"fin": 29.137
+},
+{
+"quien": "ROSA",
+"texto": "Así no hay quién ahorre para comprar.",
+"inicio": 29.297,
+"fin": 31.054
+},
+{
+"quien": "SENOR",
+"texto": "Yo me compré el mío a los veinticinco. Con tres años de sueldo. Y el banco me regaló una sartén.",
+"inicio": 31.214,
+"fin": 37.209
+},
+{
+"quien": "ROSA",
+"texto": "¿Y usted qué hace aquí todos los días, entonces?",
+"inicio": 37.369,
+"fin": 39.459
+},
+{
+"quien": "SENOR",
+"texto": "¿Yo? Vigilando mi inversión. Me he comprado tres.",
+"inicio": 39.619,
+"fin": 43.408
+}
+]
+}

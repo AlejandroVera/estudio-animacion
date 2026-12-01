@@ -1,0 +1,82 @@
+"""Plan del sketch vertical «El banco» (Chico rosa + el señor, sentados frente a una obra). Montar con
+herramientas/shorts/montar_vertical.py plan.json salida.mp4. Todos los tiempos salen de la voz (L[i] = inicio de la frase i)."""
+import json, os
+I = 'img/'
+VOZ = json.load(open('voz/bc.json'))
+L = [f['inicio'] for f in VOZ['frases']]
+PAL = VOZ['palabras']
+lim = lambda x: x.strip('¿?¡!.,;:…«»"').lower()
+
+
+def T(palabra, n=0):
+    return [p['inicio'] for p in PAL if lim(p['texto']) == lim(palabra)][n]
+
+
+C = I + 'cv_'
+VIVAS = {'SENOR': {'habla': [], 'escucha': [], 'parpadeo': C + 's_parp.png'},
+         'ROSA': {'habla': [], 'escucha': [], 'parpadeo': C + 'r_parp.png'}}
+
+
+def G(t0, t1, quien, n):
+    return {'t0': t0, 't1': t1, 'quien': quien, 'img': C + n + '.png'}
+
+
+def charla(t0, gestos=(), **k):
+    d = {'t0': t0, 'fondo': I + 'es_charla.jpg', 'zoom': 1.08, 'cx': 0.5, 'cy': 0.6,
+         'hablan': {'ROSA': {I + 'es_charla.jpg': [C + 'rboca.png']}, 'SENOR': {I + 'es_charla.jpg': [C + 'sboca.png']}},
+         'vivas': VIVAS, 'gestos': list(gestos), 'sub_y': 300}
+    d.update(k)
+    return d
+
+
+def esc(n, t0, hablan=None, **k):
+    d = {'t0': t0, 'fondo': I + n + '.jpg', 'zoom': 1.0, 'cx': 0.5, 'cy': 0.5, 'bocas': {}, 'habla': bool(hablan)}
+    if hablan:
+        d['hablan'] = {q: {I + x + '.jpg': [I + cp + '_boca.png'] for x, cp in m.items()} for q, m in hablan.items()}
+    d.update(k)
+    return d
+
+
+def ch(t, n): return {'t': t, 'fondo': I + n + '.jpg'}
+def alt(a, b_, cada): return {'imgs': [I + a + '.jpg', I + b_ + '.jpg'], 'cada': cada}
+
+
+c = 0.08
+P = [
+    charla(0, [G(0, L[1] - c, 'ROSA', 'r_senala'),                                   # «¿qué están construyendo?»
+               G(L[1] - c, T('vengo') - c, 'SENOR', 's_baston')]),                  # «pisos. ciento veinte»
+    esc('br_primera', T('primera') - c),                                            # «desde que pusieron la primera piedra»
+    charla(L[2] - c, [G(L[2] - c, L[3] - c, 'ROSA', 'r_palmas'),                    # «¿y cuándo fue eso?»
+                      G(L[3] - c, T('pagaba') - c, 'SENOR', 's_dedo')]),
+    esc('br_pesetas', T('pagaba') - c),                                             # «se pagaba en pesetas»
+    charla(L[4] - c, [G(L[4] - c, L[5] - c, 'ROSA', 'r_ilusion'),                   # «¡pues igual me apunto!»
+                      G(L[5] - c, T('protegen') - c, 'SENOR', 's_dedo')]),          # «sí, sí»
+    esc('br_proteccion', T('protegen') - c),                                        # «protegen el precio, para que no baje»
+    charla(L[6] - c, [G(L[6] - c, L[7] - c, 'ROSA', 'r_palmas'),                    # «¿y cuánto cuestan?»
+                      G(L[7] - c, T('vendieron') - c, 'SENOR', 's_dagual')]),       # «da igual, ya no queda ninguno»
+    esc('br_fondo', T('vendieron') - c, cambios=[ch(T('luxemburgo') - c, 'br_fondo_b')]),   # «…a un fondo de Luxemburgo»
+    charla(L[8] - c, [G(L[8] - c, L[9] - c, 'ROSA', 'r_palmas'),                    # «¿y para qué quiere…?»
+                      G(L[9] - c, L[10] - c, 'SENOR', 's_tu')]),                    # «para alquilártelos a ti»
+    charla(T('ti') - c, [G(T('ti') - c, L[10] - c, 'SENOR', 's_tu')], zoom=1.55, cx=0.6, cy=0.5),   # golpe en «a ti»
+    esc('es_pprosa', L[10] - c, {'ROSA': {'es_pprosa': 'es_pprosa'}}),              # «así no hay quién ahorre»
+    charla(L[11] - c, [G(L[11] - c, 99, 'SENOR', 's_pecho')]),                      # «yo me compré el mío…»
+    esc('br_sarten', T('veinticinco') - c, cambios=[ch(T('sartén') - c, 'br_sarten_b')]),   # «a los veinticinco… una sartén»
+    esc('es_pprosa', L[12] - c, {'ROSA': {'es_pprosa': 'es_pprosa'}}),              # (suspira) «¿y usted qué hace aquí…?»
+    charla(L[13] - c, [G(L[13] - c, 99, 'SENOR', 's_pecho')]),                      # «¿yo? vigilando mi inversión»
+    esc('es_llaves', T('comprado') - c, {'SENOR': {'es_llaves': 'es_llaves', 'es_llaves_b': 'es_llaves'}},
+        alterna=alt('es_llaves', 'es_llaves_b', 0.45)),                             # «me he comprado tres»
+]
+FIN = PAL[-1]['fin'] + 2.0
+EF = [[0.0, 'obra', -20, round(FIN, 2)], [T('primera') - 0.1, 'telarana', -12], [T('pagaba') - 0.1, 'retro', -13],
+      [T('protegen'), 'cadenas', -11], [T('vendieron') - 0.1, 'whoosh2', -13], [T('luxemburgo') - 0.05, 'sello', -9],
+      [T('ti') - 0.08, 'whoosh2', -16], [L[10] - 0.12, 'whoosh', -13], [T('veinticinco') - 0.12, 'whoosh2', -13],
+      [T('sartén') - 0.05, 'sarten', -9], [L[12] - 0.5, 'suspiro', -11], [T('comprado') - 0.1, 'whoosh', -13],
+      [T('tres') + 0.1, 'llaves', -9], [PAL[-1]['fin'] + 0.3, 'ding', -12],
+      [T('pagaba') - 0.12, 'whoosh', -14], [T('protegen') - 0.12, 'whoosh', -14], [T('primera') - 0.12, 'whoosh2', -14]]
+json.dump({'nivel': -24, 'efectos': [[round(e[0], 2)] + e[1:] for e in sorted(EF)]}, open('efectos/efectos.json', 'w'))
+json.dump({'alineacion': 'voz/bc.json', 'audio': 'voz/bc.mp3', 'vel_letra': 0.03, 'sin_recolor': ['es_', 'br_'],
+           'subtitulos': {'y': 250, 'tam': 88, 'max': 3, 'contorno': 14, 'mayusculas': True, 'cola': 0.2,
+                          'colores': {'ROSA': [255, 100, 205], 'SENOR': [255, 226, 40]}},
+           'duracion': round(FIN, 2), 'planos': P}, open('plan.json', 'w'), indent=1, ensure_ascii=False)
+for p in P:
+    print(round(p['t0'], 2), os.path.basename(p['fondo']), p.get('zoom'))

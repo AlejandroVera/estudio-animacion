@@ -1,0 +1,30 @@
+referencias: chico 526b9089-06aa-4e10-b5bd-f7a4e24b926b, veterano y chico (plano fijo de El veterano) 8937ff90-172a-442e-9af8-475d346c1e3f
+voces: ROSA Aaron t9LRTh3y1ioN00e9wsNh, SENOR Gaspar nMvZRihyU408YNgNXHuX
+mf_1 3a437e34-4c13-4226-aad7-ae2faa2be68f
+mf_2 324dad22-f77b-42a2-a089-0aca79fe2e10
+mf_3 702c0b9d-d1b1-4b20-a8aa-063d078990f0
+br_primera d1657f9a-4dac-4290-8bdf-de77c417a795
+br_pesetas 950b023b-a3e0-4e5a-b6f2-b0dfed5b4c6e
+br_fondo 02b20e69-2600-46f2-b0cb-816bbc58f0f8
+br_sarten e1a300df-a859-4679-8950-e5b09e3c1af1
+cv_r_senala 518f46e4-5b87-4b9b-adef-0988731f17d9
+cv_r_palmas d27a329b-feac-4dea-9ed9-953e0f10bdb2
+cv_r_cruzado af0ffad6-6ccd-47fd-b6d7-5d28b996ddf3
+cv_s_baston 418b1351-1518-4945-8a86-0ad9b2e9cfc3
+cv_s_dedo 265f445f-99d6-4268-b917-e1d9d90217be
+cv_s_dagual ea9aee7d-2da1-4028-92c7-fd8b3feab6b5
+cv_s_tu 0129b054-1d1a-433a-ba53-c96ca5c2eb5a
+cv_s_pecho e8bcd9d6-3e9e-49cc-a46f-002f44222e16
+cv_rboca f82b6bd9-8002-4cfb-b6de-b1450d27225b
+cv_sboca 617573fc-564e-404a-9b2b-ba7255283665
+cv_parp eed6107e-007f-40f1-b954-3ba940a47894
+es_pprosa d61889ad-dc41-48d6-8bfd-5390638659dd
+es_llaves 6fe8f83e-4387-4d35-ba92-8c36efd18575
+br_proteccion e504a5a1-8571-4340-ad01-8c0846e0580e
+cv_r_ilusion 79a259e5-6b65-4455-9126-de2ff16378c5
+es_pprosa_bk 816d0eae-40ce-4942-aa13-65fed9033156
+es_llaves_bk 8bf34470-cd2d-494f-8e04-006953eab81b
+es_llaves_b 82c0db94-294d-4757-af2e-d1f684add5a3
+br_primera_b 312c44ab-d7f0-4c2c-aaf9-b1af651680b9
+br_fondo_b f86c5c52-988f-4db0-b302-1607c1ef3ce3
+br_sarten_b 0b041dff-63d7-4b98-a317-e20b5d4b74c7
