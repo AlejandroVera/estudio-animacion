@@ -47,8 +47,9 @@ P = [
                G(L[1] - c, T('vengo') - c, 'SENOR', 's_baston')]),                  # «pisos. ciento veinte»
     esc('br_primera', T('primera') - c),                                            # «desde que pusieron la primera piedra»
     charla(L[2] - c, [G(L[2] - c, L[3] - c, 'ROSA', 'r_palmas'),                    # «¿y cuándo fue eso?»
-                      G(L[3] - c, T('pagaba') - c, 'SENOR', 's_dedo')]),
-    esc('br_pesetas', T('pagaba') - c),                                             # «se pagaba en pesetas»
+                      G(L[3] - c, L[3] - c, 'SENOR', 's_dedo')]),
+    esc('br_pesetas', L[3] - c, zoom=1.9, cx=0.6, cy=0.25),                        # «cuando todavía…»: él en el banco ante el solar vacío
+    esc('br_pesetas', T('pesetas') - c, zoom=1.9, cx=0.4, cy=0.75),                 # «…en pesetas»: paga en el kiosco con 100 pesetas
     charla(L[4] - c, [G(L[4] - c, L[5] - c, 'ROSA', 'r_ilusion'),                   # «¡pues igual me apunto!»
                       G(L[5] - c, T('protegen') - c, 'SENOR', 's_dedo')]),          # «sí, sí»
     esc('br_proteccion', T('protegen') - c),                                        # «protegen el precio, para que no baje»
@@ -67,12 +68,12 @@ P = [
         alterna=alt('es_llaves', 'es_llaves_b', 0.45)),                             # «me he comprado tres»
 ]
 FIN = PAL[-1]['fin'] + 2.0
-EF = [[0.0, 'obra', -20, round(FIN, 2)], [T('primera') - 0.1, 'telarana', -12], [T('pagaba') - 0.1, 'retro', -13],
+EF = [[0.0, 'obra', -20, round(FIN, 2)], [T('primera') - 0.1, 'telarana', -12], [T('pesetas') + 0.25, 'caja', -18],
       [T('protegen'), 'cadenas', -11], [T('vendieron') - 0.1, 'whoosh2', -13], [T('luxemburgo') - 0.05, 'sello', -9],
       [T('ti') - 0.08, 'whoosh2', -16], [L[10] - 0.12, 'whoosh', -13], [T('veinticinco') - 0.12, 'whoosh2', -13],
       [T('sartén') - 0.05, 'sarten', -9], [L[12] - 0.5, 'suspiro', -11], [T('comprado') - 0.1, 'whoosh', -13],
       [T('tres') + 0.1, 'llaves', -9], [PAL[-1]['fin'] + 0.3, 'ding', -12],
-      [T('pagaba') - 0.12, 'whoosh', -14], [T('protegen') - 0.12, 'whoosh', -14], [T('primera') - 0.12, 'whoosh2', -14]]
+      [L[3] - 0.12, 'whoosh', -16], [T('protegen') - 0.12, 'whoosh', -14], [T('primera') - 0.12, 'whoosh2', -14]]
 json.dump({'nivel': -24, 'efectos': [[round(e[0], 2)] + e[1:] for e in sorted(EF)]}, open('efectos/efectos.json', 'w'))
 json.dump({'alineacion': 'voz/bc.json', 'audio': 'voz/bc.mp3', 'vel_letra': 0.03, 'sin_recolor': ['es_', 'br_'],
            'subtitulos': {'y': 250, 'tam': 88, 'max': 3, 'contorno': 14, 'mayusculas': True, 'cola': 0.2,

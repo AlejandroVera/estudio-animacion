@@ -143,3 +143,8 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   caja de la boca a la cara de quien habla (la caja antigua cogía la cabeza vieja del otro y la pegaba encima). Al
   rellenar los bordes negros que deja la alineación, borde = filas/columnas CASI ENTERAS negras (con «casi ninguna
   negra» se tomaban por borde las filas con trazos y se emborronaba media imagen). Mirar el dibujo final ENTERO.
+- «El banco» (2026-12-01): revisar las MANOS también en los primeros planos de remate (el señor con las llaves tenía dos
+  manos en el bastón y otra con las llaves) y en las ediciones «levanta X como un trofeo» (queda la mano que lo recibía:
+  pedir «the clerk has let go… exactly two arms» ). Ningún efecto con música encima de una frase (la musiquilla retro
+  pisaba «pagaba en pesetas»: «el audio entra mal»). Los textos que la IA pone en inglés en carteles/sellos se cambian
+  por código al castellano (PAID → VENDIDO).
