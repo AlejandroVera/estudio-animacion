@@ -61,8 +61,9 @@ P = [
     esc('es_hucha', L[10] - c, {'ROSA': {'es_hucha': 'es_hucha', 'es_hucha_b': 'es_hucha'}},
         alterna=alt('es_hucha', 'es_hucha_b', 0.3)),                                # «así no hay quién ahorre»: la hucha vacía, sale una polilla
     charla(L[11] - c, [G(L[11] - c, 99, 'SENOR', 's_pecho')]),                      # «yo me compré el mío…»
-    esc('br_sarten', T('veinticinco') - c, cambios=[ch(T('sartén') - c, 'br_sarten_b')]),   # «a los veinticinco… una sartén»
-    esc('es_pprosa', L[12] - c, {'ROSA': {'es_pprosa': 'es_pprosa'}}),              # (suspira) «¿y usted qué hace aquí…?»
+    esc('br_sarten', T('veinticinco') - c),
+    esc('br_sarten', T('sartén') - c, zoom=1.6, cx=0.4, cy=0.5),                 # golpe a la sartén   # «a los veinticinco… una sartén»
+    charla(L[12] - c, [G(L[12] - c, L[13] - c, 'ROSA', 'r_cruzado')]),               # (suspira) «¿y usted qué hace aquí…?»: los dos en el banco
     charla(L[13] - c, [G(L[13] - c, 99, 'SENOR', 's_pecho')]),                      # «¿yo? vigilando mi inversión»
     esc('es_llaves', T('comprado') - c, {'SENOR': {'es_llaves': 'es_llaves', 'es_llaves_b': 'es_llaves'}},
         alterna=alt('es_llaves', 'es_llaves_b', 0.45)),                             # «me he comprado tres»
