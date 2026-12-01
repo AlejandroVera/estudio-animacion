@@ -17,3 +17,6 @@ k = np.ones(int(0.03 * SR)) / int(0.03 * SR); g = np.convolve(g, k, 'same')
 y = x * g; y *= min(1, 0.95 * 32767 / np.abs(y).max())
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-b:a', '192k', 'voz/bc.mp3'],
                input=y.astype(np.int16).tobytes(), check=True)
+# los tiempos van SIEMPRE con el audio (si no, al rehacer una frase el vídeo se desincroniza)
+import shutil
+shutil.copy('voz/bc_v0.json', 'voz/bc.json')

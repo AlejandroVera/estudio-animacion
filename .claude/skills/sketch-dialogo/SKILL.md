@@ -148,3 +148,6 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   pedir «the clerk has let go… exactly two arms» ). Ningún efecto con música encima de una frase (la musiquilla retro
   pisaba «pagaba en pesetas»: «el audio entra mal»). Los textos que la IA pone en inglés en carteles/sellos se cambian
   por código al castellano (PAID → VENDIDO).
+- «El banco» («no está bien sincronizado»): al rehacer una frase de voz, el audio igualado y su JSON de tiempos tienen que
+  salir JUNTOS del mismo paso (`igualar.py` copia `bc_v0.json` → `bc.json`); si no, el vídeo usa los tiempos viejos y todo
+  lo de después de la frase va desfasado. Comprobar con `voz.py comprobar entrega.mp4 t0 t1` en los tramos tocados.
