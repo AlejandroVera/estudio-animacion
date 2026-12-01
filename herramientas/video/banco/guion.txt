@@ -5,9 +5,9 @@ SENOR: Pisos. Ciento veinte. Vengo a verlos desde que pusieron la primera piedra
 ROSA: ¿Y cuándo fue eso?
 SENOR: Cuando todavía se pagaba en pesetas.
 ROSA: ¡Pues igual me apunto a uno! ¿Son de protección oficial?
-SENOR: Sí, sí. Protegen el precio, para que no baje.
+SENOR: Sí, sí… Protegen el precio. Para que no baje.
 ROSA: ¿Y cuánto cuestan?
-SENOR: Da igual, ya no queda ninguno. Se vendieron todos antes de hacer el agujero. A un fondo de Luxemburgo.
+SENOR: Da igual, ya no queda ninguno. Se vendieron todos antes de hacer el agujero… A un fondo de Luxemburgo.
 ROSA: ¿Y para qué quiere un fondo ciento veinte pisos?
 SENOR: Para alquilártelos a ti.
 ROSA: Así no hay quién ahorre para comprar.
