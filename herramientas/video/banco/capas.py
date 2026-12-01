@@ -46,6 +46,8 @@ def capa(nom):
     e = np.asarray(alineada(nom, A)).astype(int)
     d = np.abs(a - e).max(2) > 45
     lado = lado_chico if quien == 'ROSA' else lado_vet
+    if nom == 'cv_s_baston':   # el bastón alzado sube por encima de la línea de corte: se deja entrar su zona
+        lado = lado | ((yy > int(0.28 * H)) & (xx > int(0.5 * W)) & (xx < int(0.9 * W)))
     d &= lado
     if quien == 'VET':
         d &= ~cab_vet
