@@ -5,9 +5,10 @@ import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
 
-BASES = {n: n for n in ['es_pprosa', 'es_llaves', 'br_primera', 'br_pesetas', 'br_proteccion', 'br_fondo', 'br_sarten']}
-VARIANTES = {'es_llaves_b': 'es_llaves', 'br_fondo_b': 'br_fondo', 'br_sarten_b': 'br_sarten'}
-BOCAS = {'es_pprosa': ('es_pprosa_bk', (0.4, 0.75, 0.4, 0.62)), 'es_llaves': ('es_llaves_bk', (0.5, 0.95, 0.4, 0.6))}
+BASES = {n: n for n in ['es_pprosa', 'es_llaves', 'br_primera', 'br_pesetas', 'br_proteccion', 'br_fondo', 'br_sarten', 'br_alquiler', 'es_hucha']}
+VARIANTES = {'es_llaves_b': 'es_llaves', 'br_fondo_b': 'br_fondo', 'br_sarten_b': 'br_sarten', 'br_alquiler_b': 'br_alquiler', 'es_hucha_b': 'es_hucha'}
+BOCAS = {'es_pprosa': ('es_pprosa_bk', (0.4, 0.75, 0.4, 0.62)), 'es_llaves': ('es_llaves_bk', (0.5, 0.95, 0.4, 0.6)),
+         'es_hucha': ('es_hucha_bk', (0.08, 0.45, 0.44, 0.58))}
 
 
 def carga(n, tam=None):

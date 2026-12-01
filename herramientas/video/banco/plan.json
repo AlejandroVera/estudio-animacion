@@ -296,62 +296,31 @@
    "gestos": [
     {
      "t0": 26.439,
-     "t1": 29.060000000000002,
+     "t1": 99,
      "quien": "ROSA",
      "img": "img/cv_r_palmas.png"
-    },
-    {
-     "t0": 29.060000000000002,
-     "t1": 30.675,
-     "quien": "SENOR",
-     "img": "img/cv_s_tu.png"
     }
    ],
    "sub_y": 300
   },
   {
-   "t0": 30.117,
-   "fondo": "img/es_charla.jpg",
-   "zoom": 1.55,
-   "cx": 0.6,
+   "t0": 29.060000000000002,
+   "fondo": "img/br_alquiler.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
    "cy": 0.5,
-   "hablan": {
-    "ROSA": {
-     "img/es_charla.jpg": [
-      "img/cv_rboca.png"
-     ]
-    },
-    "SENOR": {
-     "img/es_charla.jpg": [
-      "img/cv_sboca.png"
-     ]
-    }
-   },
-   "vivas": {
-    "SENOR": {
-     "habla": [],
-     "escucha": [],
-     "parpadeo": "img/cv_s_parp.png"
-    },
-    "ROSA": {
-     "habla": [],
-     "escucha": [],
-     "parpadeo": "img/cv_r_parp.png"
-    }
-   },
-   "gestos": [
+   "bocas": {},
+   "habla": false,
+   "cambios": [
     {
-     "t0": 30.117,
-     "t1": 30.675,
-     "quien": "SENOR",
-     "img": "img/cv_s_tu.png"
+     "t": 30.117,
+     "fondo": "img/br_alquiler_b.jpg"
     }
-   ],
-   "sub_y": 300
+   ]
   },
   {
    "t0": 30.675,
-   "fondo": "img/es_pprosa.jpg",
+   "fondo": "img/es_hucha.jpg",
    "zoom": 1.0,
    "cx": 0.5,
    "cy": 0.5,
@@ -359,10 +328,20 @@
    "habla": true,
    "hablan": {
     "ROSA": {
-     "img/es_pprosa.jpg": [
-      "img/es_pprosa_boca.png"
+     "img/es_hucha.jpg": [
+      "img/es_hucha_boca.png"
+     ],
+     "img/es_hucha_b.jpg": [
+      "img/es_hucha_boca.png"
      ]
     }
+   },
+   "alterna": {
+    "imgs": [
+     "img/es_hucha.jpg",
+     "img/es_hucha_b.jpg"
+    ],
+    "cada": 0.3
    }
   },
   {

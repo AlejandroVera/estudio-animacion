@@ -33,3 +33,8 @@ br_sarten_b ac283a94-1cbf-426c-8ba1-6c561c963eda (2 brazos)
 es_llaves 53ecadd4-eac8-48a3-a3ea-508da7eaf52a (2 manos)
 es_llaves_bk 633a548c-99a6-482d-badf-04207ace67c7
 es_llaves_b b8d3020f-a915-4ed5-955e-84da302b02c4
+br_alquiler 3cde5403-e6fe-433e-b1ad-74fadec9b3b3
+es_hucha 79472447-65d4-46d6-a17c-09ca1ca378b6
+es_hucha_bk 04ea6baf-08ed-490c-9675-12bd2f9ddfbc
+es_hucha_b 1fcdde94-3490-4b3f-874a-a512fcaf2263
+br_alquiler_b feeff04f-2d3e-4eec-adb1-b625b44cc118

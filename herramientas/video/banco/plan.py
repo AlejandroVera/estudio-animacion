@@ -56,10 +56,10 @@ P = [
     charla(L[6] - c, [G(L[6] - c, L[7] - c, 'ROSA', 'r_palmas'),                    # «¿y cuánto cuestan?»
                       G(L[7] - c, T('vendieron') - c, 'SENOR', 's_dagual')]),       # «da igual, ya no queda ninguno»
     esc('br_fondo', T('vendieron') - c, cambios=[ch(T('luxemburgo') - c, 'br_fondo_b')]),   # «…a un fondo de Luxemburgo»
-    charla(L[8] - c, [G(L[8] - c, L[9] - c, 'ROSA', 'r_palmas'),                    # «¿y para qué quiere…?»
-                      G(L[9] - c, L[10] - c, 'SENOR', 's_tu')]),                    # «para alquilártelos a ti»
-    charla(T('ti') - c, [G(T('ti') - c, L[10] - c, 'SENOR', 's_tu')], zoom=1.55, cx=0.6, cy=0.5),   # golpe en «a ti»
-    esc('es_pprosa', L[10] - c, {'ROSA': {'es_pprosa': 'es_pprosa'}}),              # «así no hay quién ahorre»
+    charla(L[8] - c, [G(L[8] - c, 99, 'ROSA', 'r_palmas')]),                       # «¿y para qué quiere un fondo…?»
+    esc('br_alquiler', L[9] - c, cambios=[ch(T('ti') - c, 'br_alquiler_b')]),  # «para alquilártelos a ti»: el casero de Luxemburgo
+    esc('es_hucha', L[10] - c, {'ROSA': {'es_hucha': 'es_hucha', 'es_hucha_b': 'es_hucha'}},
+        alterna=alt('es_hucha', 'es_hucha_b', 0.3)),                                # «así no hay quién ahorre»: la hucha vacía, sale una polilla
     charla(L[11] - c, [G(L[11] - c, 99, 'SENOR', 's_pecho')]),                      # «yo me compré el mío…»
     esc('br_sarten', T('veinticinco') - c, cambios=[ch(T('sartén') - c, 'br_sarten_b')]),   # «a los veinticinco… una sartén»
     esc('es_pprosa', L[12] - c, {'ROSA': {'es_pprosa': 'es_pprosa'}}),              # (suspira) «¿y usted qué hace aquí…?»
@@ -70,7 +70,7 @@ P = [
 FIN = PAL[-1]['fin'] + 2.0
 EF = [[0.0, 'obra', -20, round(FIN, 2)], [T('primera') - 0.1, 'telarana', -12], [T('pesetas') + 0.25, 'caja', -18],
       [T('protegen'), 'cadenas', -11], [T('vendieron') - 0.1, 'whoosh2', -13], [T('luxemburgo') - 0.05, 'sello', -9],
-      [T('ti') - 0.08, 'whoosh2', -16], [L[10] - 0.12, 'whoosh', -13], [T('veinticinco') - 0.12, 'whoosh2', -13],
+      [L[9] - 0.12, 'whoosh2', -13], [T('ti'), 'caja', -14], [L[10] - 0.12, 'whoosh', -13], [L[10] + 0.2, 'llaves', -20], [T('veinticinco') - 0.12, 'whoosh2', -13],
       [T('sartén') - 0.05, 'sarten', -9], [L[12] - 0.5, 'suspiro', -11], [T('comprado') - 0.1, 'whoosh', -13],
       [T('tres') + 0.1, 'llaves', -9], [PAL[-1]['fin'] + 0.3, 'ding', -12],
       [L[3] - 0.12, 'whoosh', -16], [T('protegen') - 0.12, 'whoosh', -14], [T('primera') - 0.12, 'whoosh2', -14]]
