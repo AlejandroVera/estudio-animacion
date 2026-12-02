@@ -100,7 +100,7 @@
      "x": 540,
      "y": 1600,
      "color": "rojo",
-     "tam": 120,
+     "tam": 92,
      "centro": true,
      "fijo": true,
      "caja": true
@@ -108,7 +108,7 @@
    ]
   },
   {
-   "t0": 7.941,
+   "t0": 8.764999999999999,
    "fondo": "img/es_pide_movil.jpg",
    "zoom": 1.3,
    "cx": 0.4,
@@ -147,7 +147,7 @@
      "x": 540,
      "y": 1600,
      "color": "negro",
-     "tam": 110,
+     "tam": 84,
      "centro": true,
      "fijo": true,
      "caja": true
@@ -180,7 +180,7 @@
      "x": 540,
      "y": 1600,
      "color": "negro",
-     "tam": 110,
+     "tam": 84,
      "centro": true,
      "fijo": true,
      "caja": true
@@ -322,10 +322,10 @@
     {
      "t0": 20.786,
      "texto": "21:05",
-     "x": 540,
-     "y": 300,
+     "x": 880,
+     "y": 1060,
      "color": "negro",
-     "tam": 150,
+     "tam": 130,
      "centro": true,
      "fijo": true,
      "caja": true
@@ -356,10 +356,10 @@
     {
      "t0": 20.786,
      "texto": "21:05",
-     "x": 540,
-     "y": 300,
+     "x": 880,
+     "y": 1060,
      "color": "negro",
-     "tam": 150,
+     "tam": 130,
      "centro": true,
      "fijo": true,
      "caja": true
@@ -480,6 +480,30 @@
      "caja": true
     }
    ]
+  },
+  {
+   "t0": 34.827,
+   "fondo": "img/br_merluza.jpg",
+   "zoom": 1.7,
+   "cx": 0.84,
+   "cy": 0.8,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 30.797,
+     "texto": "21:40",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "cambios": [],
+   "golpe": true
   },
   {
    "t0": 35.408,
@@ -603,10 +627,10 @@
     {
      "t0": 44.515,
      "texto": "22:15",
-     "x": 540,
+     "x": 900,
      "y": 300,
      "color": "negro",
-     "tam": 150,
+     "tam": 115,
      "centro": true,
      "fijo": true,
      "caja": true
@@ -614,10 +638,10 @@
     {
      "t0": 47.129,
      "texto": "x3",
-     "x": 540,
-     "y": 1450,
+     "x": 900,
+     "y": 1180,
      "color": "rojo",
-     "tam": 170,
+     "tam": 150,
      "centro": true,
      "fijo": true,
      "caja": true

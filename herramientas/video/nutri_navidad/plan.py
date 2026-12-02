@@ -57,11 +57,12 @@ P = [
     # «Le dije que sí, que es una cena, no un examen.»
     esc('es_pide_ana', H('le'), ana('es_pide_ana', 'es_pide', capa='es_pide'), zoom=1.55, cx=0.72, cy=0.42,
         alterna=alt(['es_pide_ana', 'es_pide'], 0.6, hasta=H('no')), cambios=[ch(H('no'), 'es_pide_ana')],
-        rotulos=[R(H('examen'), 'NO ES UN EXAMEN', RY, 'rojo', 120)]),
+        rotulos=[R(H('examen'), 'NO ES UN EXAMEN', RY, 'rojo', 92)]),
     # «Y me dice: vale, pero te mando foto de cada plato antes de comérmelo. Por si acaso.»
-    esc('es_pide_movil', T('y', 1) - c, ana('es_pide_movil', 'es_pide', capa='es_pide'), zoom=1.3, cx=0.4, cy=0.45,
+    esc('es_pide_movil', H('vale'),  # «Y me dice:» sigue en Ana: así se lee el rótulo
+        ana('es_pide_movil', 'es_pide', capa='es_pide'), zoom=1.3, cx=0.4, cy=0.45,
         cambios=[ch(H('pero'), 'es_pide_movil')], alterna=alt(['es_pide_movil', 'es_pide'], 0.8, hasta=H('pero')),
-        rotulos=[R(H('cada'), 'FOTO DE CADA PLATO', RY, 'negro', 110)]),
+        rotulos=[R(H('cada'), 'FOTO DE CADA PLATO', RY, 'negro', 84)]),
     # «Nueve menos trece. Foto. Un trozo de pan. ¿Me lo como?»
     esc('br_pan_b', H('nueve'), lor('br_pan', 'br_pan_b', capa='br_pan'), zoom=1.08, cy=0.5,
         cambios=[ch(H('foto', 1), 'br_pan'), ch(T('foto', 1) + 0.35, 'br_pan_b'), ch(H('pan'), 'br_pan'), ch(T('pan') + 0.3, 'br_pan_b')],
@@ -73,7 +74,7 @@ P = [
     # «Nueve y cinco. Langostinos. Seis. Contados.»
     esc('br_langos', H('nueve', 1), alterna=alt(['br_langos', 'br_langos_b'], 0.45, hasta=H('seis')), zoom=1.42, cy=0.62,  # la pancarta (texto raro) queda fuera
         cambios=[ch(H('seis'), 'br_langos_b')],
-        rotulos=[R(H('nueve', 1), '21:05', 300, 'negro', 150), R(H('seis'), '6', 1500, 'rojo', 220)]),
+        rotulos=[R(H('nueve', 1), '21:05', 1060, 'negro', 130, x=880), R(H('seis'), '6', 1500, 'rojo', 220)]),
     # «Y me pregunta si la cabeza cuenta.»
     esc('br_cabeza', Tt('y', T('contados')) - c, alterna=alt(['br_cabeza', 'br_cabeza_b'], 0.55), zoom=1.15, cy=0.4),
     # «Le digo que nadie se come la cabeza.»
@@ -93,7 +94,7 @@ P = [
     # «Diez y cuarto. El postre. Turrón de tres tipos. ¿Cuál puedo comer?»
     esc('br_turron', H('diez', 1), lor('br_turron', 'br_turron_b', capa='br_turron'), zoom=1.08, cy=0.5,
         alterna=alt(['br_turron', 'br_turron_b'], 0.7, hasta=H('cuál')), cambios=[ch(H('cuál'), 'br_turron')],
-        rotulos=[R(H('diez', 1), '22:15', 300, 'negro', 150), R(H('tres'), 'x3', 1450, 'rojo', 170)]),
+        rotulos=[R(H('diez', 1), '22:15', 300, 'negro', 115, x=900), R(H('tres'), 'x3', 1180, 'rojo', 150, x=900)]),
     # «Pues el que te guste.»
     esc('es_tel_audio', H('pues'), ana('es_tel_audio', 'es_tel_audio_b'), zoom=1.2, cy=0.36,
         alterna=alt(['es_tel_audio', 'es_tel_audio_b'], 0.55)),
@@ -116,7 +117,7 @@ P = [
 ]
 
 # GOLPES de zoom en los remates (copian el plano y sus rótulos)
-GOLPES = [(H('acaso'), 1.55, 0.42, 0.45), (H('azul'), 1.6, 0.5, 0.4), (H('contados'), 1.45, 0.5, 0.7),
+GOLPES = [(H('acaso'), 1.55, 0.42, 0.45), (H('audio'), 1.7, 0.84, 0.8), (H('azul'), 1.6, 0.5, 0.4), (H('contados'), 1.45, 0.5, 0.7),
           (H('sí', 1), 1.55, 0.55, 0.38), (H('raro'), 1.45, 0.58, 0.42), (H('científica'), 1.5, 0.35, 0.42),
           (Tt('turrón', T('matado')) - c, 1.5, 0.5, 0.55), (H('papel'), 1.6, 0.33, 0.5), (H('gin-tonic'), 1.5, 0.42, 0.5),
           (H('fatal'), 1.6, 0.33, 0.44)]
