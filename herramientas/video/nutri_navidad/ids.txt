@@ -58,3 +58,8 @@ es_salon_bk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOg
 es_salon_c https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_102811_b4c03d6a-d59b-4cb0-b258-8555d024dcf7.png
 es_salon_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_102812_33e2522a-adad-40ad-956d-f14e1e666ef3.png
 es_salon_horror_suelto https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_102630_6668526e-e7d1-4206-9ce5-88b12ca63c30.png
+portada_1 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_105146_8edcb1d5-fd50-4cf3-a397-e41155b16f20.png
+portada_2 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_105145_3d7228cc-0ff9-43b3-91d3-3ede02dfbb03.png
+portada_3 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_105250_f7107e87-50ac-4f47-afcf-f95c19a920cd.png
+portada_4 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_105250_16d986af-11e7-46cc-a106-b324c2fe5288.png
+portada_5 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_105403_c444af81-afb2-4593-bc4d-6061d8efad8f.png
