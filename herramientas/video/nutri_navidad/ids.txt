@@ -43,3 +43,13 @@ br_gintonic_bk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34zt
 br_langos_es https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_090907_850d9d52-7dbf-4ca8-8fc1-db1f4ba3fe89.png
 br_cientifica_es https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_090906_4e6e6b68-78d2-4180-8639-5aeb01636645.png
 br_bano_es https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_090907_151e3105-6e60-4a27-a649-c085461a7526.png
+br_oficina https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094152_8adb44cb-dd3a-407c-afea-0198a8f1a4ce.png
+es_rodillas https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094150_a21c6f17-b8f4-4430-bff0-ecf06bbc63d2.png
+es_ana_si https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094151_4a75f14e-320c-4b37-975c-ef29839baee2.png
+es_ana_ceja https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094150_b21c5d53-7b5e-45bb-b3b7-a839dbc6ce82.png
+br_examen https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094150_6fd10b94-a4d7-400a-8baf-1e07d0e267a2.png
+es_lorena_movil https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094150_07d57369-343b-420c-b124-5d8de4d30f6e.png
+br_oficina_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094445_b4562a56-9125-442d-8893-cea36090092b.png
+es_rodillas_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094447_c40ef3a6-8446-4332-802c-2e085aa3f526.png
+br_examen_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094443_b100c1e9-dd44-49f3-ae32-a8c5063324b6.png
+es_lorena_movil_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094444_9115faec-7aa8-4845-8b18-bd44e31934b8.png

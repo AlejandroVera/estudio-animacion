@@ -7,11 +7,14 @@ from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
 BASES = {n: n for n in ['es_pide', 'es_tel_audio', 'es_tel_mira', 'es_sofa', 'es_lunes', 'br_pan', 'br_bomba', 'br_langos',
                          'br_cabeza', 'br_jefe', 'br_merluza', 'br_bano', 'br_cientifica', 'br_turron', 'br_desmayo', 'br_karaoke',
-                         'br_gintonic']}
+                         'br_gintonic', 'br_oficina', 'es_rodillas', 'es_ana', 'br_examen', 'es_lorena_movil']}
 VARIANTES = {'es_pide_ana': 'es_pide', 'es_pide_movil': 'es_pide', 'es_tel_audio_b': 'es_tel_audio', 'es_sofa_b': 'es_sofa',
              'es_sofa_c': 'es_sofa', 'es_lunes_b': 'es_lunes', 'br_pan_b': 'br_pan', 'br_bomba_b': 'br_bomba',
              'br_langos_b': 'br_langos', 'br_jefe_b': 'br_jefe', 'br_cientifica_b': 'br_cientifica', 'br_karaoke_b': 'br_karaoke',
-             'br_cabeza_b': 'br_cabeza', 'br_desmayo_b': 'br_desmayo', 'br_turron_b': 'br_turron'}
+             'br_cabeza_b': 'br_cabeza', 'br_desmayo_b': 'br_desmayo', 'br_turron_b': 'br_turron',
+             # arranque nuevo (v3): más cambios de imagen
+             'es_ana_si': 'es_ana', 'es_ana_ceja': 'es_ana', 'br_oficina_b': 'br_oficina', 'es_rodillas_b': 'es_rodillas',
+             'br_examen_b': 'br_examen', 'es_lorena_movil_b': 'es_lorena_movil'}
 HASTA_Y = {}
 DESDE_Y = {}
 DESDE_X = {}
@@ -137,3 +140,7 @@ for nom, madre in EN_GESTO.items():
     a = np.asarray(Image.open(f'img/{nom}.jpg')).copy(); m = np.asarray(Image.open(f'img/{madre}.jpg'))
     a[-100:] = m[-100:]
     Image.fromarray(a).save(f'img/{nom}.jpg', quality=92)
+
+# Ana de pie en su consulta (es_orgullosa de «La báscula»): su capa de boca ya existe, en el mismo marco
+import shutil
+shutil.copy('../nutri_bascula/img/es_orgullosa_boca.png', 'img/es_ana_boca.png')

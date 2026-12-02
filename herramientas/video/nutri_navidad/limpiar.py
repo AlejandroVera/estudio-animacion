@@ -15,3 +15,17 @@ for base, ed, (x0, y0, x1, y1), dibs in CARTELES:
         a = np.asarray(Image.open(f'img/{d}.jpg').convert('RGB')).astype(float)
         Image.fromarray((a * (1 - al) + E * al).astype('uint8')).save(f'img/{d}.jpg', quality=92)
     print(base, 'cartel en castellano')
+# hoja del examen: ponía «EXAM» en inglés -> se borra y se escribe «EXAMEN» a mano, girado como la hoja
+from PIL import ImageDraw, ImageFont
+F = ImageFont.truetype('../../shorts/ComingSoon.ttf', 26)
+for d in ['br_examen', 'br_examen_b']:
+    im = Image.open(f'img/{d}.jpg').convert('RGB')
+    papel = im.getpixel((860, 1700))
+    ImageDraw.Draw(im).polygon([(880, 1622), (944, 1624), (910, 1734), (866, 1732)], fill=papel)
+    t = Image.new('RGBA', (170, 60), (0, 0, 0, 0)); dt = ImageDraw.Draw(t)
+    for dx in (0, 1):
+        dt.text((4 + dx, 6), 'EXAMEN', font=F, fill=(30, 30, 30, 255))
+    t = t.rotate(-74, expand=True, resample=Image.BICUBIC)
+    im.paste(t, (868, 1612), t)
+    im.save(f'img/{d}.jpg', quality=92)
+print('examen en castellano')

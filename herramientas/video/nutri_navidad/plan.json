@@ -25,74 +25,106 @@
  "planos": [
   {
    "t0": 0,
-   "fondo": "img/es_pide.jpg",
+   "fondo": "img/br_oficina.jpg",
    "zoom": 1.12,
-   "cx": 0.5,
-   "cy": 0.45,
+   "cx": 0.45,
+   "cy": 0.5,
    "bocas": {},
-   "habla": true,
-   "hablan": {
-    "ANA": {
-     "img/es_pide.jpg": [
-      "img/es_pide_boca.png"
-     ],
-     "img/es_pide_ana.jpg": [
-      "img/es_pide_boca.png"
-     ],
-     "img/es_pide_movil.jpg": [
-      "img/es_pide_boca.png"
-     ]
-    }
-   },
+   "habla": false,
    "alterna": {
     "imgs": [
-     "img/es_pide.jpg",
-     "img/es_pide_ana.jpg"
+     "img/br_oficina.jpg",
+     "img/br_oficina_b.jpg"
     ],
-    "cada": 0.7,
+    "cada": 0.5,
     "desde": 0,
-    "hasta": 3.493
+    "hasta": 999
    },
-   "cambios": [
+   "rotulos": [
     {
-     "t": 3.493,
-     "fondo": "img/es_pide.jpg"
+     "t0": 1.542,
+     "texto": "CENA DE EMPRESA",
+     "x": 540,
+     "y": 1600,
+     "color": "rojo",
+     "tam": 95,
+     "centro": true,
+     "fijo": true,
+     "caja": true
     }
    ]
   },
   {
+   "t0": 2.901,
+   "fondo": "img/es_rodillas.jpg",
+   "zoom": 1.15,
+   "cx": 0.45,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 4.62,
+   "fondo": "img/es_rodillas.jpg",
+   "zoom": 1.5,
+   "cx": 0.3,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [],
+   "golpe": true
+  },
+  {
    "t0": 5.061000000000001,
-   "fondo": "img/es_pide_ana.jpg",
-   "zoom": 1.55,
-   "cx": 0.72,
-   "cy": 0.42,
+   "fondo": "img/es_ana_si.jpg",
+   "zoom": 1.25,
+   "cx": 0.5,
+   "cy": 0.38,
    "bocas": {},
    "habla": true,
    "hablan": {
     "ANA": {
-     "img/es_pide_ana.jpg": [
-      "img/es_pide_boca.png"
+     "img/es_ana_si.jpg": [
+      "img/es_ana_boca.png"
      ],
-     "img/es_pide.jpg": [
-      "img/es_pide_boca.png"
+     "img/es_ana.jpg": [
+      "img/es_ana_boca.png"
      ]
     }
    },
    "alterna": {
     "imgs": [
-     "img/es_pide_ana.jpg",
-     "img/es_pide.jpg"
+     "img/es_ana_si.jpg",
+     "img/es_ana.jpg"
     ],
-    "cada": 0.6,
+    "cada": 0.7,
     "desde": 0,
-    "hasta": 6.930000000000001
+    "hasta": 6.349
    },
    "cambios": [
     {
-     "t": 6.930000000000001,
-     "fondo": "img/es_pide_ana.jpg"
+     "t": 6.349,
+     "fondo": "img/es_ana_si.jpg"
     }
-   ],
+   ]
+  },
+  {
+   "t0": 6.930000000000001,
+   "fondo": "img/br_examen.jpg",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_examen.jpg",
+     "img/br_examen_b.jpg"
+    ],
+    "cada": 0.45,
+    "desde": 0,
+    "hasta": 999
+   },
    "rotulos": [
     {
      "t0": 7.197,
@@ -109,37 +141,30 @@
   },
   {
    "t0": 8.764999999999999,
-   "fondo": "img/es_pide_movil.jpg",
-   "zoom": 1.3,
-   "cx": 0.4,
-   "cy": 0.45,
+   "fondo": "img/es_lorena_movil.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
    "bocas": {},
-   "habla": true,
-   "hablan": {
-    "ANA": {
-     "img/es_pide_movil.jpg": [
-      "img/es_pide_boca.png"
-     ],
-     "img/es_pide.jpg": [
-      "img/es_pide_boca.png"
-     ]
-    }
-   },
+   "habla": false,
    "cambios": [
     {
-     "t": 9.416,
-     "fondo": "img/es_pide_movil.jpg"
+     "t": 10.019,
+     "fondo": "img/es_lorena_movil_b.jpg"
+    },
+    {
+     "t": 10.529,
+     "fondo": "img/es_lorena_movil.jpg"
+    },
+    {
+     "t": 10.6,
+     "fondo": "img/es_lorena_movil_b.jpg"
+    },
+    {
+     "t": 11.11,
+     "fondo": "img/es_lorena_movil.jpg"
     }
    ],
-   "alterna": {
-    "imgs": [
-     "img/es_pide_movil.jpg",
-     "img/es_pide.jpg"
-    ],
-    "cada": 0.8,
-    "desde": 0,
-    "hasta": 9.416
-   },
    "rotulos": [
     {
      "t0": 10.368,
@@ -155,37 +180,37 @@
    ]
   },
   {
-   "t0": 12.679,
-   "fondo": "img/es_pide_movil.jpg",
-   "zoom": 1.55,
-   "cx": 0.42,
-   "cy": 0.45,
+   "t0": 12.365,
+   "fondo": "img/es_ana_ceja.jpg",
+   "zoom": 1.45,
+   "cx": 0.5,
+   "cy": 0.33,
    "bocas": {},
    "habla": true,
    "hablan": {
     "ANA": {
-     "img/es_pide_movil.jpg": [
-      "img/es_pide_boca.png"
-     ],
-     "img/es_pide.jpg": [
-      "img/es_pide_boca.png"
+     "img/es_ana_ceja.jpg": [
+      "img/es_ana_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 12.679,
+   "fondo": "img/es_ana_ceja.jpg",
+   "zoom": 1.6,
+   "cx": 0.5,
+   "cy": 0.3,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_ana_ceja.jpg": [
+      "img/es_ana_boca.png"
      ]
     }
    },
    "cambios": [],
-   "rotulos": [
-    {
-     "t0": 10.368,
-     "texto": "FOTO DE CADA PLATO",
-     "x": 540,
-     "y": 1600,
-     "color": "negro",
-     "tam": 84,
-     "centro": true,
-     "fijo": true,
-     "caja": true
-    }
-   ],
    "golpe": true
   },
   {
