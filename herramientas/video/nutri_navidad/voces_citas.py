@@ -69,10 +69,11 @@ nuevas += [dict(p, inicio=round(p['inicio'] + (t_out - prev_t), 3), fin=round(p[
 y = np.concatenate(partes)
 # ritmo: toda pausa entre palabras de más de MAXP se deja en DEJA (con respiración o sin ella), con fundidos
 MAXP, DEJA = 0.18, 0.14
+INTRO_FIN = json.load(open('voz/np_v1.json')).get('intro_fin', 0)
 F = int(0.012 * SR)
 cortes = []
 for p, q in zip(nuevas, nuevas[1:]):
-    if q['inicio'] - p['fin'] > MAXP:
+    if q['inicio'] - p['fin'] > MAXP and p['fin'] > INTRO_FIN + 0.05:   # la intro conserva sus pausas (iba atropellada)
         a0 = p['fin'] + DEJA / 2
         cortes.append((a0, q['inicio'] - DEJA / 2))
 trozos, prev = [], 0.0

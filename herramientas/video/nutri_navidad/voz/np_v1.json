@@ -1,1 +1,1385 @@
-{"palabras": [{"texto": "Ayer", "inicio": 0, "fin": 0.313, "tipo": "word"}, {"texto": "mi", "inicio": 0.372, "fin": 0.453, "tipo": "word"}, {"texto": "paciente", "inicio": 0.488, "fin": 0.906, "tipo": "word"}, {"texto": "tenía", "inicio": 0.94, "fin": 1.161, "tipo": "word"}, {"texto": "la", "inicio": 1.196, "fin": 1.254, "tipo": "word"}, {"texto": "cena", "inicio": 1.3, "fin": 1.486, "tipo": "word"}, {"texto": "de", "inicio": 1.509, "fin": 1.567, "tipo": "word"}, {"texto": "Navidad", "inicio": 1.602, "fin": 1.927, "tipo": "word"}, {"texto": "de", "inicio": 1.962, "fin": 2.032, "tipo": "word"}, {"texto": "su", "inicio": 2.078, "fin": 2.148, "tipo": "word"}, {"texto": "empresa.", "inicio": 2.183, "fin": 2.821, "tipo": "word"}, {"texto": "Y", "inicio": 3.204, "fin": 3.297, "tipo": "word"}, {"texto": "me", "inicio": 3.379, "fin": 3.448, "tipo": "word"}, {"texto": "pidió", "inicio": 3.495, "fin": 3.75, "tipo": "word"}, {"texto": "permiso.", "inicio": 3.796, "fin": 4.458, "tipo": "word"}, {"texto": "Para", "inicio": 4.609, "fin": 4.865, "tipo": "word"}, {"texto": "ir.", "inicio": 4.923, "fin": 5.224, "tipo": "word"}, {"texto": "Le", "inicio": 5.608, "fin": 5.712, "tipo": "word"}, {"texto": "dije", "inicio": 5.747, "fin": 5.933, "tipo": "word"}, {"texto": "que", "inicio": 5.979, "fin": 6.049, "tipo": "word"}, {"texto": "sí,", "inicio": 6.118, "fin": 6.397, "tipo": "word"}, {"texto": "que", "inicio": 6.513, "fin": 6.606, "tipo": "word"}, {"texto": "es", "inicio": 6.629, "fin": 6.676, "tipo": "word"}, {"texto": "una", "inicio": 6.734, "fin": 6.85, "tipo": "word"}, {"texto": "cena,", "inicio": 6.896, "fin": 7.326, "tipo": "word"}, {"texto": "no", "inicio": 7.477, "fin": 7.593, "tipo": "word"}, {"texto": "un", "inicio": 7.639, "fin": 7.697, "tipo": "word"}, {"texto": "examen.", "inicio": 7.744, "fin": 8.348, "tipo": "word"}, {"texto": "Y", "inicio": 8.731, "fin": 8.812, "tipo": "word"}, {"texto": "me", "inicio": 8.893, "fin": 8.975, "tipo": "word"}, {"texto": "dice:", "inicio": 9.009, "fin": 9.497, "tipo": "word"}, {"texto": "vale,", "inicio": 9.555, "fin": 10.066, "tipo": "word"}, {"texto": "pero", "inicio": 10.31, "fin": 10.507, "tipo": "word"}, {"texto": "te", "inicio": 10.542, "fin": 10.612, "tipo": "word"}, {"texto": "mando", "inicio": 10.658, "fin": 10.855, "tipo": "word"}, {"texto": "foto", "inicio": 10.913, "fin": 11.122, "tipo": "word"}, {"texto": "de", "inicio": 11.169, "fin": 11.227, "tipo": "word"}, {"texto": "cada", "inicio": 11.262, "fin": 11.447, "tipo": "word"}, {"texto": "plato", "inicio": 11.494, "fin": 11.807, "tipo": "word"}, {"texto": "antes", "inicio": 11.923, "fin": 12.249, "tipo": "word"}, {"texto": "de", "inicio": 12.283, "fin": 12.341, "tipo": "word"}, {"texto": "comérmelo.", "inicio": 12.388, "fin": 13.119, "tipo": "word"}, {"texto": "Por", "inicio": 13.328, "fin": 13.491, "tipo": "word"}, {"texto": "si", "inicio": 13.537, "fin": 13.607, "tipo": "word"}, {"texto": "acaso.", "inicio": 13.642, "fin": 14.28, "tipo": "word"}, {"texto": "Nueve", "inicio": 14.663, "fin": 14.907, "tipo": "word"}, {"texto": "menos", "inicio": 14.954, "fin": 15.162, "tipo": "word"}, {"texto": "trece.", "inicio": 15.22, "fin": 15.766, "tipo": "word"}, {"texto": "Foto.", "inicio": 16.01, "fin": 16.59, "tipo": "word"}, {"texto": "Un", "inicio": 16.834, "fin": 16.973, "tipo": "word"}, {"texto": "trozo", "inicio": 17.02, "fin": 17.252, "tipo": "word"}, {"texto": "de", "inicio": 17.298, "fin": 17.368, "tipo": "word"}, {"texto": "pan.", "inicio": 17.415, "fin": 17.774, "tipo": "word"}, {"texto": "«¿Me", "inicio": 18.053, "fin": 18.297, "tipo": "word"}, {"texto": "lo", "inicio": 18.343, "fin": 18.425, "tipo": "word"}, {"texto": "como?».", "inicio": 18.483, "fin": 19.075, "tipo": "word"}, {"texto": "Es", "inicio": 19.458, "fin": 19.667, "tipo": "word"}, {"texto": "pan,", "inicio": 19.748, "fin": 20.015, "tipo": "word"}, {"texto": "Lorena.", "inicio": 20.05, "fin": 20.607, "tipo": "word"}, {"texto": "No", "inicio": 20.932, "fin": 21.037, "tipo": "word"}, {"texto": "es", "inicio": 21.06, "fin": 21.118, "tipo": "word"}, {"texto": "un", "inicio": 21.176, "fin": 21.223, "tipo": "word"}, {"texto": "cable", "inicio": 21.269, "fin": 21.49, "tipo": "word"}, {"texto": "rojo", "inicio": 21.548, "fin": 21.803, "tipo": "word"}, {"texto": "y", "inicio": 21.873, "fin": 21.896, "tipo": "word"}, {"texto": "uno", "inicio": 21.942, "fin": 22.035, "tipo": "word"}, {"texto": "azul.", "inicio": 22.059, "fin": 22.488, "tipo": "word"}, {"texto": "Nueve", "inicio": 22.732, "fin": 23.011, "tipo": "word"}, {"texto": "y", "inicio": 23.034, "fin": 23.069, "tipo": "word"}, {"texto": "cinco.", "inicio": 23.115, "fin": 23.719, "tipo": "word"}, {"texto": "Langostinos.", "inicio": 23.928, "fin": 24.798, "tipo": "word"}, {"texto": "Seis.", "inicio": 24.891, "fin": 25.425, "tipo": "word"}, {"texto": "Contados.", "inicio": 25.751, "fin": 26.598, "tipo": "word"}, {"texto": "Y", "inicio": 27.039, "fin": 27.109, "tipo": "word"}, {"texto": "me", "inicio": 27.179, "fin": 27.26, "tipo": "word"}, {"texto": "pregunta", "inicio": 27.295, "fin": 27.643, "tipo": "word"}, {"texto": "si", "inicio": 27.678, "fin": 27.747, "tipo": "word"}, {"texto": "la", "inicio": 27.794, "fin": 27.852, "tipo": "word"}, {"texto": "cabeza", "inicio": 27.887, "fin": 28.177, "tipo": "word"}, {"texto": "cuenta.", "inicio": 28.223, "fin": 28.792, "tipo": "word"}, {"texto": "Le", "inicio": 29.303, "fin": 29.396, "tipo": "word"}, {"texto": "digo", "inicio": 29.442, "fin": 29.582, "tipo": "word"}, {"texto": "que", "inicio": 29.64, "fin": 29.71, "tipo": "word"}, {"texto": "nadie", "inicio": 29.756, "fin": 29.93, "tipo": "word"}, {"texto": "se", "inicio": 29.977, "fin": 30.046, "tipo": "word"}, {"texto": "come", "inicio": 30.093, "fin": 30.267, "tipo": "word"}, {"texto": "la", "inicio": 30.302, "fin": 30.36, "tipo": "word"}, {"texto": "cabeza.", "inicio": 30.406, "fin": 31.045, "tipo": "word"}, {"texto": "Su", "inicio": 31.196, "fin": 31.358, "tipo": "word"}, {"texto": "jefe", "inicio": 31.416, "fin": 31.637, "tipo": "word"}, {"texto": "sí.", "inicio": 31.683, "fin": 32.043, "tipo": "word"}, {"texto": "Me", "inicio": 32.554, "fin": 32.67, "tipo": "word"}, {"texto": "manda", "inicio": 32.705, "fin": 32.926, "tipo": "word"}, {"texto": "foto", "inicio": 32.984, "fin": 33.193, "tipo": "word"}, {"texto": "del", "inicio": 33.228, "fin": 33.321, "tipo": "word"}, {"texto": "jefe.", "inicio": 33.402, "fin": 33.901, "tipo": "word"}, {"texto": "Diez", "inicio": 34.284, "fin": 34.516, "tipo": "word"}, {"texto": "menos", "inicio": 34.563, "fin": 34.749, "tipo": "word"}, {"texto": "veinte.", "inicio": 34.807, "fin": 35.329, "tipo": "word"}, {"texto": "La", "inicio": 35.77, "fin": 35.886, "tipo": "word"}, {"texto": "merluza.", "inicio": 35.933, "fin": 36.629, "tipo": "word"}, {"texto": "Y", "inicio": 37.013, "fin": 37.129, "tipo": "word"}, {"texto": "ya", "inicio": 37.222, "fin": 37.28, "tipo": "word"}, {"texto": "no", "inicio": 37.314, "fin": 37.361, "tipo": "word"}, {"texto": "me", "inicio": 37.384, "fin": 37.442, "tipo": "word"}, {"texto": "manda", "inicio": 37.477, "fin": 37.698, "tipo": "word"}, {"texto": "foto,", "inicio": 37.756, "fin": 38.185, "tipo": "word"}, {"texto": "me", "inicio": 38.255, "fin": 38.348, "tipo": "word"}, {"texto": "manda", "inicio": 38.406, "fin": 38.65, "tipo": "word"}, {"texto": "un", "inicio": 38.708, "fin": 38.801, "tipo": "word"}, {"texto": "audio.", "inicio": 38.859, "fin": 39.3, "tipo": "word"}, {"texto": "Bajito.", "inicio": 39.741, "fin": 40.368, "tipo": "word"}, {"texto": "Desde", "inicio": 40.751, "fin": 41.018, "tipo": "word"}, {"texto": "el", "inicio": 41.041, "fin": 41.088, "tipo": "word"}, {"texto": "baño.", "inicio": 41.134, "fin": 41.622, "tipo": "word"}, {"texto": "«Ana,", "inicio": 42.005, "fin": 42.411, "tipo": "word"}, {"texto": "que", "inicio": 42.434, "fin": 42.516, "tipo": "word"}, {"texto": "me", "inicio": 42.562, "fin": 42.609, "tipo": "word"}, {"texto": "están", "inicio": 42.632, "fin": 42.841, "tipo": "word"}, {"texto": "mirando", "inicio": 42.876, "fin": 43.212, "tipo": "word"}, {"texto": "raro».", "inicio": 43.282, "fin": 43.758, "tipo": "word"}, {"texto": "Normal.", "inicio": 44.199, "fin": 44.849, "tipo": "word"}, {"texto": "Llevas", "inicio": 45.36, "fin": 45.65, "tipo": "word"}, {"texto": "una", "inicio": 45.72, "fin": 45.848, "tipo": "word"}, {"texto": "hora", "inicio": 45.883, "fin": 46.068, "tipo": "word"}, {"texto": "fotografiando", "inicio": 46.103, "fin": 46.742, "tipo": "word"}, {"texto": "la", "inicio": 46.788, "fin": 46.846, "tipo": "word"}, {"texto": "cena", "inicio": 46.881, "fin": 47.067, "tipo": "word"}, {"texto": "con", "inicio": 47.113, "fin": 47.241, "tipo": "word"}, {"texto": "flash,", "inicio": 47.299, "fin": 47.81, "tipo": "word"}, {"texto": "como", "inicio": 48.135, "fin": 48.332, "tipo": "word"}, {"texto": "si", "inicio": 48.367, "fin": 48.448, "tipo": "word"}, {"texto": "fueras", "inicio": 48.506, "fin": 48.797, "tipo": "word"}, {"texto": "de", "inicio": 48.832, "fin": 48.878, "tipo": "word"}, {"texto": "la", "inicio": 48.913, "fin": 48.971, "tipo": "word"}, {"texto": "policía", "inicio": 49.018, "fin": 49.377, "tipo": "word"}, {"texto": "científica.", "inicio": 49.412, "fin": 50.225, "tipo": "word"}, {"texto": "Diez", "inicio": 50.608, "fin": 50.864, "tipo": "word"}, {"texto": "y", "inicio": 50.91, "fin": 50.933, "tipo": "word"}, {"texto": "cuarto.", "inicio": 50.98, "fin": 51.618, "tipo": "word"}, {"texto": "El", "inicio": 51.827, "fin": 52.001, "tipo": "word"}, {"texto": "postre.", "inicio": 52.071, "fin": 52.686, "tipo": "word"}, {"texto": "Turrón", "inicio": 52.895, "fin": 53.232, "tipo": "word"}, {"texto": "de", "inicio": 53.267, "fin": 53.325, "tipo": "word"}, {"texto": "tres", "inicio": 53.36, "fin": 53.534, "tipo": "word"}, {"texto": "tipos.", "inicio": 53.603, "fin": 54.207, "tipo": "word"}, {"texto": "«¿Cuál", "inicio": 54.59, "fin": 54.927, "tipo": "word"}, {"texto": "puedo", "inicio": 54.997, "fin": 55.217, "tipo": "word"}, {"texto": "comer?».", "inicio": 55.264, "fin": 55.763, "tipo": "word"}, {"texto": "Pues", "inicio": 56.204, "fin": 56.401, "tipo": "word"}, {"texto": "el", "inicio": 56.448, "fin": 56.506, "tipo": "word"}, {"texto": "que", "inicio": 56.552, "fin": 56.622, "tipo": "word"}, {"texto": "te", "inicio": 56.669, "fin": 56.738, "tipo": "word"}, {"texto": "guste.", "inicio": 56.785, "fin": 57.272, "tipo": "word"}, {"texto": "Y", "inicio": 57.713, "fin": 57.771, "tipo": "word"}, {"texto": "no", "inicio": 57.864, "fin": 57.922, "tipo": "word"}, {"texto": "contesta.", "inicio": 57.969, "fin": 58.689, "tipo": "word"}, {"texto": "Media", "inicio": 58.932, "fin": 59.246, "tipo": "word"}, {"texto": "hora.", "inicio": 59.281, "fin": 59.675, "tipo": "word"}, {"texto": "Pienso", "inicio": 60.186, "fin": 60.511, "tipo": "word"}, {"texto": "que", "inicio": 60.558, "fin": 60.628, "tipo": "word"}, {"texto": "se", "inicio": 60.674, "fin": 60.744, "tipo": "word"}, {"texto": "ha", "inicio": 60.767, "fin": 60.813, "tipo": "word"}, {"texto": "desmayado.", "inicio": 60.848, "fin": 61.591, "tipo": "word"}, {"texto": "Que", "inicio": 61.765, "fin": 61.905, "tipo": "word"}, {"texto": "la", "inicio": 61.963, "fin": 62.009, "tipo": "word"}, {"texto": "he", "inicio": 62.044, "fin": 62.09, "tipo": "word"}, {"texto": "matado", "inicio": 62.137, "fin": 62.427, "tipo": "word"}, {"texto": "yo", "inicio": 62.473, "fin": 62.543, "tipo": "word"}, {"texto": "con", "inicio": 62.578, "fin": 62.694, "tipo": "word"}, {"texto": "un", "inicio": 62.752, "fin": 62.799, "tipo": "word"}, {"texto": "turrón.", "inicio": 62.833, "fin": 63.344, "tipo": "word"}, {"texto": "Once", "inicio": 63.588, "fin": 63.89, "tipo": "word"}, {"texto": "menos", "inicio": 63.936, "fin": 64.169, "tipo": "word"}, {"texto": "diez.", "inicio": 64.215, "fin": 64.621, "tipo": "word"}, {"texto": "Foto.", "inicio": 65.132, "fin": 65.689, "tipo": "word"}, {"texto": "Ella,", "inicio": 66.13, "fin": 66.56, "tipo": "word"}, {"texto": "en", "inicio": 66.676, "fin": 66.78, "tipo": "word"}, {"texto": "un", "inicio": 66.85, "fin": 66.908, "tipo": "word"}, {"texto": "karaoke,", "inicio": 66.955, "fin": 67.605, "tipo": "word"}, {"texto": "con", "inicio": 67.698, "fin": 67.849, "tipo": "word"}, {"texto": "el", "inicio": 67.907, "fin": 67.965, "tipo": "word"}, {"texto": "director", "inicio": 68.011, "fin": 68.348, "tipo": "word"}, {"texto": "comercial,", "inicio": 68.394, "fin": 69.114, "tipo": "word"}, {"texto": "un", "inicio": 69.497, "fin": 69.602, "tipo": "word"}, {"texto": "micrófono", "inicio": 69.648, "fin": 70.298, "tipo": "word"}, {"texto": "y", "inicio": 70.414, "fin": 70.449, "tipo": "word"}, {"texto": "una", "inicio": 70.507, "fin": 70.623, "tipo": "word"}, {"texto": "corona", "inicio": 70.681, "fin": 70.96, "tipo": "word"}, {"texto": "de", "inicio": 70.995, "fin": 71.053, "tipo": "word"}, {"texto": "papel.", "inicio": 71.099, "fin": 71.657, "tipo": "word"}, {"texto": "Y", "inicio": 72.098, "fin": 72.179, "tipo": "word"}, {"texto": "debajo:", "inicio": 72.26, "fin": 72.992, "tipo": "word"}, {"texto": "«Perdona,", "inicio": 73.166, "fin": 73.944, "tipo": "word"}, {"texto": "se", "inicio": 74.095, "fin": 74.211, "tipo": "word"}, {"texto": "me", "inicio": 74.269, "fin": 74.327, "tipo": "word"}, {"texto": "olvidó", "inicio": 74.35, "fin": 74.594, "tipo": "word"}, {"texto": "mandarte", "inicio": 74.64, "fin": 75.024, "tipo": "word"}, {"texto": "el", "inicio": 75.047, "fin": 75.105, "tipo": "word"}, {"texto": "gin-tonic».", "inicio": 75.151, "fin": 75.871, "tipo": "word"}, {"texto": "El", "inicio": 76.382, "fin": 76.544, "tipo": "word"}, {"texto": "lunes", "inicio": 76.579, "fin": 76.858, "tipo": "word"}, {"texto": "tiene", "inicio": 76.904, "fin": 77.102, "tipo": "word"}, {"texto": "consulta.", "inicio": 77.148, "fin": 77.891, "tipo": "word"}, {"texto": "Me", "inicio": 78.065, "fin": 78.193, "tipo": "word"}, {"texto": "va", "inicio": 78.228, "fin": 78.298, "tipo": "word"}, {"texto": "a", "inicio": 78.321, "fin": 78.344, "tipo": "word"}, {"texto": "decir", "inicio": 78.39, "fin": 78.657, "tipo": "word"}, {"texto": "que", "inicio": 78.715, "fin": 78.797, "tipo": "word"}, {"texto": "lo", "inicio": 78.832, "fin": 78.901, "tipo": "word"}, {"texto": "hizo", "inicio": 78.936, "fin": 79.11, "tipo": "word"}, {"texto": "fatal.", "inicio": 79.157, "fin": 79.679, "tipo": "word"}, {"texto": "Y", "inicio": 80.062, "fin": 80.144, "tipo": "word"}, {"texto": "yo", "inicio": 80.213, "fin": 80.306, "tipo": "word"}, {"texto": "le", "inicio": 80.341, "fin": 80.411, "tipo": "word"}, {"texto": "voy", "inicio": 80.445, "fin": 80.55, "tipo": "word"}, {"texto": "a", "inicio": 80.585, "fin": 80.608, "tipo": "word"}, {"texto": "decir", "inicio": 80.643, "fin": 80.91, "tipo": "word"}, {"texto": "lo", "inicio": 80.945, "fin": 81.014, "tipo": "word"}, {"texto": "mismo", "inicio": 81.061, "fin": 81.305, "tipo": "word"}, {"texto": "que", "inicio": 81.339, "fin": 81.421, "tipo": "word"}, {"texto": "siempre:", "inicio": 81.467, "fin": 82.024, "tipo": "word"}, {"texto": "que", "inicio": 82.268, "fin": 82.373, "tipo": "word"}, {"texto": "espero", "inicio": 82.396, "fin": 82.709, "tipo": "word"}, {"texto": "que", "inicio": 82.744, "fin": 82.814, "tipo": "word"}, {"texto": "se", "inicio": 82.86, "fin": 82.942, "tipo": "word"}, {"texto": "lo", "inicio": 82.988, "fin": 83.058, "tipo": "word"}, {"texto": "haya", "inicio": 83.092, "fin": 83.267, "tipo": "word"}, {"texto": "pasado", "inicio": 83.313, "fin": 83.627, "tipo": "word"}, {"texto": "bien.", "inicio": 83.673, "fin": 84.381, "tipo": "word"}]}
+{
+"palabras": [
+{
+"texto": "Ayer",
+"inicio": 0,
+"fin": 0.43,
+"tipo": "word"
+},
+{
+"texto": "mi",
+"inicio": 0.546,
+"fin": 0.673,
+"tipo": "word"
+},
+{
+"texto": "paciente",
+"inicio": 0.72,
+"fin": 1.138,
+"tipo": "word"
+},
+{
+"texto": "tenía",
+"inicio": 1.184,
+"fin": 1.428,
+"tipo": "word"
+},
+{
+"texto": "la",
+"inicio": 1.463,
+"fin": 1.533,
+"tipo": "word"
+},
+{
+"texto": "cena",
+"inicio": 1.579,
+"fin": 1.776,
+"tipo": "word"
+},
+{
+"texto": "de",
+"inicio": 1.811,
+"fin": 1.869,
+"tipo": "word"
+},
+{
+"texto": "Navidad",
+"inicio": 1.904,
+"fin": 2.229,
+"tipo": "word"
+},
+{
+"texto": "de",
+"inicio": 2.252,
+"fin": 2.322,
+"tipo": "word"
+},
+{
+"texto": "su",
+"inicio": 2.368,
+"fin": 2.438,
+"tipo": "word"
+},
+{
+"texto": "empresa.",
+"inicio": 2.461,
+"fin": 3.111,
+"tipo": "word"
+},
+{
+"texto": "Y",
+"inicio": 3.704,
+"fin": 3.796,
+"tipo": "word"
+},
+{
+"texto": "me",
+"inicio": 3.878,
+"fin": 3.959,
+"tipo": "word"
+},
+{
+"texto": "pidió",
+"inicio": 3.994,
+"fin": 4.214,
+"tipo": "word"
+},
+{
+"texto": "permiso.",
+"inicio": 4.261,
+"fin": 4.934,
+"tipo": "word"
+},
+{
+"texto": "Para",
+"inicio": 5.375,
+"fin": 5.642,
+"tipo": "word"
+},
+{
+"texto": "ir.",
+"inicio": 5.7,
+"fin": 5.944,
+"tipo": "word"
+},
+{
+"texto": "Le",
+"inicio": 6.664,
+"fin": 6.803,
+"tipo": "word"
+},
+{
+"texto": "dije",
+"inicio": 6.838,
+"fin": 7.07,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 7.117,
+"fin": 7.21,
+"tipo": "word"
+},
+{
+"texto": "sí,",
+"inicio": 7.268,
+"fin": 7.546,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 7.721,
+"fin": 7.825,
+"tipo": "word"
+},
+{
+"texto": "es",
+"inicio": 7.86,
+"fin": 7.906,
+"tipo": "word"
+},
+{
+"texto": "una",
+"inicio": 7.964,
+"fin": 8.081,
+"tipo": "word"
+},
+{
+"texto": "cena,",
+"inicio": 8.127,
+"fin": 8.568,
+"tipo": "word"
+},
+{
+"texto": "no",
+"inicio": 8.858,
+"fin": 9.009,
+"tipo": "word"
+},
+{
+"texto": "un",
+"inicio": 9.056,
+"fin": 9.125,
+"tipo": "word"
+},
+{
+"texto": "examen.",
+"inicio": 9.183,
+"fin": 9.81,
+"tipo": "word"
+},
+{
+"texto": "Y",
+"inicio": 10.437,
+"fin": 10.553,
+"tipo": "word"
+},
+{
+"texto": "me",
+"inicio": 10.635,
+"fin": 10.728,
+"tipo": "word"
+},
+{
+"texto": "dice:",
+"inicio": 10.774,
+"fin": 11.343,
+"tipo": "word"
+},
+{
+"texto": "vale,",
+"inicio": 11.691,
+"fin": 12.202,
+"tipo": "word"
+},
+{
+"texto": "pero",
+"inicio": 12.446,
+"fin": 12.643,
+"tipo": "word"
+},
+{
+"texto": "te",
+"inicio": 12.69,
+"fin": 12.759,
+"tipo": "word"
+},
+{
+"texto": "mando",
+"inicio": 12.806,
+"fin": 13.026,
+"tipo": "word"
+},
+{
+"texto": "foto",
+"inicio": 13.084,
+"fin": 13.305,
+"tipo": "word"
+},
+{
+"texto": "de",
+"inicio": 13.351,
+"fin": 13.398,
+"tipo": "word"
+},
+{
+"texto": "cada",
+"inicio": 13.433,
+"fin": 13.63,
+"tipo": "word"
+},
+{
+"texto": "plato",
+"inicio": 13.677,
+"fin": 14.048,
+"tipo": "word"
+},
+{
+"texto": "antes",
+"inicio": 14.222,
+"fin": 14.571,
+"tipo": "word"
+},
+{
+"texto": "de",
+"inicio": 14.605,
+"fin": 14.663,
+"tipo": "word"
+},
+{
+"texto": "comérmelo.",
+"inicio": 14.71,
+"fin": 15.406,
+"tipo": "word"
+},
+{
+"texto": "Por",
+"inicio": 15.859,
+"fin": 16.045,
+"tipo": "word"
+},
+{
+"texto": "si",
+"inicio": 16.091,
+"fin": 16.161,
+"tipo": "word"
+},
+{
+"texto": "acaso.",
+"inicio": 16.196,
+"fin": 17.461,
+"tipo": "word"
+},
+{
+"texto": "Nueve",
+"inicio": 18.031,
+"fin": 18.275,
+"tipo": "word"
+},
+{
+"texto": "menos",
+"inicio": 18.322,
+"fin": 18.53,
+"tipo": "word"
+},
+{
+"texto": "trece.",
+"inicio": 18.588,
+"fin": 19.134,
+"tipo": "word"
+},
+{
+"texto": "Foto.",
+"inicio": 19.378,
+"fin": 19.958,
+"tipo": "word"
+},
+{
+"texto": "Un",
+"inicio": 20.202,
+"fin": 20.341,
+"tipo": "word"
+},
+{
+"texto": "trozo",
+"inicio": 20.388,
+"fin": 20.62,
+"tipo": "word"
+},
+{
+"texto": "de",
+"inicio": 20.666,
+"fin": 20.736,
+"tipo": "word"
+},
+{
+"texto": "pan.",
+"inicio": 20.783,
+"fin": 21.142,
+"tipo": "word"
+},
+{
+"texto": "«¿Me",
+"inicio": 21.421,
+"fin": 21.665,
+"tipo": "word"
+},
+{
+"texto": "lo",
+"inicio": 21.711,
+"fin": 21.793,
+"tipo": "word"
+},
+{
+"texto": "como?».",
+"inicio": 21.851,
+"fin": 22.443,
+"tipo": "word"
+},
+{
+"texto": "Es",
+"inicio": 22.826,
+"fin": 23.035,
+"tipo": "word"
+},
+{
+"texto": "pan,",
+"inicio": 23.116,
+"fin": 23.383,
+"tipo": "word"
+},
+{
+"texto": "Lorena.",
+"inicio": 23.418,
+"fin": 23.975,
+"tipo": "word"
+},
+{
+"texto": "No",
+"inicio": 24.3,
+"fin": 24.405,
+"tipo": "word"
+},
+{
+"texto": "es",
+"inicio": 24.428,
+"fin": 24.486,
+"tipo": "word"
+},
+{
+"texto": "un",
+"inicio": 24.544,
+"fin": 24.591,
+"tipo": "word"
+},
+{
+"texto": "cable",
+"inicio": 24.637,
+"fin": 24.858,
+"tipo": "word"
+},
+{
+"texto": "rojo",
+"inicio": 24.916,
+"fin": 25.171,
+"tipo": "word"
+},
+{
+"texto": "y",
+"inicio": 25.241,
+"fin": 25.264,
+"tipo": "word"
+},
+{
+"texto": "uno",
+"inicio": 25.31,
+"fin": 25.403,
+"tipo": "word"
+},
+{
+"texto": "azul.",
+"inicio": 25.427,
+"fin": 25.856,
+"tipo": "word"
+},
+{
+"texto": "Nueve",
+"inicio": 26.1,
+"fin": 26.379,
+"tipo": "word"
+},
+{
+"texto": "y",
+"inicio": 26.402,
+"fin": 26.437,
+"tipo": "word"
+},
+{
+"texto": "cinco.",
+"inicio": 26.483,
+"fin": 27.087,
+"tipo": "word"
+},
+{
+"texto": "Langostinos.",
+"inicio": 27.296,
+"fin": 28.166,
+"tipo": "word"
+},
+{
+"texto": "Seis.",
+"inicio": 28.259,
+"fin": 28.793,
+"tipo": "word"
+},
+{
+"texto": "Contados.",
+"inicio": 29.119,
+"fin": 29.966,
+"tipo": "word"
+},
+{
+"texto": "Y",
+"inicio": 30.407,
+"fin": 30.477,
+"tipo": "word"
+},
+{
+"texto": "me",
+"inicio": 30.547,
+"fin": 30.628,
+"tipo": "word"
+},
+{
+"texto": "pregunta",
+"inicio": 30.663,
+"fin": 31.011,
+"tipo": "word"
+},
+{
+"texto": "si",
+"inicio": 31.046,
+"fin": 31.115,
+"tipo": "word"
+},
+{
+"texto": "la",
+"inicio": 31.162,
+"fin": 31.22,
+"tipo": "word"
+},
+{
+"texto": "cabeza",
+"inicio": 31.255,
+"fin": 31.545,
+"tipo": "word"
+},
+{
+"texto": "cuenta.",
+"inicio": 31.591,
+"fin": 32.16,
+"tipo": "word"
+},
+{
+"texto": "Le",
+"inicio": 32.671,
+"fin": 32.764,
+"tipo": "word"
+},
+{
+"texto": "digo",
+"inicio": 32.81,
+"fin": 32.95,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 33.008,
+"fin": 33.078,
+"tipo": "word"
+},
+{
+"texto": "nadie",
+"inicio": 33.124,
+"fin": 33.298,
+"tipo": "word"
+},
+{
+"texto": "se",
+"inicio": 33.345,
+"fin": 33.414,
+"tipo": "word"
+},
+{
+"texto": "come",
+"inicio": 33.461,
+"fin": 33.635,
+"tipo": "word"
+},
+{
+"texto": "la",
+"inicio": 33.67,
+"fin": 33.728,
+"tipo": "word"
+},
+{
+"texto": "cabeza.",
+"inicio": 33.774,
+"fin": 34.413,
+"tipo": "word"
+},
+{
+"texto": "Su",
+"inicio": 34.564,
+"fin": 34.726,
+"tipo": "word"
+},
+{
+"texto": "jefe",
+"inicio": 34.784,
+"fin": 35.005,
+"tipo": "word"
+},
+{
+"texto": "sí.",
+"inicio": 35.051,
+"fin": 35.411,
+"tipo": "word"
+},
+{
+"texto": "Me",
+"inicio": 35.922,
+"fin": 36.038,
+"tipo": "word"
+},
+{
+"texto": "manda",
+"inicio": 36.073,
+"fin": 36.294,
+"tipo": "word"
+},
+{
+"texto": "foto",
+"inicio": 36.352,
+"fin": 36.561,
+"tipo": "word"
+},
+{
+"texto": "del",
+"inicio": 36.596,
+"fin": 36.689,
+"tipo": "word"
+},
+{
+"texto": "jefe.",
+"inicio": 36.77,
+"fin": 37.269,
+"tipo": "word"
+},
+{
+"texto": "Diez",
+"inicio": 37.652,
+"fin": 37.884,
+"tipo": "word"
+},
+{
+"texto": "menos",
+"inicio": 37.931,
+"fin": 38.117,
+"tipo": "word"
+},
+{
+"texto": "veinte.",
+"inicio": 38.175,
+"fin": 38.697,
+"tipo": "word"
+},
+{
+"texto": "La",
+"inicio": 39.138,
+"fin": 39.254,
+"tipo": "word"
+},
+{
+"texto": "merluza.",
+"inicio": 39.301,
+"fin": 39.997,
+"tipo": "word"
+},
+{
+"texto": "Y",
+"inicio": 40.381,
+"fin": 40.497,
+"tipo": "word"
+},
+{
+"texto": "ya",
+"inicio": 40.59,
+"fin": 40.648,
+"tipo": "word"
+},
+{
+"texto": "no",
+"inicio": 40.682,
+"fin": 40.729,
+"tipo": "word"
+},
+{
+"texto": "me",
+"inicio": 40.752,
+"fin": 40.81,
+"tipo": "word"
+},
+{
+"texto": "manda",
+"inicio": 40.845,
+"fin": 41.066,
+"tipo": "word"
+},
+{
+"texto": "foto,",
+"inicio": 41.124,
+"fin": 41.553,
+"tipo": "word"
+},
+{
+"texto": "me",
+"inicio": 41.623,
+"fin": 41.716,
+"tipo": "word"
+},
+{
+"texto": "manda",
+"inicio": 41.774,
+"fin": 42.018,
+"tipo": "word"
+},
+{
+"texto": "un",
+"inicio": 42.076,
+"fin": 42.169,
+"tipo": "word"
+},
+{
+"texto": "audio.",
+"inicio": 42.227,
+"fin": 42.668,
+"tipo": "word"
+},
+{
+"texto": "Bajito.",
+"inicio": 43.109,
+"fin": 43.736,
+"tipo": "word"
+},
+{
+"texto": "Desde",
+"inicio": 44.119,
+"fin": 44.386,
+"tipo": "word"
+},
+{
+"texto": "el",
+"inicio": 44.409,
+"fin": 44.456,
+"tipo": "word"
+},
+{
+"texto": "baño.",
+"inicio": 44.502,
+"fin": 44.99,
+"tipo": "word"
+},
+{
+"texto": "«Ana,",
+"inicio": 45.373,
+"fin": 45.779,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 45.802,
+"fin": 45.884,
+"tipo": "word"
+},
+{
+"texto": "me",
+"inicio": 45.93,
+"fin": 45.977,
+"tipo": "word"
+},
+{
+"texto": "están",
+"inicio": 46.0,
+"fin": 46.209,
+"tipo": "word"
+},
+{
+"texto": "mirando",
+"inicio": 46.244,
+"fin": 46.58,
+"tipo": "word"
+},
+{
+"texto": "raro».",
+"inicio": 46.65,
+"fin": 47.126,
+"tipo": "word"
+},
+{
+"texto": "Normal.",
+"inicio": 47.567,
+"fin": 48.217,
+"tipo": "word"
+},
+{
+"texto": "Llevas",
+"inicio": 48.728,
+"fin": 49.018,
+"tipo": "word"
+},
+{
+"texto": "una",
+"inicio": 49.088,
+"fin": 49.216,
+"tipo": "word"
+},
+{
+"texto": "hora",
+"inicio": 49.251,
+"fin": 49.436,
+"tipo": "word"
+},
+{
+"texto": "fotografiando",
+"inicio": 49.471,
+"fin": 50.11,
+"tipo": "word"
+},
+{
+"texto": "la",
+"inicio": 50.156,
+"fin": 50.214,
+"tipo": "word"
+},
+{
+"texto": "cena",
+"inicio": 50.249,
+"fin": 50.435,
+"tipo": "word"
+},
+{
+"texto": "con",
+"inicio": 50.481,
+"fin": 50.609,
+"tipo": "word"
+},
+{
+"texto": "flash,",
+"inicio": 50.667,
+"fin": 51.178,
+"tipo": "word"
+},
+{
+"texto": "como",
+"inicio": 51.503,
+"fin": 51.7,
+"tipo": "word"
+},
+{
+"texto": "si",
+"inicio": 51.735,
+"fin": 51.816,
+"tipo": "word"
+},
+{
+"texto": "fueras",
+"inicio": 51.874,
+"fin": 52.165,
+"tipo": "word"
+},
+{
+"texto": "de",
+"inicio": 52.2,
+"fin": 52.246,
+"tipo": "word"
+},
+{
+"texto": "la",
+"inicio": 52.281,
+"fin": 52.339,
+"tipo": "word"
+},
+{
+"texto": "policía",
+"inicio": 52.386,
+"fin": 52.745,
+"tipo": "word"
+},
+{
+"texto": "científica.",
+"inicio": 52.78,
+"fin": 53.593,
+"tipo": "word"
+},
+{
+"texto": "Diez",
+"inicio": 53.976,
+"fin": 54.232,
+"tipo": "word"
+},
+{
+"texto": "y",
+"inicio": 54.278,
+"fin": 54.301,
+"tipo": "word"
+},
+{
+"texto": "cuarto.",
+"inicio": 54.348,
+"fin": 54.986,
+"tipo": "word"
+},
+{
+"texto": "El",
+"inicio": 55.195,
+"fin": 55.369,
+"tipo": "word"
+},
+{
+"texto": "postre.",
+"inicio": 55.439,
+"fin": 56.054,
+"tipo": "word"
+},
+{
+"texto": "Turrón",
+"inicio": 56.263,
+"fin": 56.6,
+"tipo": "word"
+},
+{
+"texto": "de",
+"inicio": 56.635,
+"fin": 56.693,
+"tipo": "word"
+},
+{
+"texto": "tres",
+"inicio": 56.728,
+"fin": 56.902,
+"tipo": "word"
+},
+{
+"texto": "tipos.",
+"inicio": 56.971,
+"fin": 57.575,
+"tipo": "word"
+},
+{
+"texto": "«¿Cuál",
+"inicio": 57.958,
+"fin": 58.295,
+"tipo": "word"
+},
+{
+"texto": "puedo",
+"inicio": 58.365,
+"fin": 58.585,
+"tipo": "word"
+},
+{
+"texto": "comer?».",
+"inicio": 58.632,
+"fin": 59.131,
+"tipo": "word"
+},
+{
+"texto": "Pues",
+"inicio": 59.572,
+"fin": 59.769,
+"tipo": "word"
+},
+{
+"texto": "el",
+"inicio": 59.816,
+"fin": 59.874,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 59.92,
+"fin": 59.99,
+"tipo": "word"
+},
+{
+"texto": "te",
+"inicio": 60.037,
+"fin": 60.106,
+"tipo": "word"
+},
+{
+"texto": "guste.",
+"inicio": 60.153,
+"fin": 60.64,
+"tipo": "word"
+},
+{
+"texto": "Y",
+"inicio": 61.081,
+"fin": 61.139,
+"tipo": "word"
+},
+{
+"texto": "no",
+"inicio": 61.232,
+"fin": 61.29,
+"tipo": "word"
+},
+{
+"texto": "contesta.",
+"inicio": 61.337,
+"fin": 62.057,
+"tipo": "word"
+},
+{
+"texto": "Media",
+"inicio": 62.3,
+"fin": 62.614,
+"tipo": "word"
+},
+{
+"texto": "hora.",
+"inicio": 62.649,
+"fin": 63.043,
+"tipo": "word"
+},
+{
+"texto": "Pienso",
+"inicio": 63.554,
+"fin": 63.879,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 63.926,
+"fin": 63.996,
+"tipo": "word"
+},
+{
+"texto": "se",
+"inicio": 64.042,
+"fin": 64.112,
+"tipo": "word"
+},
+{
+"texto": "ha",
+"inicio": 64.135,
+"fin": 64.181,
+"tipo": "word"
+},
+{
+"texto": "desmayado.",
+"inicio": 64.216,
+"fin": 64.959,
+"tipo": "word"
+},
+{
+"texto": "Que",
+"inicio": 65.133,
+"fin": 65.273,
+"tipo": "word"
+},
+{
+"texto": "la",
+"inicio": 65.331,
+"fin": 65.377,
+"tipo": "word"
+},
+{
+"texto": "he",
+"inicio": 65.412,
+"fin": 65.458,
+"tipo": "word"
+},
+{
+"texto": "matado",
+"inicio": 65.505,
+"fin": 65.795,
+"tipo": "word"
+},
+{
+"texto": "yo",
+"inicio": 65.841,
+"fin": 65.911,
+"tipo": "word"
+},
+{
+"texto": "con",
+"inicio": 65.946,
+"fin": 66.062,
+"tipo": "word"
+},
+{
+"texto": "un",
+"inicio": 66.12,
+"fin": 66.167,
+"tipo": "word"
+},
+{
+"texto": "turrón.",
+"inicio": 66.201,
+"fin": 66.712,
+"tipo": "word"
+},
+{
+"texto": "Once",
+"inicio": 66.956,
+"fin": 67.258,
+"tipo": "word"
+},
+{
+"texto": "menos",
+"inicio": 67.304,
+"fin": 67.537,
+"tipo": "word"
+},
+{
+"texto": "diez.",
+"inicio": 67.583,
+"fin": 67.989,
+"tipo": "word"
+},
+{
+"texto": "Foto.",
+"inicio": 68.5,
+"fin": 69.057,
+"tipo": "word"
+},
+{
+"texto": "Ella,",
+"inicio": 69.498,
+"fin": 69.928,
+"tipo": "word"
+},
+{
+"texto": "en",
+"inicio": 70.044,
+"fin": 70.148,
+"tipo": "word"
+},
+{
+"texto": "un",
+"inicio": 70.218,
+"fin": 70.276,
+"tipo": "word"
+},
+{
+"texto": "karaoke,",
+"inicio": 70.323,
+"fin": 70.973,
+"tipo": "word"
+},
+{
+"texto": "con",
+"inicio": 71.066,
+"fin": 71.217,
+"tipo": "word"
+},
+{
+"texto": "el",
+"inicio": 71.275,
+"fin": 71.333,
+"tipo": "word"
+},
+{
+"texto": "director",
+"inicio": 71.379,
+"fin": 71.716,
+"tipo": "word"
+},
+{
+"texto": "comercial,",
+"inicio": 71.762,
+"fin": 72.482,
+"tipo": "word"
+},
+{
+"texto": "un",
+"inicio": 72.865,
+"fin": 72.97,
+"tipo": "word"
+},
+{
+"texto": "micrófono",
+"inicio": 73.016,
+"fin": 73.666,
+"tipo": "word"
+},
+{
+"texto": "y",
+"inicio": 73.782,
+"fin": 73.817,
+"tipo": "word"
+},
+{
+"texto": "una",
+"inicio": 73.875,
+"fin": 73.991,
+"tipo": "word"
+},
+{
+"texto": "corona",
+"inicio": 74.049,
+"fin": 74.328,
+"tipo": "word"
+},
+{
+"texto": "de",
+"inicio": 74.363,
+"fin": 74.421,
+"tipo": "word"
+},
+{
+"texto": "papel.",
+"inicio": 74.467,
+"fin": 75.025,
+"tipo": "word"
+},
+{
+"texto": "Y",
+"inicio": 75.466,
+"fin": 75.547,
+"tipo": "word"
+},
+{
+"texto": "debajo:",
+"inicio": 75.628,
+"fin": 76.36,
+"tipo": "word"
+},
+{
+"texto": "«Perdona,",
+"inicio": 76.534,
+"fin": 77.312,
+"tipo": "word"
+},
+{
+"texto": "se",
+"inicio": 77.463,
+"fin": 77.579,
+"tipo": "word"
+},
+{
+"texto": "me",
+"inicio": 77.637,
+"fin": 77.695,
+"tipo": "word"
+},
+{
+"texto": "olvidó",
+"inicio": 77.718,
+"fin": 77.962,
+"tipo": "word"
+},
+{
+"texto": "mandarte",
+"inicio": 78.008,
+"fin": 78.392,
+"tipo": "word"
+},
+{
+"texto": "el",
+"inicio": 78.415,
+"fin": 78.473,
+"tipo": "word"
+},
+{
+"texto": "gin-tonic».",
+"inicio": 78.519,
+"fin": 79.239,
+"tipo": "word"
+},
+{
+"texto": "El",
+"inicio": 79.75,
+"fin": 79.912,
+"tipo": "word"
+},
+{
+"texto": "lunes",
+"inicio": 79.947,
+"fin": 80.226,
+"tipo": "word"
+},
+{
+"texto": "tiene",
+"inicio": 80.272,
+"fin": 80.47,
+"tipo": "word"
+},
+{
+"texto": "consulta.",
+"inicio": 80.516,
+"fin": 81.259,
+"tipo": "word"
+},
+{
+"texto": "Me",
+"inicio": 81.433,
+"fin": 81.561,
+"tipo": "word"
+},
+{
+"texto": "va",
+"inicio": 81.596,
+"fin": 81.666,
+"tipo": "word"
+},
+{
+"texto": "a",
+"inicio": 81.689,
+"fin": 81.712,
+"tipo": "word"
+},
+{
+"texto": "decir",
+"inicio": 81.758,
+"fin": 82.025,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 82.083,
+"fin": 82.165,
+"tipo": "word"
+},
+{
+"texto": "lo",
+"inicio": 82.2,
+"fin": 82.269,
+"tipo": "word"
+},
+{
+"texto": "hizo",
+"inicio": 82.304,
+"fin": 82.478,
+"tipo": "word"
+},
+{
+"texto": "fatal.",
+"inicio": 82.525,
+"fin": 83.047,
+"tipo": "word"
+},
+{
+"texto": "Y",
+"inicio": 83.43,
+"fin": 83.512,
+"tipo": "word"
+},
+{
+"texto": "yo",
+"inicio": 83.581,
+"fin": 83.674,
+"tipo": "word"
+},
+{
+"texto": "le",
+"inicio": 83.709,
+"fin": 83.779,
+"tipo": "word"
+},
+{
+"texto": "voy",
+"inicio": 83.813,
+"fin": 83.918,
+"tipo": "word"
+},
+{
+"texto": "a",
+"inicio": 83.953,
+"fin": 83.976,
+"tipo": "word"
+},
+{
+"texto": "decir",
+"inicio": 84.011,
+"fin": 84.278,
+"tipo": "word"
+},
+{
+"texto": "lo",
+"inicio": 84.313,
+"fin": 84.382,
+"tipo": "word"
+},
+{
+"texto": "mismo",
+"inicio": 84.429,
+"fin": 84.673,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 84.707,
+"fin": 84.789,
+"tipo": "word"
+},
+{
+"texto": "siempre:",
+"inicio": 84.835,
+"fin": 85.392,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 85.636,
+"fin": 85.741,
+"tipo": "word"
+},
+{
+"texto": "espero",
+"inicio": 85.764,
+"fin": 86.077,
+"tipo": "word"
+},
+{
+"texto": "que",
+"inicio": 86.112,
+"fin": 86.182,
+"tipo": "word"
+},
+{
+"texto": "se",
+"inicio": 86.228,
+"fin": 86.31,
+"tipo": "word"
+},
+{
+"texto": "lo",
+"inicio": 86.356,
+"fin": 86.426,
+"tipo": "word"
+},
+{
+"texto": "haya",
+"inicio": 86.46,
+"fin": 86.635,
+"tipo": "word"
+},
+{
+"texto": "pasado",
+"inicio": 86.681,
+"fin": 86.995,
+"tipo": "word"
+},
+{
+"texto": "bien.",
+"inicio": 87.041,
+"fin": 87.749,
+"tipo": "word"
+}
+],
+"intro_fin": 17.461
+}

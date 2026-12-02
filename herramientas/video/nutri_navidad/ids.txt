@@ -53,3 +53,8 @@ br_oficina_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYO
 es_rodillas_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094447_c40ef3a6-8446-4332-802c-2e085aa3f526.png
 br_examen_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094443_b100c1e9-dd44-49f3-ae32-a8c5063324b6.png
 es_lorena_movil_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_094444_9115faec-7aa8-4845-8b18-bd44e31934b8.png
+es_salon https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_102631_8f44a4e4-bb48-44ee-b5d2-5000616390fb.png
+es_salon_bk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_102814_d463c3d7-709e-4716-a56e-207aaf5d62fe.png
+es_salon_c https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_102811_b4c03d6a-d59b-4cb0-b258-8555d024dcf7.png
+es_salon_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_102812_33e2522a-adad-40ad-956d-f14e1e666ef3.png
+es_salon_horror_suelto https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261202_102630_6668526e-e7d1-4206-9ce5-88b12ca63c30.png

@@ -267,3 +267,12 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   interior de la cabeza magenta erosionada 10 px (`preparar.py` de rosa_elecciones): así nunca pisa el contorno, la
   almohada ni la ventana; 2) pedir la boca abierta «SMALL… same place and same size as his current mouth» (la IA la
   dibuja enorme); 3) si el gesto alterno mueve o inclina la cabeza, ese dibujo lleva SU propia capa de boca (no la de la base).
+- 2026-12-02 («Cena de Navidad», nutri + paciente Lorena): 1) «no me convence el inicio, siempre la misma pantalla de la
+  paciente con la nutri sentada»: el arranque (los primeros ~15 s) necesita un dibujo DISTINTO por frase (dónde pasa,
+  el gag literal, primer plano de cada una), no variantes de la misma consulta. 2) «la imagen de la nutri en el sofá es
+  otro estilo»: al reutilizar una escena de otro vídeo como referencia, comprobar que tiene el mismo trazo y colores que
+  las demás del vídeo (el salón de `nutri_dia` era más oscuro y pictórico); si no, dibujar el sitio nuevo con una escena
+  de ESTE vídeo como referencia de estilo. 3) «la intro la veo muy atropellada»: el primer párrafo se rehace con
+  <break> de la propia voz y sin recortar sus pausas (`nutri_navidad/empalme_intro.py`, y `voces_citas.py` no recorta
+  antes de `intro_fin`). 4) Fluidez: nada de golpes de zoom que duren < 0,8 s antes de un corte ni que empiecen < 0,8 s
+  después de uno (dos movimientos seguidos = salto); `plan.py` lista la duración de cada plano para revisarlo.

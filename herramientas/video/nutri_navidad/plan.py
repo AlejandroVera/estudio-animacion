@@ -86,7 +86,7 @@ P = [
     esc('es_tel_mira', H('le', 1), ana('es_tel_mira'), zoom=1.12, cy=0.36),
     # «Su jefe sí. Me manda foto del jefe.»
     esc('br_jefe_b', Tt('su', T('cabeza', 1)) - c, cambios=[ch(H('foto', 2), 'br_jefe'), ch(T('foto', 2) + 0.4, 'br_jefe_b'), ch(H('jefe', 1), 'br_jefe')],
-        zoom=1.1, cy=0.42),
+        zoom=1.35, cy=0.38),
     # «Diez menos veinte. La merluza. Y ya no me manda foto, me manda un audio.»
     esc('br_merluza', H('diez'), zoom=1.05, cy=0.55, rotulos=[R(H('diez'), '21:40', 300, 'negro', 150)]),
     # «Bajito. Desde el baño. «Ana, que me están mirando raro».»
@@ -104,8 +104,8 @@ P = [
     esc('es_tel_audio', H('pues'), ana('es_tel_audio', 'es_tel_audio_b'), zoom=1.2, cy=0.36,
         alterna=alt(['es_tel_audio', 'es_tel_audio_b'], 0.55)),
     # «Y no contesta. Media hora. Pienso que se ha desmayado.»
-    esc('es_sofa', Tt('y', T('guste')) - c, ana('es_sofa', 'es_sofa_c', capa='es_sofa'), zoom=1.3, cx=0.6, cy=0.42,
-        cambios=[ch(H('media'), 'es_sofa_c')], rotulos=[R(H('media'), '22:45', 300, 'negro', 150)]),
+    esc('es_salon', Tt('y', T('guste')) - c, ana('es_salon', 'es_salon_c', capa='es_salon'), zoom=1.12, cy=0.42,
+        cambios=[ch(H('media'), 'es_salon_c'), ch(H('desmayado'), 'es_salon_b')], rotulos=[R(H('media'), '22:45', 300, 'negro', 130, x=830)]),
     # «Que la he matado yo con un turrón.»
     esc('br_desmayo', Tt('que', T('desmayado')) - c, alterna=alt(['br_desmayo', 'br_desmayo_b'], 0.4), zoom=1.08, cy=0.5),
     # «Once menos diez. Foto. Ella, en un karaoke, con el director comercial, un micrófono y una corona de papel.»
@@ -122,10 +122,12 @@ P = [
 ]
 
 # GOLPES de zoom en los remates (copian el plano y sus rótulos)
-GOLPES = [(H('ir'), 1.5, 0.3, 0.5), (H('acaso'), 1.6, 0.5, 0.3), (H('audio'), 1.7, 0.84, 0.8), (H('azul'), 1.6, 0.5, 0.4), (H('contados'), 1.45, 0.5, 0.7),
-          (H('sí', 1), 1.55, 0.55, 0.38), (H('raro'), 1.45, 0.58, 0.42), (H('científica'), 1.5, 0.35, 0.42),
-          (Tt('turrón', T('matado')) - c, 1.5, 0.5, 0.55), (H('papel'), 1.6, 0.33, 0.5), (H('gin-tonic'), 1.5, 0.42, 0.5),
-          (H('fatal'), 1.6, 0.33, 0.44)]
+GOLPES = [(H('ir'), 1.5, 0.3, 0.5),                       # «Para ir»
+          (H('contados'), 1.45, 0.5, 0.7), (H('científica'), 1.5, 0.35, 0.42), (H('gin-tonic'), 1.5, 0.42, 0.5),
+          (H('foto', 3), 1.7, 0.84, 0.8),                    # merluza: «ya no me manda foto», hacia ella escapándose
+          (H('director'), 1.5, 0.66, 0.42)]                  # karaoke: el director comercial
+# (fuera, por no fluir: golpes de medio segundo justo antes de un corte o pegados a uno: acaso, azul, sí, audio, raro,
+#  turrón, papel, fatal)
 nuevos = []
 for t, z, gx, gy in GOLPES:
     base = [p for p in P if p['t0'] <= t][-1]

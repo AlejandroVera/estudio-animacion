@@ -5,11 +5,11 @@ import os
 import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
-BASES = {n: n for n in ['es_pide', 'es_tel_audio', 'es_tel_mira', 'es_sofa', 'es_lunes', 'br_pan', 'br_bomba', 'br_langos',
+BASES = {n: n for n in ['es_pide', 'es_tel_audio', 'es_tel_mira', 'es_salon', 'es_lunes', 'br_pan', 'br_bomba', 'br_langos',
                          'br_cabeza', 'br_jefe', 'br_merluza', 'br_bano', 'br_cientifica', 'br_turron', 'br_desmayo', 'br_karaoke',
                          'br_gintonic', 'br_oficina', 'es_rodillas', 'es_ana', 'br_examen', 'es_lorena_movil']}
-VARIANTES = {'es_pide_ana': 'es_pide', 'es_pide_movil': 'es_pide', 'es_tel_audio_b': 'es_tel_audio', 'es_sofa_b': 'es_sofa',
-             'es_sofa_c': 'es_sofa', 'es_lunes_b': 'es_lunes', 'br_pan_b': 'br_pan', 'br_bomba_b': 'br_bomba',
+VARIANTES = {'es_pide_ana': 'es_pide', 'es_pide_movil': 'es_pide', 'es_tel_audio_b': 'es_tel_audio', 'es_salon_b': 'es_salon',
+             'es_salon_c': 'es_salon', 'es_lunes_b': 'es_lunes', 'br_pan_b': 'br_pan', 'br_bomba_b': 'br_bomba',
              'br_langos_b': 'br_langos', 'br_jefe_b': 'br_jefe', 'br_cientifica_b': 'br_cientifica', 'br_karaoke_b': 'br_karaoke',
              'br_cabeza_b': 'br_cabeza', 'br_desmayo_b': 'br_desmayo', 'br_turron_b': 'br_turron',
              # arranque nuevo (v3): más cambios de imagen
@@ -20,7 +20,7 @@ DESDE_Y = {}
 DESDE_X = {}
 # capa de boca: base -> (edición con la boca abierta en crudo/, caja x0 x1 y0 y1 donde buscarla)
 BOCAS = {'es_pide': ('es_pide_bk', (0.7, 0.95, 0.38, 0.52)), 'es_tel_audio': ('es_tel_audio_bk', (0.3, 0.7, 0.3, 0.48)),
-         'es_tel_mira': ('es_tel_mira_bk', (0.3, 0.7, 0.3, 0.48)), 'es_sofa': ('es_sofa_bk', (0.5, 0.75, 0.38, 0.5)),
+         'es_tel_mira': ('es_tel_mira_bk', (0.3, 0.7, 0.3, 0.48)), 'es_salon': ('es_salon_bk', (0.35, 0.65, 0.38, 0.52)),
          'es_lunes': ('es_lunes_bk', (0.65, 0.92, 0.4, 0.55)), 'br_pan': ('br_pan_bk', (0.25, 0.5, 0.45, 0.6)),
          'br_bano': ('br_bano_bk', (0.5, 0.75, 0.35, 0.5)), 'br_turron': ('br_turron_bk', (0.35, 0.65, 0.3, 0.5)),
          'br_gintonic': ('br_gintonic_bk', (0.3, 0.5, 0.41, 0.49))}
