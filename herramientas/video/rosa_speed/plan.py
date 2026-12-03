@@ -106,7 +106,8 @@ P = [
     # «Yo ni sabía que existía esa casilla.»
     esc('es_tarjeta', Tt('yo', T('amistad')) - c, yo('es_tarjeta'), zoom=1.0),
     # «Me escribe: Oye, que mis amigos tampoco salen, ¿quedamos el sábado?»
-    esc('br_diez', Tt('me', T('casilla', 1)) - c, zoom=1.5, cx=0.6, cy=0.38),
+    esc('br_diez_c', Tt('me', T('casilla', 1)) - c, {'DIEZ': {'br_diez_c': 'br_diez_c_w', 'br_diez_d': 'br_diez_c_w'}},
+        zoom=1.35, cx=0.62, cy=0.42, alterna=alt(['br_diez_c', 'br_diez_d'], 0.6, desde=H('oye'))),   # habla el 10: boca con su voz
     # «Venga. Por algo se empieza.»
     esc('es_final', H('venga'), yo('es_final'), zoom=1.08, cy=0.45, cambios=[ch(H('empieza') + 0.3, 'es_final_b')]),
 ]

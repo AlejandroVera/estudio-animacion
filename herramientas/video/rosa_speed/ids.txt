@@ -50,3 +50,15 @@ es_final_wk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOg
 es_final_bk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_091057_41d2281f-0c6b-4bea-897e-295a66554796.png
 br_diez https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_091056_aa869ac3-518a-4b13-a525-d2771ce6a964.png
 es_final_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_091057_c955bc9a-c211-4703-9493-c6ef01872e77.png
+es_cita1 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095645_37b9f5b1-d041-477f-809a-226f79d9a57f.png
+es_barra https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095645_9d531c98-a233-4b70-90b0-22d52f47a66e.png
+es_signo https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095646_c3812465-b505-41b6-b591-4587129c0304.png
+br_diez_c https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095644_487e34f5-e6cc-4623-89b0-80255f2deb65.png
+es_cita1_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095809_4704af8f-d8ef-440f-87d3-d603fac85e38.png
+es_cita1_bk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095812_45de04de-e12d-4fdb-857a-08029d636b24.png
+es_cita1_wk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095810_d3e14392-4e26-4ded-86c5-0c7cd0fc61c7.png
+es_barra_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095809_4c2a35d7-5ca2-4bc8-9f12-fbac9f10577f.png
+es_barra_bk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095809_e23d202a-b7c8-4a60-ad47-cdc5dcb99113.png
+es_signo_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095810_524d0fc6-7161-498d-9f88-5cd92eacb852.png
+es_signo_bk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095812_15e90711-e809-413b-acb4-fe9fc0f67bae.png
+br_diez_d https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261203_095810_6b39a716-d94e-42a5-a78e-2279dadf341c.png

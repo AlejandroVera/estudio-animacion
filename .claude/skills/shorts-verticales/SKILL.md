@@ -276,3 +276,10 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   <break> de la propia voz y sin recortar sus pausas (`nutri_navidad/empalme_intro.py`, y `voces_citas.py` no recorta
   antes de `intro_fin`). 4) Fluidez: nada de golpes de zoom que duren < 0,8 s antes de un corte ni que empiecen < 0,8 s
   después de uno (dos movimientos seguidos = salto); `plan.py` lista la duración de cada plano para revisarlo.
+- 2026-12-03 («Speed dating», chico rosa): 1) «el chaval que hace match, cuando habla, tienes que animarle»: TODO personaje
+  que habla con su voz necesita boca animada; si su dibujo ya tiene la boca abierta (sonrisa), se pide una edición con la
+  boca CERRADA y esa es la base; la boca abierta = el dibujo original (`rosa_speed`: br_diez_c + capa br_diez_c_w). 2) «el
+  personaje rosa es bastante más bajito que la otra / en la barra»: al dibujarle con otros adultos pedir «an ADULT the SAME
+  SIZE as her, heads at exactly the same height» (o «as tall as the bartender»); revisar la altura en cada plano. 3) «la del
+  signo tiene tres brazos»: un brazo que sale de detrás de un chal se lee como un tercero; al pedir el gesto, decir qué
+  hace CADA mano (RIGHT hand…, LEFT hand…) y «her arms come from her shoulders».

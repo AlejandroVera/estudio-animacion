@@ -8,9 +8,10 @@ from scipy import ndimage as ndi
 
 BASES = {n: n for n in ['es_movil', 'br_padres', 'br_chat', 'es_calle', 'es_barra', 'es_pegatina', 'br_sala', 'es_cita1',
                          'es_cita2', 'es_mirar', 'es_signo', 'es_entrevista', 'es_ex', 'es_ultima', 'es_correo', 'br_diez',
-                         'es_tarjeta', 'es_final']}
+                         'es_tarjeta', 'es_final', 'br_diez_c']}
 VARIANTES = {n + '_b': n for n in ['es_movil', 'br_padres', 'es_barra', 'es_pegatina', 'br_sala', 'es_cita1', 'es_mirar',
                                    'es_signo', 'es_entrevista', 'es_ex', 'es_ultima', 'es_correo', 'es_final']}
+VARIANTES['br_diez_d'] = 'br_diez_c'   # el 10 saluda (versión con la boca cerrada, para que hable)
 HASTA_Y = {}
 EROSION = {}   # boca pegada al contorno: casi sin recortar (si no, se corta)
 DESDE_Y = {}
@@ -19,11 +20,12 @@ DESDE_X = {}
 CHICO = ['es_movil', 'es_calle', 'es_barra', 'es_pegatina', 'es_correo', 'es_cita1', 'es_cita2', 'es_entrevista', 'es_ultima',
          'es_mirar', 'es_signo', 'es_ex', 'es_tarjeta', 'es_final']
 BOCAS = {n: (n, n + '_bk', None) for n in CHICO}
-BOCAS.update({'es_cita1_w': ('es_cita1', 'es_cita1_wk', 'auto'),
+BOCAS.update({'es_cita1_w': ('es_cita1', 'es_cita1_wk', (0.7, 0.9, 0.44, 0.56)),
               'es_cita2_w': ('es_cita2', 'es_cita2_wk', 'auto'),
               'es_entrevista_w': ('es_entrevista', 'es_entrevista_wk', 'auto'),
               'es_ultima_w': ('es_ultima', 'es_ultima_wk', 'auto'),
-              'es_final_w': ('es_final', 'es_final_wk', 'auto')})
+              'es_final_w': ('es_final', 'es_final_wk', 'auto'),
+              'br_diez_c_w': ('br_diez_c', 'br_diez', 'auto')})   # su boca abierta = el dibujo original (sonrisa abierta)
 
 # el final salió con un marco blanco: se recorta el mismo rectángulo en sus cuatro dibujos (base, gesto y bocas)
 import os as _os

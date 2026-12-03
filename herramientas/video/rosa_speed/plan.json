@@ -824,12 +824,31 @@
   },
   {
    "t0": 83.12,
-   "fondo": "img/br_diez.jpg",
-   "zoom": 1.5,
-   "cx": 0.6,
-   "cy": 0.38,
+   "fondo": "img/br_diez_c.jpg",
+   "zoom": 1.35,
+   "cx": 0.62,
+   "cy": 0.42,
    "bocas": {},
-   "habla": false
+   "habla": true,
+   "hablan": {
+    "DIEZ": {
+     "img/br_diez_c.jpg": [
+      "img/br_diez_c_w_boca.png"
+     ],
+     "img/br_diez_d.jpg": [
+      "img/br_diez_c_w_boca.png"
+     ]
+    }
+   },
+   "alterna": {
+    "imgs": [
+     "img/br_diez_c.jpg",
+     "img/br_diez_d.jpg"
+    ],
+    "cada": 0.6,
+    "desde": 83.817,
+    "hasta": 999
+   }
   },
   {
    "t0": 87.25399999999999,
