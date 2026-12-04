@@ -22,3 +22,6 @@ es_decepcion_wk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34z
 br_camello_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261204_153337_c7c0d223-ab6b-40e6-881d-b8b5fd3e1480.png
 es_entra_b https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261204_153342_357dd938-05c1-43ac-ab7a-f88634a385ef.png
 es_secreto_wk https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261204_153550_6a708855-af66-424f-ad43-d0a1533b57ff.png
+portada_1 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261204_165616_1aff00fb-d103-421c-892c-0c80643a18cf.png
+portada_2 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261204_165617_c22c0751-b253-467d-8246-8b46770d670f.png
+portada_3 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261204_165720_423160a4-71ef-47db-9014-56cd69e8bbdc.png
