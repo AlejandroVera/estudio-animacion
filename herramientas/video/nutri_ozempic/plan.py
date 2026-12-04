@@ -83,7 +83,7 @@ P = [
     esc('es_senora_plan', Tt('yo', T('kilos')) - c, ana('es_senora_plan', capa='es_senora'), zoom=1.15, cy=0.45),
     # «A la semana siguiente me dice que lo ha comprado en una web que se llama tu farmacia barata punto com.»
     esc('br_web', Tt('a', T('citar')) - c, zoom=1.05, cy=0.5,
-        rotulos=[R(H('semana'), 'UNA SEMANA DESPUÉS', 300, 'negro', 90), R(H('tu'), 'tufarmaciabarata.com', 1650, 'rojo', 72)]),
+        rotulos=[R(H('semana'), 'UNA SEMANA DESPUÉS', 1480, 'negro', 90, H('tu')), R(H('tu'), 'tufarmaciabarata.com', 1650, 'rojo', 72)]),
     # «Las instrucciones están en ruso y quiere que le confirme si lo de dentro es lo que pone fuera.»
     esc('br_caja', H('las'), zoom=1.05, cy=0.5),
     # «Yo no lo sé. Ella tampoco.»

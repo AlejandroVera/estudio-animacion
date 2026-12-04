@@ -311,12 +311,13 @@
      "t0": 34.504,
      "texto": "UNA SEMANA DESPUÉS",
      "x": 540,
-     "y": 300,
+     "y": 1480,
      "color": "negro",
      "tam": 90,
      "centro": true,
      "fijo": true,
-     "caja": true
+     "caja": true,
+     "t1": 38.291
     },
     {
      "t0": 38.291,
@@ -344,12 +345,13 @@
      "t0": 34.504,
      "texto": "UNA SEMANA DESPUÉS",
      "x": 540,
-     "y": 300,
+     "y": 1480,
      "color": "negro",
      "tam": 90,
      "centro": true,
      "fijo": true,
-     "caja": true
+     "caja": true,
+     "t1": 38.291
     },
     {
      "t0": 38.291,

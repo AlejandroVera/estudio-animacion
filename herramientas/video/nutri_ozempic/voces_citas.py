@@ -7,7 +7,7 @@ exec(open('../voz.py').read().split('\norden = sys.argv[1]')[0])
 VOZ = {'SENORA': '9oWKy782oltLmeuOUdq7'}   # Carmen: la señora del Ozempic (madura, con clase)
 TEMPO = 1.0
 TEMPO_Q = {}
-GANANCIA = {'SENORA': 0.8}
+GANANCIA = {'SENORA': 1.15}
 # (quien, texto, primera palabra, última palabra, buscar desde)
 CITAS = [('SENORA', 'Vengo a por lo del Ozempic.', 'vengo', 'ozempic', 'dice'),
          ('SENORA', '¿Y tú no podrías hacer algo para conseguírmela?', 'y', 'conseguírmela', 'decepcionada')]
