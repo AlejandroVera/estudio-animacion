@@ -1,0 +1,530 @@
+{
+ "alineacion": "voz/oz.json",
+ "audio": "voz/oz.mp3",
+ "vel_letra": 0.03,
+ "sin_recolor": [
+  "es_",
+  "br_"
+ ],
+ "subtitulos": {
+  "y": 230,
+  "tam": 80,
+  "max": 4,
+  "contorno": 14,
+  "mayusculas": true,
+  "cola": 0.2,
+  "colores": {
+   "SENORA": [
+    255,
+    226,
+    40
+   ]
+  }
+ },
+ "duracion": 69.78,
+ "planos": [
+  {
+   "t0": 0,
+   "fondo": "img/br_antes.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 0.8109999999999999,
+     "texto": "DIETAS",
+     "x": 540,
+     "y": 1600,
+     "color": "negro",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 1.809,
+   "fondo": "img/br_ahora.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 2.5869999999999997,
+     "texto": "EL PINCHAZO",
+     "x": 540,
+     "y": 1600,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 3.783,
+   "fondo": "img/es_entra.jpg",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.48,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 5.745,
+   "fondo": "img/es_senora.jpg",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_senora.jpg": [
+      "img/es_senora_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 9.042,
+   "fondo": "img/es_secreto.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.42,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "SENORA": {
+     "img/es_secreto.jpg": [
+      "img/es_secreto_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 10.122,
+   "fondo": "img/es_secreto.jpg",
+   "zoom": 1.45,
+   "cx": 0.5,
+   "cy": 0.4,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "SENORA": {
+     "img/es_secreto.jpg": [
+      "img/es_secreto_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 11.533,
+   "fondo": "img/es_ana_si.jpg",
+   "zoom": 1.25,
+   "cx": 0.5,
+   "cy": 0.38,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_ana_si.jpg": [
+      "img/es_ana_boca.png"
+     ],
+     "img/es_ana.jpg": [
+      "img/es_ana_boca.png"
+     ]
+    }
+   },
+   "alterna": {
+    "imgs": [
+     "img/es_ana_si.jpg",
+     "img/es_ana.jpg"
+    ],
+    "cada": 0.7,
+    "desde": 0,
+    "hasta": 999
+   }
+  },
+  {
+   "t0": 14.506,
+   "fondo": "img/es_decepcion.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.42,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "SENORA": {
+     "img/es_decepcion.jpg": [
+      "img/es_decepcion_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 18.314,
+   "fondo": "img/es_decepcion.jpg",
+   "zoom": 1.35,
+   "cx": 0.5,
+   "cy": 0.42,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "SENORA": {
+     "img/es_decepcion.jpg": [
+      "img/es_decepcion_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 20.231,
+   "fondo": "img/es_ana_ceja.jpg",
+   "zoom": 1.4,
+   "cx": 0.5,
+   "cy": 0.33,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_ana_ceja.jpg": [
+      "img/es_ana_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 22.019000000000002,
+   "fondo": "img/br_camello.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_camello.jpg",
+     "img/br_camello_b.jpg"
+    ],
+    "cada": 0.35,
+    "desde": 0,
+    "hasta": 999
+   }
+  },
+  {
+   "t0": 23.691000000000003,
+   "fondo": "img/es_senora_b.jpg",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_senora_b.jpg": [
+      "img/es_senora_boca.png"
+     ]
+    }
+   },
+   "rotulos": [
+    {
+     "t0": 24.538,
+     "texto": "DIABETES",
+     "x": 540,
+     "y": 1600,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 25.387,
+   "fondo": "img/es_senora_movil.jpg",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 26.467000000000002,
+   "fondo": "img/br_prima.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 28.801000000000002,
+     "texto": "-12 KG",
+     "x": 540,
+     "y": 1550,
+     "color": "rojo",
+     "tam": 160,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 29.731,
+   "fondo": "img/es_senora_plan.jpg",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_senora_plan.jpg": [
+      "img/es_senora_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 34.26,
+   "fondo": "img/br_web.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 34.504,
+     "texto": "UNA SEMANA DESPUÉS",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 90,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 38.291,
+     "texto": "tufarmaciabarata.com",
+     "x": 540,
+     "y": 1650,
+     "color": "rojo",
+     "tam": 72,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 38.291,
+   "fondo": "img/br_web.jpg",
+   "zoom": 1.45,
+   "cx": 0.5,
+   "cy": 0.42,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 34.504,
+     "texto": "UNA SEMANA DESPUÉS",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 90,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 38.291,
+     "texto": "tufarmaciabarata.com",
+     "x": 540,
+     "y": 1650,
+     "color": "rojo",
+     "tam": 72,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 40.346999999999994,
+   "fondo": "img/br_caja.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 44.062999999999995,
+   "fondo": "img/br_caja.jpg",
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.48,
+   "bocas": {},
+   "habla": false,
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 45.817,
+   "fondo": "img/es_senora.jpg",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_senora.jpg": [
+      "img/es_senora_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 47.723,
+   "fondo": "img/es_secreto.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.42,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 48.768,
+     "texto": "x2",
+     "x": 540,
+     "y": 1600,
+     "color": "rojo",
+     "tam": 200,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 49.696999999999996,
+   "fondo": "img/br_influencer.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 52.448,
+     "texto": "1.000.000 SEGUIDORES",
+     "x": 540,
+     "y": 1700,
+     "color": "negro",
+     "tam": 70,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 54.202,
+   "fondo": "img/br_influencer.jpg",
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.35,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 52.448,
+     "texto": "1.000.000 SEGUIDORES",
+     "x": 540,
+     "y": 1700,
+     "color": "negro",
+     "tam": 70,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 55.887,
+   "fondo": "img/es_ana_ceja.jpg",
+   "zoom": 1.25,
+   "cx": 0.5,
+   "cy": 0.38,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_ana_ceja.jpg": [
+      "img/es_ana_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 58.535,
+   "fondo": "img/es_fachada.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 62.425,
+   "fondo": "img/es_fachada.jpg",
+   "zoom": 1.7,
+   "cx": 0.8,
+   "cy": 0.43,
+   "bocas": {},
+   "habla": false,
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 64.00399999999999,
+   "fondo": "img/br_cola.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 67.081,
+   "fondo": "img/br_cola.jpg",
+   "zoom": 1.4,
+   "cx": 0.6,
+   "cy": 0.4,
+   "bocas": {},
+   "habla": false,
+   "cambios": [],
+   "golpe": true
+  }
+ ]
+}
