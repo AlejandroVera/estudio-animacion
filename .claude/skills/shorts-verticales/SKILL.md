@@ -283,3 +283,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   SIZE as her, heads at exactly the same height» (o «as tall as the bartender»); revisar la altura en cada plano. 3) «la del
   signo tiene tres brazos»: un brazo que sale de detrás de un chal se lee como un tercero; al pedir el gesto, decir qué
   hace CADA mano (RIGHT hand…, LEFT hand…) y «her arms come from her shoulders».
+- 2026-12-05 («Fibermaxxing», nutri): un personaje NUEVO que sale en muchos planos se dibuja primero UNA vez (dibujo
+  maestro) y todos sus planos se piden con ese dibujo como referencia («EXACTLY the same young woman as the reference»);
+  pedidos todos a partir de la referencia de Ana, la paciente salía distinta en cada uno (con las gafas de Ana, canosa,
+  con otro jersey). Pedir sacos y tarros «plain, no labels» evita los «OATS/BRAN/CHIA SEEDS» en inglés.
