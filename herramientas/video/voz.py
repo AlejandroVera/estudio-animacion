@@ -30,7 +30,8 @@ def opcion(nombre, defecto=None):
 
 
 def api_voz(texto, voz, antes='', despues=''):
-    body = {'texto': texto, 'voz': voz, 'modelo': 'eleven_multilingual_v2', 'tiempos': True}
+    # --modelo eleven_v3: más expresivo (acepta indicaciones entre corchetes: [irónica], [suspira]…)
+    body = {'texto': texto, 'voz': voz, 'modelo': opcion('--modelo', 'eleven_multilingual_v2'), 'tiempos': True}
     if antes:
         body['antes'] = antes
     if despues:
