@@ -292,6 +292,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   y el guion con indicaciones de interpretación entre corchetes, en inglés, por frase («[casual, telling a funny story to a
   friend]», «[amused]», «[deadpan]», «[laughs softly]», «[ironic]», «[sighs]», «[incredulous]»: ver
   `nutri_fibra/guion_v3.txt`). Después `nutri_fibra/ritmo_v3.py`: quita de la alineación las palabras de los corchetes (la
-  API las devuelve aunque no se oyen) y sube el ritmo un 10 % (atempo, sin cambiar el tono). En `voces_citas.py` NO recortar
-  las pausas a 0,14 s (eso lo volvía leído): solo las de más de 1,1 s, que son risas y suspiros de la interpretación. La
+  API las devuelve aunque no se oyen) y sube el ritmo un 10 % (atempo, sin cambiar el tono). Pausas: Alejandro las quiere CORTAS («sin las pausas, le
+  falta ritmo»): en `voces_citas.py` toda pausa de más de 0,3 s se recorta, dejando 0,05 s tras la palabra y 0,2 s antes de
+  la siguiente (la voz v3 arranca antes de lo que marca su alineación: con 0,07 s se comía el «Nor» de «Normal»). La
   voz anterior (Sofía `eZxqQzb5CuYo3Kl6EXfZ`, modelo estable) queda descartada para la nutri.

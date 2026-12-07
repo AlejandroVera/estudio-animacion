@@ -65,14 +65,16 @@ fin_ = x[int(prev_t * SR):].copy(); F = int(0.01 * SR); fin_[:F] *= np.linspace(
 nuevas += [dict(p, inicio=round(p['inicio'] + (t_out - prev_t), 3), fin=round(p['fin'] + (t_out - prev_t), 3)) for p in pal[prev_k:]]
 y = np.concatenate(partes)
 # ritmo: toda pausa entre palabras de más de MAXP se deja en DEJA (con respiración o sin ella), con fundidos
-MAXP, DEJA = 1.1, 0.85   # voz de Amaia (v3): sus pausas son risas y suspiros de la interpretación; solo se acortan las muy largas
+MAXP, DEJA = 0.3, 0.25   # «quiero que lo repitas sin las pausas, le falta ritmo»: toda pausa se deja corta (también en la intro)
 INTRO_FIN = next(p['inicio'] for p in nuevas if lim(p['texto']) == 'fibermaxing' and p['inicio'] > 3)   # el arranque conserva sus pausas
 F = int(0.012 * SR)
 cortes = []
 for p, q in zip(nuevas, nuevas[1:]):
-    if q['inicio'] - p['fin'] > MAXP and p['fin'] > INTRO_FIN + 0.05:   # la intro conserva sus pausas (iba atropellada)
-        a0 = p['fin'] + DEJA / 2
-        cortes.append((a0, q['inicio'] - DEJA / 2))
+    if q['inicio'] - p['fin'] > MAXP and p['fin'] > -1:   # la intro conserva sus pausas (iba atropellada)
+        # la voz expresiva arranca las palabras antes de lo que marca la alineación: margen de 0,2 s antes de cada palabra
+        a0 = p['fin'] + 0.05
+        if q['inicio'] - 0.2 - a0 > 0.05:
+            cortes.append((a0, q['inicio'] - 0.2))
 trozos, prev = [], 0.0
 for a0, a1 in cortes:
     t = y[int(prev * SR):int(a0 * SR)].copy(); t[-F:] *= np.linspace(1, 0, F); trozos.append(t); prev = a1

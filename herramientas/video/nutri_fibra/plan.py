@@ -60,7 +60,7 @@ P = [
         rotulos=[R(H('tres'), '3 DÍAS', 300, 'negro', 130)]),
     esc('br_flota', H('ligerísima') - 0.3, zoom=1.05, cy=0.48),
     # «Normal. Ya no le queda nada dentro.»
-    esc('es_ana_ceja', H('normal'), ana('es_ana_ceja', capa='es_ana'), zoom=1.35, cy=0.35),
+    esc('es_ana_ceja', H('normal'), ana('es_ana_ceja', capa='es_ana'), zoom=1.45, cy=0.34),
     # «Fibermaxing. Que es comer fibra como si mañana la prohibieran.»
     esc('br_super', H('fibermaxing', 1), zoom=1.08, cy=0.5, alterna=alt(['br_super', 'br_super_b'], 0.5),
         rotulos=[R(H('fibermaxing', 1), 'FIBERMAXXING', 300, 'rojo', 100)]),
@@ -99,7 +99,7 @@ P = [
     esc('es_apunta', Tt('lo', T('watermaxing')) - c, zoom=1.05, cy=0.42),
 ]
 
-GOLPES = [(H('nada'), 1.5, 0.5, 0.35), (H('lentejas'), 1.5, 0.55, 0.42), (H('veinticinco'), 1.25, 0.5, 0.45),
+GOLPES = [(H('lentejas'), 1.5, 0.55, 0.42), (H('veinticinco'), 1.25, 0.5, 0.45),
           (H('es', 2) if False else Tt('es', T('agua', 2)) - c, 1.45, 0.5, 0.65), (H('vídeo', 2), 1.35, 0.5, 0.4)]
 nuevos = []
 for t, z, gx, gy in GOLPES:
