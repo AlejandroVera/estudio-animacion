@@ -577,12 +577,18 @@
   },
   {
    "t0": 61.332,
-   "fondo": "img/es_apunta.jpg",
-   "zoom": 1.05,
+   "fondo": "img/es_pantalla_apunta.jpg",
+   "zoom": 1.08,
    "cx": 0.5,
    "cy": 0.42,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "cambios": [
+    {
+     "t": 62.218,
+     "fondo": "img/es_pantalla_ensena.jpg"
+    }
+   ]
   }
  ]
 }

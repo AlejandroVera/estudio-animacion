@@ -98,7 +98,8 @@ P = [
     esc('es_ana_senala', Tt('así', T('nadie')) - c, ana('es_ana_senala', capa='es_ana'), zoom=1.25, cy=0.38),
     esc('es_agua', H('watermaxing') - 0.15, ana('es_agua'), zoom=1.15, cy=0.4, rotulos=[R(H('watermaxing'), 'WATERMAXXING', 1600, 'azul', 110)]),
     # «Lo apunta encantada.»
-    esc('es_apunta', Tt('lo', T('watermaxing')) - c, zoom=1.05, cy=0.42),
+    esc('es_pantalla_apunta', Tt('lo', T('watermaxing')) - c, zoom=1.08, cy=0.42,
+        cambios=[ch(T('encantada') + 0.35, 'es_pantalla_ensena')]),
 ]
 
 GOLPES = [(H('lentejas'), 1.5, 0.55, 0.42), (H('veinticinco'), 1.25, 0.5, 0.45),

@@ -15,12 +15,13 @@ VARIANTES = {'es_ana_si': 'es_ana', 'es_ana_ceja': 'es_ana', 'br_bano_b': 'br_ba
              'es_ana_jarras': 'es_ana', 'es_llamada_frente': 'es_llamada', 'es_llamada_senala': 'es_llamada',
              'es_llamada_cuenta': 'es_llamada', 'es_pantalla_chia': 'es_pantalla', 'es_pantalla_pulgar': 'es_pantalla',
              'es_pantalla_avena': 'es_pantalla', 'es_pantalla_hombros': 'es_pantalla', 'es_pantalla_papel': 'es_pantalla',
-             'br_bano_revista': 'br_bano', 'br_bano_avena': 'br_bano'}
+             'br_bano_revista': 'br_bano', 'br_bano_avena': 'br_bano',
+             'es_pantalla_apunta': 'es_pantalla', 'es_pantalla_ensena': 'es_pantalla'}   # final: lo apunta (antes una tableta flotando)
 HASTA_Y = {}
 # videollamada: lo que cambia solo dentro de la pantalla del portátil (la bolsa, el cuenco y los brazos bajaban por
 # encima del marco y del teclado; así quedan cortados por el marco, como en una videollamada de verdad)
 DENTRO = {n: (172, 1368, 0, 1582) for n in ['es_pantalla_b', 'es_pantalla_chia', 'es_pantalla_pulgar', 'es_pantalla_avena',
-                                              'es_pantalla_hombros', 'es_pantalla_papel']}
+                                              'es_pantalla_hombros', 'es_pantalla_papel', 'es_pantalla_apunta', 'es_pantalla_ensena']}
 DESDE_Y = {}
 DESDE_X = {}
 BOCAS = {'es_llamada': ('es_llamada_bk', (0.68, 0.8, 0.39, 0.47)), 'es_agua': ('es_agua_bk', (0.3, 0.7, 0.35, 0.55)),

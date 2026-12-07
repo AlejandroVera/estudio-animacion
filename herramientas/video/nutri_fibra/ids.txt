@@ -46,3 +46,5 @@ es_pantalla_hombros https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9ka
 es_pantalla_papel https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_125556_2644ada9-b1fc-4b7d-9398-f5dd9d11d5eb.png
 br_bano_revista https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_125554_2b49fc59-4324-446c-aaac-a30adf3042a5.png
 br_bano_avena https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_125557_ece5df9d-f7ba-4917-a1cd-b0dd46a9354b.png
+es_pantalla_apunta https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_135259_40fcac27-8a07-4324-8952-ffefee96f0f7.png
+es_pantalla_ensena https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_135302_0e6552e3-69f1-4adf-aa7b-257d7b741923.png
