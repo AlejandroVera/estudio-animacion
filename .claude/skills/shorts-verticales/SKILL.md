@@ -296,3 +296,6 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   falta ritmo»): en `voces_citas.py` toda pausa de más de 0,3 s se recorta, dejando 0,05 s tras la palabra y 0,2 s antes de
   la siguiente (la voz v3 arranca antes de lo que marca su alineación: con 0,07 s se comía el «Nor» de «Normal»). La
   voz anterior (Sofía `eZxqQzb5CuYo3Kl6EXfZ`, modelo estable) queda descartada para la nutri.
+- 2026-12-07 (después): Alejandro DESCARTÓ también la voz de Amaia («volver a la voz original, no me está convenciendo»).
+  La voz de la nutri SIGUE SIENDO Sofía `eZxqQzb5CuYo3Kl6EXfZ` (modelo estable) y lo que anula la nota anterior sobre
+  Amaia. Pausas: TODAS cortas (MAXP 0,18 → 0,14 s), también en el primer párrafo («quita el tema de las pausas»).
