@@ -305,3 +305,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   cruzados, móvil) y 4-5 por cada plano que se repite (videollamada: señala la pantalla, cuenta con los dedos, vaso de
   agua, mano en la frente; la paciente: bolsa de chía, pulgares, cuchara de avena, hombros, abraza el papel). Repartirlos
   como CAMBIOS en la palabra que los justifica (uno por idea), no como una alternancia de dos.
+- 2026-12-07 («las animaciones de la chica del ordenador se salen de la pantalla»): en un plano de VIDEOLLAMADA (persona
+  dentro de una pantalla), las ediciones dibujan objetos y brazos por encima del marco y del teclado. En `preparar.py`
+  (`DENTRO`) la máscara de cada gesto se limita al interior de la pantalla medido en la base (y la ventanita de la otra
+  persona se protege): así lo que sobresale queda cortado por el marco, como en una videollamada real.

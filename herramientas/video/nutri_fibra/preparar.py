@@ -17,6 +17,10 @@ VARIANTES = {'es_ana_si': 'es_ana', 'es_ana_ceja': 'es_ana', 'br_bano_b': 'br_ba
              'es_pantalla_avena': 'es_pantalla', 'es_pantalla_hombros': 'es_pantalla', 'es_pantalla_papel': 'es_pantalla',
              'br_bano_revista': 'br_bano', 'br_bano_avena': 'br_bano'}
 HASTA_Y = {}
+# videollamada: lo que cambia solo dentro de la pantalla del portátil (la bolsa, el cuenco y los brazos bajaban por
+# encima del marco y del teclado; así quedan cortados por el marco, como en una videollamada de verdad)
+DENTRO = {n: (172, 1368, 0, 1582) for n in ['es_pantalla_b', 'es_pantalla_chia', 'es_pantalla_pulgar', 'es_pantalla_avena',
+                                              'es_pantalla_hombros', 'es_pantalla_papel']}
 DESDE_Y = {}
 DESDE_X = {}
 BOCAS = {'es_llamada': ('es_llamada_bk', (0.68, 0.8, 0.39, 0.47)), 'es_agua': ('es_agua_bk', (0.3, 0.7, 0.35, 0.55)),
@@ -109,6 +113,9 @@ for nom, base in VARIANTES.items():
         m[:int(DESDE_Y[nom] * m.shape[0])] = False
     if nom in DESDE_X:
         m[:, int(DESDE_X[nom] * m.shape[1]):] = False
+    if nom in DENTRO:
+        x0, x1, y0, y1 = DENTRO[nom]; z = np.zeros_like(m); z[y0:y1, x0:x1] = True; m &= z
+        m[1262:1572, 1056:1362] = False   # la ventanita de Ana en la esquina de la videollamada queda siempre encima
     if nom in HASTA_Y:
         m[int(HASTA_Y[nom] * m.shape[0]):] = False
     al = np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(3))).astype(float)[..., None] / 255
