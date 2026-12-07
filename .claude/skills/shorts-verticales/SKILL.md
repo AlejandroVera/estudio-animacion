@@ -287,3 +287,11 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   maestro) y todos sus planos se piden con ese dibujo como referencia («EXACTLY the same young woman as the reference»);
   pedidos todos a partir de la referencia de Ana, la paciente salía distinta en cada uno (con las gafas de Ana, canosa,
   con otro jersey). Pedir sacos y tarros «plain, no labels» evita los «OATS/BRAN/CHIA SEEDS» en inglés.
+- 2026-12-07 («Fibermaxxing», «la locución va como leída, no hablada»; tras probar seis voces): VOZ NUEVA DE LA NUTRI =
+  Amaia `f9DFWr0Y8aHd6VNMEdTt` con el modelo expresivo (`voz.py generar … --voz f9DFWr0Y8aHd6VNMEdTt --modelo eleven_v3`)
+  y el guion con indicaciones de interpretación entre corchetes, en inglés, por frase («[casual, telling a funny story to a
+  friend]», «[amused]», «[deadpan]», «[laughs softly]», «[ironic]», «[sighs]», «[incredulous]»: ver
+  `nutri_fibra/guion_v3.txt`). Después `nutri_fibra/ritmo_v3.py`: quita de la alineación las palabras de los corchetes (la
+  API las devuelve aunque no se oyen) y sube el ritmo un 10 % (atempo, sin cambiar el tono). En `voces_citas.py` NO recortar
+  las pausas a 0,14 s (eso lo volvía leído): solo las de más de 1,1 s, que son risas y suspiros de la interpretación. La
+  voz anterior (Sofía `eZxqQzb5CuYo3Kl6EXfZ`, modelo estable) queda descartada para la nutri.
