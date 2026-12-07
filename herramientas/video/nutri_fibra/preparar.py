@@ -9,7 +9,13 @@ BASES = {n: n for n in ['br_cocina', 'br_bano', 'br_flota', 'br_super', 'br_infl
                          'es_llamada', 'es_pantalla', 'br_cemento', 'es_agua', 'es_apunta', 'es_ana']}
 VARIANTES = {'es_ana_si': 'es_ana', 'es_ana_ceja': 'es_ana', 'br_bano_b': 'br_bano', 'br_cocina_b': 'br_cocina',
              'br_super_b': 'br_super', 'br_cuchara_b': 'br_cuchara', 'es_llamada_b': 'es_llamada', 'es_pantalla_b': 'es_pantalla',
-             'br_influ_b': 'br_influ'}
+             'br_influ_b': 'br_influ',
+             # más variedad (v6): gestos nuevos de Ana, de la videollamada y del baño
+             'es_ana_dedo': 'es_ana', 'es_ana_frente': 'es_ana', 'es_ana_piensa': 'es_ana', 'es_ana_senala': 'es_ana',
+             'es_ana_jarras': 'es_ana', 'es_llamada_frente': 'es_llamada', 'es_llamada_senala': 'es_llamada',
+             'es_llamada_cuenta': 'es_llamada', 'es_pantalla_chia': 'es_pantalla', 'es_pantalla_pulgar': 'es_pantalla',
+             'es_pantalla_avena': 'es_pantalla', 'es_pantalla_hombros': 'es_pantalla', 'es_pantalla_papel': 'es_pantalla',
+             'br_bano_revista': 'br_bano', 'br_bano_avena': 'br_bano'}
 HASTA_Y = {}
 DESDE_Y = {}
 DESDE_X = {}

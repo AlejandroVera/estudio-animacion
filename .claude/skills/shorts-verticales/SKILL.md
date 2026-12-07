@@ -299,3 +299,9 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
 - 2026-12-07 (después): Alejandro DESCARTÓ también la voz de Amaia («volver a la voz original, no me está convenciendo»).
   La voz de la nutri SIGUE SIENDO Sofía `eZxqQzb5CuYo3Kl6EXfZ` (modelo estable) y lo que anula la nota anterior sobre
   Amaia. Pausas: TODAS cortas (MAXP 0,18 → 0,14 s), también en el primer párrafo («quita el tema de las pausas»).
+- 2026-12-07 («las animaciones son repetitivas, los gestos de la nutri son los mismos, la del baño hace todo el rato lo
+  mismo»): con 2-3 gestos por personaje NO basta en un vídeo de un minuto. Mínimo 5 gestos de Ana de pie (los de
+  `nutri_fibra`: dedo arriba, mano en la frente, pensando, señala a cámara, brazos en jarras, encogida de hombros, brazos
+  cruzados, móvil) y 4-5 por cada plano que se repite (videollamada: señala la pantalla, cuenta con los dedos, vaso de
+  agua, mano en la frente; la paciente: bolsa de chía, pulgares, cuchara de avena, hombros, abraza el papel). Repartirlos
+  como CAMBIOS en la palabra que los justifica (uno por idea), no como una alternancia de dos.

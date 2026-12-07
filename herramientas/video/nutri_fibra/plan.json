@@ -65,9 +65,11 @@
    "alterna": {
     "imgs": [
      "img/br_bano.jpg",
-     "img/br_bano_b.jpg"
+     "img/br_bano_revista.jpg",
+     "img/br_bano_b.jpg",
+     "img/br_bano_avena.jpg"
     ],
-    "cada": 0.7,
+    "cada": 0.6,
     "desde": 0,
     "hasta": 4.4350000000000005
    },
@@ -106,9 +108,18 @@
     "ANA": {
      "img/es_ana_ceja.jpg": [
       "img/es_ana_boca.png"
+     ],
+     "img/es_ana_frente.jpg": [
+      "img/es_ana_boca.png"
      ]
     }
-   }
+   },
+   "cambios": [
+    {
+     "t": 7.397,
+     "fondo": "img/es_ana_frente.jpg"
+    }
+   ]
   },
   {
    "t0": 8.256,
@@ -341,9 +352,11 @@
    "alterna": {
     "imgs": [
      "img/es_pantalla.jpg",
-     "img/es_pantalla_b.jpg"
+     "img/es_pantalla_papel.jpg",
+     "img/es_pantalla_b.jpg",
+     "img/es_pantalla_avena.jpg"
     ],
-    "cada": 0.8,
+    "cada": 0.75,
     "desde": 0,
     "hasta": 999
    }
@@ -363,10 +376,27 @@
      ],
      "img/es_llamada_b.jpg": [
       "img/es_llamada_boca.png"
+     ],
+     "img/es_llamada_cuenta.jpg": [
+      "img/es_llamada_boca.png"
+     ],
+     "img/es_llamada_senala.jpg": [
+      "img/es_llamada_boca.png"
+     ],
+     "img/es_llamada_frente.jpg": [
+      "img/es_llamada_boca.png"
      ]
     }
    },
    "cambios": [
+    {
+     "t": 37.998,
+     "fondo": "img/es_llamada_senala.jpg"
+    },
+    {
+     "t": 39.333,
+     "fondo": "img/es_llamada_cuenta.jpg"
+    },
     {
      "t": 41.818999999999996,
      "fondo": "img/es_llamada_b.jpg"
@@ -404,30 +434,29 @@
    "alterna": {
     "imgs": [
      "img/es_pantalla_b.jpg",
-     "img/es_pantalla.jpg"
+     "img/es_pantalla_pulgar.jpg",
+     "img/es_pantalla_b.jpg",
+     "img/es_pantalla_hombros.jpg"
     ],
     "cada": 0.7,
     "desde": 0,
-    "hasta": 999
-   }
+    "hasta": 47.452
+   },
+   "cambios": [
+    {
+     "t": 47.452,
+     "fondo": "img/es_pantalla_chia.jpg"
+    }
+   ]
   },
   {
    "t0": 48.067,
-   "fondo": "img/es_pantalla_b.jpg",
+   "fondo": "img/es_pantalla_chia.jpg",
    "zoom": 1.35,
    "cx": 0.5,
    "cy": 0.4,
    "bocas": {},
    "habla": false,
-   "alterna": {
-    "imgs": [
-     "img/es_pantalla_b.jpg",
-     "img/es_pantalla.jpg"
-    ],
-    "cada": 0.7,
-    "desde": 0,
-    "hasta": 999
-   },
    "cambios": [],
    "golpe": true
   },
@@ -446,18 +475,32 @@
      ],
      "img/es_ana.jpg": [
       "img/es_ana_boca.png"
+     ],
+     "img/es_ana_dedo.jpg": [
+      "img/es_ana_boca.png"
+     ],
+     "img/es_ana_piensa.jpg": [
+      "img/es_ana_boca.png"
+     ],
+     "img/es_ana_jarras.jpg": [
+      "img/es_ana_boca.png"
      ]
     }
    },
-   "alterna": {
-    "imgs": [
-     "img/es_ana_si.jpg",
-     "img/es_ana.jpg"
-    ],
-    "cada": 0.7,
-    "desde": 0,
-    "hasta": 999
-   }
+   "cambios": [
+    {
+     "t": 49.361999999999995,
+     "fondo": "img/es_ana_dedo.jpg"
+    },
+    {
+     "t": 52.33,
+     "fondo": "img/es_ana_piensa.jpg"
+    },
+    {
+     "t": 53.909,
+     "fondo": "img/es_ana_si.jpg"
+    }
+   ]
   },
   {
    "t0": 55.035999999999994,
@@ -474,18 +517,37 @@
      ],
      "img/es_pantalla_b.jpg": [
       "img/es_pantalla_boca.png"
+     ],
+     "img/es_pantalla_hombros.jpg": [
+      "img/es_pantalla_boca.png"
      ]
     }
    },
    "cambios": [
     {
      "t": 56.522999999999996,
-     "fondo": "img/es_pantalla_b.jpg"
+     "fondo": "img/es_pantalla_hombros.jpg"
     }
    ]
   },
   {
    "t0": 58.879999999999995,
+   "fondo": "img/es_ana_senala.jpg",
+   "zoom": 1.25,
+   "cx": 0.5,
+   "cy": 0.38,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_ana_senala.jpg": [
+      "img/es_ana_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 60.077999999999996,
    "fondo": "img/es_agua.jpg",
    "zoom": 1.15,
    "cx": 0.5,

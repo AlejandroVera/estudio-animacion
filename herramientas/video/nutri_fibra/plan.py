@@ -56,11 +56,11 @@ P = [
     # «Mi paciente ha hecho fibermaxing.»
     esc('br_cocina', 0, zoom=1.08, cy=0.48, alterna=alt(['br_cocina', 'br_cocina_b'], 0.55), rotulos=[R(H('fibermaxing'), 'FIBERMAXXING', RY, 'rojo', 110)]),
     # «Lleva tres días sin salir del baño y dice que se siente ligerísima.»
-    esc('br_bano', H('lleva'), zoom=1.08, cy=0.48, alterna=alt(['br_bano', 'br_bano_b'], 0.7, hasta=H('dice')),
+    esc('br_bano', H('lleva'), zoom=1.08, cy=0.48, alterna=alt(['br_bano', 'br_bano_revista', 'br_bano_b', 'br_bano_avena'], 0.6, hasta=H('dice')),
         rotulos=[R(H('tres'), '3 DÍAS', 300, 'negro', 130)]),
     esc('br_flota', H('ligerísima') - 0.3, zoom=1.05, cy=0.48),
     # «Normal. Ya no le queda nada dentro.»
-    esc('es_ana_ceja', H('normal'), ana('es_ana_ceja', capa='es_ana'), zoom=1.45, cy=0.34),
+    esc('es_ana_ceja', H('normal'), ana('es_ana_ceja', 'es_ana_frente', capa='es_ana'), zoom=1.45, cy=0.34, cambios=[ch(H('nada'), 'es_ana_frente')]),
     # «Fibermaxing. Que es comer fibra como si mañana la prohibieran.»
     esc('br_super', H('fibermaxing', 1), zoom=1.08, cy=0.5, alterna=alt(['br_super', 'br_super_b'], 0.5),
         rotulos=[R(H('fibermaxing', 1), 'FIBERMAXXING', 300, 'rojo', 100)]),
@@ -79,22 +79,24 @@ P = [
     # «Y casi sin agua, porque el agua no sale en el vídeo.»
     esc('br_cuchara_b', Tt('y', T('veinticinco')) - c, zoom=1.4, cx=0.62, cy=0.5),
     # «Me hace la videollamada desde el baño. Con fondo de azulejos.»
-    esc('es_pantalla', H('me', 1) if False else Tt('me', T('vídeo', 1)) - c, zoom=1.05, cy=0.42, alterna=alt(['es_pantalla', 'es_pantalla_b'], 0.8)),
+    esc('es_pantalla', H('me', 1) if False else Tt('me', T('vídeo', 1)) - c, zoom=1.05, cy=0.42, alterna=alt(['es_pantalla', 'es_pantalla_papel', 'es_pantalla_b', 'es_pantalla_avena'], 0.75)),
     # «Y yo, muy profesional, le explico que la fibra se sube poco a poco, unos gramos por semana, y siempre con agua.»
-    esc('es_llamada', Tt('y', T('azulejos')) - c, ana('es_llamada', 'es_llamada_b', capa='es_llamada'), zoom=1.45, cx=0.68, cy=0.5,
-        cambios=[ch(H('siempre'), 'es_llamada_b')]),
+    esc('es_llamada', Tt('y', T('azulejos')) - c, ana('es_llamada', 'es_llamada_b', 'es_llamada_cuenta', 'es_llamada_senala', 'es_llamada_frente', capa='es_llamada'), zoom=1.45, cx=0.68, cy=0.5,
+        cambios=[ch(H('explico'), 'es_llamada_senala'), ch(H('poco'), 'es_llamada_cuenta'), ch(H('siempre'), 'es_llamada_b')]),
     # «Que la fibra sin agua es cemento.»
     esc('br_cemento', Tt('que', T('agua', 2)) - c, zoom=1.05, cy=0.5),
     # «Y ella asiente y me dice que vale, pero que la del vídeo está monísima.»
-    esc('es_pantalla_b', Tt('y', T('cemento')) - c, zoom=1.1, cy=0.42, alterna=alt(['es_pantalla_b', 'es_pantalla'], 0.7)),
+    esc('es_pantalla_b', Tt('y', T('cemento')) - c, zoom=1.1, cy=0.42, alterna=alt(['es_pantalla_b', 'es_pantalla_pulgar', 'es_pantalla_b', 'es_pantalla_hombros'], 0.7, hasta=H('pero')),
+        cambios=[ch(H('pero'), 'es_pantalla_chia')]),
     # «Le propongo un plan alternativo de alimentación. Y me pregunta cómo se llama eso. Pues comer bien.»
-    esc('es_ana_si', H('propongo') - 0.25, ana('es_ana_si', 'es_ana', capa='es_ana'), zoom=1.25, cy=0.38,
-        alterna=alt(['es_ana_si', 'es_ana'], 0.7)),
+    esc('es_ana_si', H('propongo') - 0.25, ana('es_ana_si', 'es_ana', 'es_ana_dedo', 'es_ana_piensa', 'es_ana_jarras', capa='es_ana'), zoom=1.25, cy=0.38,
+        cambios=[ch(H('propongo') - 0.25, 'es_ana_dedo'), ch(H('pregunta'), 'es_ana_piensa'), ch(H('pues'), 'es_ana_si')]),
     # «No, pero en inglés. Que si no tiene nombre en inglés no lo hace nadie.»
-    esc('es_pantalla', Tt('no', T('bien')) - c, pac('es_pantalla', 'es_pantalla_b', capa='es_pantalla'), zoom=1.1, cy=0.42,
-        cambios=[ch(Tt('que', T('inglés')) - c, 'es_pantalla_b')]),
+    esc('es_pantalla', Tt('no', T('bien')) - c, pac('es_pantalla', 'es_pantalla_b', 'es_pantalla_hombros', capa='es_pantalla'), zoom=1.1, cy=0.42,
+        cambios=[ch(Tt('que', T('inglés')) - c, 'es_pantalla_hombros')]),
     # «Así que me lo invento. Watermaxing.»
-    esc('es_agua', Tt('así', T('nadie')) - c, ana('es_agua'), zoom=1.15, cy=0.4, rotulos=[R(H('watermaxing'), 'WATERMAXXING', 1600, 'azul', 110)]),
+    esc('es_ana_senala', Tt('así', T('nadie')) - c, ana('es_ana_senala', capa='es_ana'), zoom=1.25, cy=0.38),
+    esc('es_agua', H('watermaxing') - 0.15, ana('es_agua'), zoom=1.15, cy=0.4, rotulos=[R(H('watermaxing'), 'WATERMAXXING', 1600, 'azul', 110)]),
     # «Lo apunta encantada.»
     esc('es_apunta', Tt('lo', T('watermaxing')) - c, zoom=1.05, cy=0.42),
 ]
