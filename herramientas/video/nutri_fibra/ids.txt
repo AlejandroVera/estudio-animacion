@@ -48,3 +48,6 @@ br_bano_revista https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34z
 br_bano_avena https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_125557_ece5df9d-f7ba-4917-a1cd-b0dd46a9354b.png
 es_pantalla_apunta https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_135259_40fcac27-8a07-4324-8952-ffefee96f0f7.png
 es_pantalla_ensena https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_135302_0e6552e3-69f1-4adf-aa7b-257d7b741923.png
+portada_1 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_153851_0e0920a0-a2b6-45f6-80b0-0c9a40bfbca1.png
+portada_2 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_153851_ee674ab9-25f5-4f77-ab26-8a1893ca23cf.png
+portada_3 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_154059_4e2bc824-3d61-437c-8e80-4315862698d9.png
