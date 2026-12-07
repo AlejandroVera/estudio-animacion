@@ -51,3 +51,6 @@ es_pantalla_ensena https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS
 portada_1 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_153851_0e0920a0-a2b6-45f6-80b0-0c9a40bfbca1.png
 portada_2 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_153851_ee674ab9-25f5-4f77-ab26-8a1893ca23cf.png
 portada_3 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_154059_4e2bc824-3d61-437c-8e80-4315862698d9.png
+portada_4 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_154545_529e8ba2-c1a4-4781-972e-4bbea81f8462.png
+portada_5 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_154546_844a1a1d-4b67-48ae-861a-30ed8be4f8e9.png
+portada_6 https://d8j0ntlcm91z4.cloudfront.net/user_37KqVlsil58YpHT9kaS34ztYOgM/hf_20261207_154543_fd887c61-998a-428c-8f28-06c609ab06f9.png

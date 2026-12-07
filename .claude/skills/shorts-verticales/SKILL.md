@@ -309,3 +309,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   dentro de una pantalla), las ediciones dibujan objetos y brazos por encima del marco y del teclado. En `preparar.py`
   (`DENTRO`) la máscara de cada gesto se limita al interior de la pantalla medido en la base (y la ventanita de la otra
   persona se protege): así lo que sobresale queda cortado por el marco, como en una videollamada real.
+- 2026-12-07 (portada de «Fibermaxxing»: «no me convence, se repite la imagen»): NO montar portadas empalmando dos dibujos
+  para bajar el cartel al centro (se veían las estanterías dos veces). Pedir UN dibujo con la composición en bandas
+  («TOP 35% = …, MIDDLE band from 38% to 62% = blank board…, BOTTOM 35% = …») y 2-3 variantes, y elegir la que ya trae
+  el cartel en el centro.
