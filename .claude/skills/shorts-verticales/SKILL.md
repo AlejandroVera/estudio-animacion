@@ -337,3 +337,8 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   con zoom quedaba cortado y los subtítulos tapaban lo que hay que leer.
 - Un rótulo largo al final de un plano corto tiene que dar tiempo a leerse: `vel` por rótulo en
   `montar_vertical.py` (segundos por letra, p. ej. 0.015) para que se escriba deprisa.
+- 2026-12-08 (portada de «Propuesta de convivencia»): EDITAR un dibujo para bajar un cartel al centro NO funciona (la IA
+  devuelve la misma composición). Lo que sí lo trae al centro de primeras: los personajes de CUERPO ENTERO sujetando un
+  papel grande A LA ALTURA DEL PECHO («ONLY TWO people, each exactly one head»: en una variante salió una cabeza suelta de
+  más). El título se escribe en ese papel por código (`rosa_convivencia/portada.py`), con un 74 % del ancho del papel para
+  no pisar las manos que lo sujetan.
