@@ -11,13 +11,14 @@ BASES = {n: n for n in ['es_portatil', 'br_pdf', 'br_bonito', 'br_tabla', 'es_lu
 VARIANTES = {n + '_b': n for n in ['es_portatil', 'br_bonito', 'es_luz', 'es_madre', 'es_curro', 'br_turno', 'es_primo', 'es_duda',
                                    'br_casero']}
 VARIANTES['es_duda_c'] = 'es_duda'
+VARIANTES.update({'es_portatil_c': 'es_portatil', 'es_portatil_d': 'es_portatil', 'es_portatil_e': 'es_portatil'})   # arranque con más gestos
 HASTA_Y = {}
 EROSION = {}
 DESDE_Y = {}
 DESDE_X = {}
 CHICO = ['es_portatil', 'es_luz', 'es_madre', 'es_curro', 'es_primo', 'es_duda', 'br_casero']
 BOCAS = {n: (n, n + '_bk', None) for n in CHICO}
-BOCAS.update({'es_madre_w': ('es_madre', 'es_madre_wk', 'auto'), 'es_curro_w': ('es_curro', 'es_curro_wk', (0.6, 0.76, 0.4, 0.47))})
+BOCAS.update({'es_madre_w': ('es_madre', 'es_madre_wk', 'auto'), 'es_curro_w': ('es_curro', 'es_curro_wk', 'auto')})
 
 def carga(n, tam=None):
     im = Image.open(f'crudo/{n}.png').convert('RGB')

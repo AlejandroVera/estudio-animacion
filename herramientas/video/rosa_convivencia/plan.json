@@ -43,28 +43,37 @@
      ],
      "img/es_portatil_b.jpg": [
       "img/es_portatil_boca.png"
+     ],
+     "img/es_portatil_d.jpg": [
+      "img/es_portatil_boca.png"
+     ],
+     "img/es_portatil_e.jpg": [
+      "img/es_portatil_boca.png"
      ]
     }
    },
-   "alterna": {
-    "imgs": [
-     "img/es_portatil.jpg",
-     "img/es_portatil_b.jpg"
-    ],
-    "cada": 0.7,
-    "desde": 0,
-    "hasta": 3.33
-   },
    "cambios": [
     {
-     "t": 3.33,
-     "fondo": "img/es_portatil.jpg"
+     "t": 0.8919999999999999,
+     "fondo": "img/es_portatil_e.jpg"
+    },
+    {
+     "t": 2.2159999999999997,
+     "fondo": "img/es_portatil_d.jpg"
+    },
+    {
+     "t": 3.04,
+     "fondo": "img/es_portatil_c.jpg"
+    },
+    {
+     "t": 3.74,
+     "fondo": "img/es_portatil_b.jpg"
     }
    ]
   },
   {
    "t0": 2.61,
-   "fondo": "img/es_portatil.jpg",
+   "fondo": "img/es_portatil_d.jpg",
    "zoom": 1.45,
    "cx": 0.5,
    "cy": 0.33,
@@ -77,22 +86,23 @@
      ],
      "img/es_portatil_b.jpg": [
       "img/es_portatil_boca.png"
+     ],
+     "img/es_portatil_d.jpg": [
+      "img/es_portatil_boca.png"
+     ],
+     "img/es_portatil_e.jpg": [
+      "img/es_portatil_boca.png"
      ]
     }
    },
-   "alterna": {
-    "imgs": [
-     "img/es_portatil.jpg",
-     "img/es_portatil_b.jpg"
-    ],
-    "cada": 0.7,
-    "desde": 0,
-    "hasta": 3.33
-   },
    "cambios": [
     {
-     "t": 3.33,
-     "fondo": "img/es_portatil.jpg"
+     "t": 3.04,
+     "fondo": "img/es_portatil_c.jpg"
+    },
+    {
+     "t": 3.74,
+     "fondo": "img/es_portatil_b.jpg"
     }
    ],
    "golpe": true

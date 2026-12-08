@@ -57,8 +57,8 @@ H = lambda pal, n=0: T(pal, n) - c
 RY = 1600
 P = [
     # «Mi novio me ha pedido que me vaya a vivir con él. Y me lo ha pedido en un PDF.»
-    esc('es_portatil', 0, yo('es_portatil', 'es_portatil_b', capa='es_portatil'), zoom=1.1, cy=0.5,
-        alterna=alt(['es_portatil', 'es_portatil_b'], 0.7, hasta=H('pdf')), cambios=[ch(H('pdf'), 'es_portatil')]),
+    esc('es_portatil', 0, yo('es_portatil', 'es_portatil_b', 'es_portatil_d', 'es_portatil_e', capa='es_portatil'), zoom=1.1, cy=0.5,
+        cambios=[ch(H('que'), 'es_portatil_e'), ch(H('y'), 'es_portatil_d'), ch(H('en'), 'es_portatil_c'), ch(T('pdf') + 0.35, 'es_portatil_b')]),
     # «Se titula «Propuesta de convivencia». Tres páginas.»
     esc('br_pdf', H('se'), zoom=1.05, cy=0.45, rotulos=[R(H('propuesta'), 'PROPUESTA DE CONVIVENCIA', 330, 'negro', 72), R(H('tres'), '3 PÁGINAS', 1650, 'rojo', 110)]),
     # «En la primera viene lo bonito: despertarnos juntos, el gato, los domingos sin prisa.»

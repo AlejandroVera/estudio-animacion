@@ -318,3 +318,9 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   (`select_workspace`) y SUBIR de nuevo los dibujos base desde `crudo/` (media_upload + PUT + media_confirm). En las bocas
   de personajes secundarios (`*_w`) no aplicar el recorte «dentro de la cabeza magenta»: los labios rosados de una mujer
   pasan por magenta y la capa se quedaba en un trocito sin abrir.
+- 2026-12-08 («Propuesta de convivencia»: «el primer clip es muy repetitivo; cuando pregunta a otras personas siempre es
+  demasiado pequeño»): 1) el plano de arranque necesita 4-5 gestos, uno en cada frase (`cambios`), nunca una alternancia de
+  dos. 2) El chico rosa sale de tamaño niño junto a otros adultos casi siempre que se le dibuja con alguien: pedir en
+  TODAS las escenas compartidas «an ADULT EXACTLY AS TALL AS <la otra persona>: the top of his round head at the same
+  height as the top of her head» (sentados: los dos sentados, cabezas a la misma altura) y comprobarlo en la hoja antes de
+  hacer bocas y gestos. Para rehacerlo, editar la escena anterior con ella y un dibujo del chico como referencias.
