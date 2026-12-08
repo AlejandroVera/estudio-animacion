@@ -328,3 +328,12 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   portátil y añade una tercera para el gesto. Pedirlo así: «his LEFT hand …; his RIGHT hand …; No hand on the keyboard. He
   has EXACTLY TWO arms and TWO hands in total, no third hand». Y los títulos de un documento en pantalla se escriben DENTRO
   del documento (en su barra de título, por código), no como rótulo flotante.
+
+### Lecciones de «Propuesta de convivencia» (revisión 4)
+- MIRAR LOS PIES: la IA puede dejar a alguien «subido» a un mueble (la madre parecía de pie sobre la pata de una
+  silla). En la hoja de contacto comprobar que cada persona pisa el suelo; si no, editar quitando el mueble de
+  delante y rehacer desde ESE dibujo sus bocas y gestos (todas las variantes tienen que salir de la misma base).
+- DOCUMENTOS Y PANTALLAS se enseñan ENTEROS (zoom 1.0) y SIN SUBTÍTULOS en ese plano (`sin_subtitulos: True`):
+  con zoom quedaba cortado y los subtítulos tapaban lo que hay que leer.
+- Un rótulo largo al final de un plano corto tiene que dar tiempo a leerse: `vel` por rótulo en
+  `montar_vertical.py` (segundos por letra, p. ej. 0.015) para que se escriba deprisa.

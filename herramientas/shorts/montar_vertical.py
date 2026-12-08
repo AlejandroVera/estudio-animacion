@@ -412,7 +412,7 @@ def sitio_rotulo(r, w, h):
 def rotulo(d, r, t):
     """Texto a mano escribiéndose letra a letra, cada letra algo torcida."""
     texto = r['texto']
-    n = min(len(texto), int((t - r['t0']) / plan.get('vel_letra', 0.045)) + 1)
+    n = min(len(texto), int((t - r['t0']) / r.get('vel', plan.get('vel_letra', 0.045))) + 1)
     tam = r.get('tam', 110)
     f = ImageFont.truetype(FUENTE, tam)
     col = COLORES.get(r.get('color', 'negro'))

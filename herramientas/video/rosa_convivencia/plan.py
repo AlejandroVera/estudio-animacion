@@ -60,7 +60,7 @@ P = [
     esc('es_portatil', 0, yo('es_portatil', 'es_portatil_d', capa='es_portatil'), zoom=1.1, cy=0.5,
         cambios=[ch(H('que'), 'es_portatil_e'), ch(H('y'), 'es_portatil_d'), ch(H('en'), 'es_portatil_c'), ch(T('pdf') + 0.35, 'es_portatil_b')]),
     # «Se titula «Propuesta de convivencia». Tres páginas.»
-    esc('br_pdf', H('se'), zoom=1.7, cy=0.25,   # el título va escrito en el documento (limpiar.py)
+    esc('br_pdf', H('se'), zoom=1.0, cy=0.5, sin_subtitulos=True,   # el título va escrito en el documento (limpiar.py)
         rotulos=[R(H('tres'), '3 PÁGINAS', 1650, 'rojo', 110)]),
     # «En la primera viene lo bonito: despertarnos juntos, el gato, los domingos sin prisa.»
     esc('br_bonito', Tt('en', T('páginas')) - c, zoom=1.05, cy=0.5, alterna=alt(['br_bonito', 'br_bonito_b'], 0.9), rotulos=[R(H('primera'), 'PÁGINA 1', 300, 'negro', 110)]),
@@ -84,7 +84,7 @@ P = [
     esc('es_curro_b', Tt('y', T('baño')) - c, zoom=1.15, cy=0.45),
     # «Mi peluquera... dice que gastos sí, hipoteca no. Y que si quiere ayuda con la hipoteca, que me ponga en las escrituras.»
     esc('es_peluca', H('peluquera') - 0.25, zoom=1.08, cy=0.48, rotulos=[R(H('gastos'), 'GASTOS: SÍ', 1550, 'verde', 110, H('escrituras')),
-        R(H('hipoteca', 2), 'HIPOTECA: NO', 1700, 'rojo', 110, H('escrituras')), R(H('escrituras'), 'O EN LAS ESCRITURAS', 1620, 'negro', 85)]),
+        R(H('hipoteca', 2), 'HIPOTECA: NO', 1700, 'rojo', 110, H('escrituras')), dict(R(H('escrituras'), 'O EN LAS ESCRITURAS', 1620, 'negro', 85), vel=0.015)]),
     # «Y mi primo, que trabaja en un banco, me hace las cuentas en una servilleta:»
     esc('es_primo', H('primo') - 0.25, yo('es_primo', 'es_primo_b', capa='es_primo'), zoom=1.08, cy=0.48),
     # «en veinte años le habré pagado medio piso y tendré cero pisos.»

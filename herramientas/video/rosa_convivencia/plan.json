@@ -98,11 +98,12 @@
   {
    "t0": 4.097,
    "fondo": "img/br_pdf.jpg",
-   "zoom": 1.7,
+   "zoom": 1.0,
    "cx": 0.5,
-   "cy": 0.25,
+   "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "sin_subtitulos": true,
    "rotulos": [
     {
      "t0": 6.385000000000001,
@@ -470,7 +471,8 @@
      "tam": 85,
      "centro": true,
      "fijo": true,
-     "caja": true
+     "caja": true,
+     "vel": 0.015
     }
    ]
   },
@@ -516,7 +518,8 @@
      "tam": 85,
      "centro": true,
      "fijo": true,
-     "caja": true
+     "caja": true,
+     "vel": 0.015
     }
    ],
    "cambios": [],
