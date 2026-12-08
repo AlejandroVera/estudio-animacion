@@ -1,32 +1,23 @@
-"""Prepara los dibujos del vídeo «Fibermaxxing» (la paciente que come fibra sin agua) (Ana Cardo, vertical): bases a img/, variantes que
+"""Prepara los dibujos del vídeo «Propuesta de convivencia» (Chico rosa, vertical): bases a img/, variantes que
 copian solo lo que cambia (alineadas: las ediciones de Higgsfield salen ~1 % ampliadas) y bocas como capa RGBA.
   python3 preparar.py"""
 import os
 import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
-BASES = {n: n for n in ['br_cocina', 'br_bano', 'br_flota', 'br_super', 'br_influ', 'br_chia', 'br_lentejas', 'br_cuchara',
-                         'es_llamada', 'es_pantalla', 'br_cemento', 'es_agua', 'es_apunta', 'es_ana']}
-VARIANTES = {'es_ana_si': 'es_ana', 'es_ana_ceja': 'es_ana', 'br_bano_b': 'br_bano', 'br_cocina_b': 'br_cocina',
-             'br_super_b': 'br_super', 'br_cuchara_b': 'br_cuchara', 'es_llamada_b': 'es_llamada', 'es_pantalla_b': 'es_pantalla',
-             'br_influ_b': 'br_influ',
-             # más variedad (v6): gestos nuevos de Ana, de la videollamada y del baño
-             'es_ana_dedo': 'es_ana', 'es_ana_frente': 'es_ana', 'es_ana_piensa': 'es_ana', 'es_ana_senala': 'es_ana',
-             'es_ana_jarras': 'es_ana', 'es_llamada_frente': 'es_llamada', 'es_llamada_senala': 'es_llamada',
-             'es_llamada_cuenta': 'es_llamada', 'es_pantalla_chia': 'es_pantalla', 'es_pantalla_pulgar': 'es_pantalla',
-             'es_pantalla_avena': 'es_pantalla', 'es_pantalla_hombros': 'es_pantalla', 'es_pantalla_papel': 'es_pantalla',
-             'br_bano_revista': 'br_bano', 'br_bano_avena': 'br_bano',
-             'es_pantalla_apunta': 'es_pantalla', 'es_pantalla_ensena': 'es_pantalla'}   # final: lo apunta (antes una tableta flotando)
+
+BASES = {n: n for n in ['es_portatil', 'br_pdf', 'br_bonito', 'br_tabla', 'es_luz', 'br_firma', 'es_madre', 'es_curro', 'br_turno',
+                         'es_peluca', 'es_primo', 'br_servilleta', 'es_duda', 'br_casero']}
+VARIANTES = {n + '_b': n for n in ['es_portatil', 'br_bonito', 'es_luz', 'es_madre', 'es_curro', 'br_turno', 'es_primo', 'es_duda',
+                                   'br_casero']}
+VARIANTES['es_duda_c'] = 'es_duda'
 HASTA_Y = {}
-# videollamada: lo que cambia solo dentro de la pantalla del portátil (la bolsa, el cuenco y los brazos bajaban por
-# encima del marco y del teclado; así quedan cortados por el marco, como en una videollamada de verdad)
-DENTRO = {n: (172, 1368, 0, 1582) for n in ['es_pantalla_b', 'es_pantalla_chia', 'es_pantalla_pulgar', 'es_pantalla_avena',
-                                              'es_pantalla_hombros', 'es_pantalla_papel', 'es_pantalla_apunta', 'es_pantalla_ensena']}
+EROSION = {}
 DESDE_Y = {}
 DESDE_X = {}
-BOCAS = {'es_llamada': ('es_llamada_bk', (0.68, 0.8, 0.39, 0.47)), 'es_agua': ('es_agua_bk', (0.3, 0.7, 0.35, 0.55)),
-         'es_pantalla': ('es_pantalla_wk', (0.3, 0.7, 0.3, 0.5)), 'es_apunta': ('es_apunta_wk', (0.3, 0.7, 0.3, 0.5))}
-
+CHICO = ['es_portatil', 'es_luz', 'es_madre', 'es_curro', 'es_primo', 'es_duda', 'br_casero']
+BOCAS = {n: (n, n + '_bk', None) for n in CHICO}
+BOCAS.update({'es_madre_w': ('es_madre', 'es_madre_wk', 'auto'), 'es_curro_w': ('es_curro', 'es_curro_wk', (0.6, 0.76, 0.4, 0.47))})
 
 def carga(n, tam=None):
     im = Image.open(f'crudo/{n}.png').convert('RGB')
@@ -114,16 +105,27 @@ for nom, base in VARIANTES.items():
         m[:int(DESDE_Y[nom] * m.shape[0])] = False
     if nom in DESDE_X:
         m[:, int(DESDE_X[nom] * m.shape[1]):] = False
-    if nom in DENTRO:
-        x0, x1, y0, y1 = DENTRO[nom]; z = np.zeros_like(m); z[y0:y1, x0:x1] = True; m &= z
-        m[1262:1572, 1056:1362] = False   # la ventanita de Ana en la esquina de la videollamada queda siempre encima
     if nom in HASTA_Y:
         m[int(HASTA_Y[nom] * m.shape[0]):] = False
     al = np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(3))).astype(float)[..., None] / 255
     Image.fromarray((a * (1 - al) + b * al).astype('uint8')).save(f'img/{nom}.jpg', quality=92)
     print(nom, 'cambia %.1f%%' % (m.mean() * 100))
-for capa, (fuente, (x0, x1, y0, y1)) in BOCAS.items():
-    base = capa[:-2] if capa.endswith('_w') else capa
+mag = lambda q: (q[..., 0] > 150) & (q[..., 2] > 110) & (q[..., 1] < 120)
+for capa, (base, fuente, caja) in BOCAS.items():
+    if caja is None:      # la cabeza magenta más grande
+        _a = np.asarray(Image.open(f'img/{base}.jpg').convert('RGB')).astype(int)
+        _l, _n = ndi.label(ndi.binary_opening(mag(_a), iterations=3)); _k = int(np.argmax(ndi.sum(_l > 0, _l, range(1, _n + 1)))) + 1
+        _ys, _xs = np.nonzero(_l == _k); _H, _W = _l.shape
+        caja = (_xs.min() / _W, _xs.max() / _W, _ys.min() / _H, _ys.max() / _H)
+    if caja == 'auto':    # lo que cambia fuera de la cabeza magenta (la boca de la otra persona)
+        _a = np.asarray(Image.open(f'img/{base}.jpg').convert('RGB')).astype(int)
+        _b = np.asarray(alineada(fuente, Image.open(f'img/{base}.jpg').convert('RGB'))).astype(int)
+        _d = ndi.binary_opening(np.abs(_a - _b).max(2) > 50, iterations=2) & ~ndi.binary_dilation(mag(_a), iterations=15)
+        _d[:80] = _d[-80:] = False; _d[:, :80] = _d[:, -80:] = False
+        _l, _n = ndi.label(ndi.binary_dilation(_d, iterations=6)); _k = int(np.argmax(ndi.sum(_d, _l, range(1, _n + 1)))) + 1
+        _ys, _xs = np.nonzero(_l == _k); _H, _W = _l.shape
+        caja = (_xs.min() / _W - 0.01, _xs.max() / _W + 0.01, _ys.min() / _H - 0.01, _ys.max() / _H + 0.01)
+    x0, x1, y0, y1 = caja
     A = Image.open(f'img/{base}.jpg').convert('RGB'); a = np.asarray(A).astype(int)
     b = np.asarray(alineada(fuente, A)).astype(int)
     d = ndi.binary_opening(np.abs(a - b).max(2) > 50, iterations=2)
@@ -135,6 +137,12 @@ for capa, (fuente, (x0, x1, y0, y1)) in BOCAS.items():
     rx, ry = (xs.max() - xs.min()) / 2 + 10, (ys.max() - ys.min()) / 2 + 10
     yy, xx = np.ogrid[:H, :W]
     m = ((xx - mx) / rx) ** 2 + ((yy - my) / ry) ** 2 <= 1
+    # la capa nunca sale del interior de la cabeza magenta (si no, pisa el contorno, la almohada o la ventana)
+    cab = ndi.binary_fill_holes(ndi.binary_closing(mag(a) | mag(b), iterations=4))
+    lab2, _ = ndi.label(cab)
+    k2 = lab2[int(my), int(mx)]
+    if k2 and not capa.endswith('_w'):   # solo la boca del chico se ciñe a su cabeza (los labios rosados de las demás se leían como «magenta»)
+        m &= ndi.binary_erosion(lab2 == k2, iterations=EROSION.get(base, 10))
     al = np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(2)))
     out = np.dstack([b.astype('uint8'), al]); out[al == 0, :3] = 0
     Image.fromarray(out, 'RGBA').save(f'img/{capa}_boca.png', optimize=True)
@@ -145,7 +153,3 @@ for nom, madre in EN_GESTO.items():
     a = np.asarray(Image.open(f'img/{nom}.jpg')).copy(); m = np.asarray(Image.open(f'img/{madre}.jpg'))
     a[-100:] = m[-100:]
     Image.fromarray(a).save(f'img/{nom}.jpg', quality=92)
-
-# Ana de pie en su consulta (es_orgullosa de «La báscula»): su capa de boca ya existe, en el mismo marco
-import shutil
-shutil.copy('../nutri_bascula/img/es_orgullosa_boca.png', 'img/es_ana_boca.png')

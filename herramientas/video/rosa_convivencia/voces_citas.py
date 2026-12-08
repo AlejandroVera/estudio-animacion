@@ -1,28 +1,21 @@
 """Pone las frases de los otros personajes (las citas y el diez) con su propia voz sobre la locución del chico rosa.
-Parte de voz/sd_v1 (solo Ana) y escribe voz/re.mp3/json con «quien» en cada palabra. Tomas en voz/citas/."""
+Parte de voz/cv_v1 (solo Ana) y escribe voz/re.mp3/json con «quien» en cada palabra. Tomas en voz/citas/."""
 import json, os, sys
 import numpy as np
 sys.path.insert(0, '..')
 exec(open('../voz.py').read().split('\norden = sys.argv[1]')[0])
-VOZ = {'CITA1': 'UOIqAnmS11Reiei1Ytkc',    # Carolina: primera cita
-       'CITA2': 'iuYybvSfclFoJ9ab2Im6',    # Estela: segunda cita
-       'ENTREV': '4v1uoUi065MedHZMinXC',   # Azu: la de la entrevista de trabajo (seria, profesional)
-       'ULTIMA': 'gD1IexrzCvsXPHUuT0s3',   # Sara: la última (joven, alegre)
-       'DIEZ': 'QdeV7TsH9psct2D4UdTk'}     # Marco: el chaval del número 10
+VOZ = {'MADRE': '9oWKy782oltLmeuOUdq7',     # Carmen: la madre (madura)
+       'COMPI': '4v1uoUi065MedHZMinXC'}     # Azu: la compañera de curro (seria, de película)
 TEMPO = 1.0
 TEMPO_Q = {}
-GANANCIA = {q: 0.8 for q in VOZ}   # las frases cortas sonaban ~2 dB por encima del narrador
+GANANCIA = {'MADRE': 1.0, 'COMPI': 0.9}
 # (quien, texto, primera palabra, última palabra, buscar desde)
-CITAS = [('CITA1', '¿A qué te dedicas?', 'a', 'dedicas', 'primera'),
-         ('CITA2', '¿A qué te dedicas?', 'a', 'dedicas', 'segunda'),
-         ('ENTREV', '¿Dónde te ves dentro de cinco años?', 'dónde', 'años', 'entrevista'),
-         ('ULTIMA', '¿Y tú por qué has venido?', 'y', 'venido', 'última'),
-         ('ULTIMA', '¡Anda, los míos tampoco!', 'anda', 'tampoco', 'verdad'),
-         ('DIEZ', 'Oye, que mis amigos tampoco salen, ¿quedamos el sábado?', 'oye', 'sábado', 'escribe')]
+CITAS = [('MADRE', 'Mejor acepta la propuesta de tu novio.', 'mejor', 'novio', 'entrada'),
+         ('COMPI', 'Ese chico quiere un compañero que no le pida turno para el baño.', 'ese', 'baño', 'gafas')]
 rehacer = {int(x) for x in (opcion('--rehacer') or '').split(',') if x}
 os.makedirs('voz/citas', exist_ok=True)
-x = leer('voz/sd_v1.mp3')
-pal = [dict(p, quien='ROSA') for p in json.load(open('voz/sd_v1.json'))['palabras'] if p['tipo'] == 'word']
+x = leer('voz/cv_v1.mp3')
+pal = [dict(p, quien='ROSA') for p in json.load(open('voz/cv_v1.json'))['palabras'] if p['tipo'] == 'word']
 lim = lambda s: s.strip('«»¡!¿?.,;:…"').lower()
 trozos = []
 for i, (quien, texto, w0, w1, desde) in enumerate(CITAS):
@@ -80,7 +73,7 @@ INTRO_FIN = next(p['inicio'] for p in nuevas if lim(p['texto']) == 'así')
 F = int(0.012 * SR)
 cortes = []
 for p, q in zip(nuevas, nuevas[1:]):
-    if q['inicio'] - p['fin'] > MAXP and p['fin'] > INTRO_FIN - 0.05:
+    if q['inicio'] - p['fin'] > MAXP:
         a0 = p['fin'] + DEJA / 2
         cortes.append((a0, q['inicio'] - DEJA / 2))
 trozos, prev = [], 0.0
@@ -93,8 +86,8 @@ y = np.concatenate(trozos)
 mover = lambda t: t - sum(min(max(t - a0, 0), a1 - a0) for a0, a1 in cortes)
 for w in nuevas:
     w['inicio'], w['fin'] = round(mover(w['inicio']), 3), round(mover(w['fin']), 3)
-escribir('voz/sd.mp3', y)
-json.dump({'palabras': nuevas}, open('voz/sd.json', 'w'), ensure_ascii=False)
+escribir('voz/cv.mp3', y)
+json.dump({'palabras': nuevas}, open('voz/cv.json', 'w'), ensure_ascii=False)
 print('dura', round(len(y) / SR, 2))
 for w in nuevas:
     if w['quien'] != 'ROSA':

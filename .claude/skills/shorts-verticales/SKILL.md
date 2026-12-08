@@ -313,3 +313,8 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   para bajar el cartel al centro (se veían las estanterías dos veces). Pedir UN dibujo con la composición en bandas
   («TOP 35% = …, MIDDLE band from 38% to 62% = blank board…, BOTTOM 35% = …») y 2-3 variantes, y elegir la que ya trae
   el cartel en el centro.
+- 2026-12-08 («Propuesta de convivencia», chico rosa): Higgsfield cambió de cuenta/plan a mitad (de creator a ultra) y los
+  `job_id` anteriores dejaron de servir como referencia («Medio de entrada no encontrado»): seleccionar el workspace
+  (`select_workspace`) y SUBIR de nuevo los dibujos base desde `crudo/` (media_upload + PUT + media_confirm). En las bocas
+  de personajes secundarios (`*_w`) no aplicar el recorte «dentro de la cabeza magenta»: los labios rosados de una mujer
+  pasan por magenta y la capa se quedaba en un trocito sin abrir.
