@@ -57,10 +57,11 @@ H = lambda pal, n=0: T(pal, n) - c
 RY = 1600
 P = [
     # «Mi novio me ha pedido que me vaya a vivir con él. Y me lo ha pedido en un PDF.»
-    esc('es_portatil', 0, yo('es_portatil', 'es_portatil_b', 'es_portatil_d', 'es_portatil_e', capa='es_portatil'), zoom=1.1, cy=0.5,
+    esc('es_portatil', 0, yo('es_portatil', 'es_portatil_d', capa='es_portatil'), zoom=1.1, cy=0.5,
         cambios=[ch(H('que'), 'es_portatil_e'), ch(H('y'), 'es_portatil_d'), ch(H('en'), 'es_portatil_c'), ch(T('pdf') + 0.35, 'es_portatil_b')]),
     # «Se titula «Propuesta de convivencia». Tres páginas.»
-    esc('br_pdf', H('se'), zoom=1.05, cy=0.45, rotulos=[R(H('propuesta'), 'PROPUESTA DE CONVIVENCIA', 330, 'negro', 72), R(H('tres'), '3 PÁGINAS', 1650, 'rojo', 110)]),
+    esc('br_pdf', H('se'), zoom=1.7, cy=0.25,   # el título va escrito en el documento (limpiar.py)
+        rotulos=[R(H('tres'), '3 PÁGINAS', 1650, 'rojo', 110)]),
     # «En la primera viene lo bonito: despertarnos juntos, el gato, los domingos sin prisa.»
     esc('br_bonito', Tt('en', T('páginas')) - c, zoom=1.05, cy=0.5, alterna=alt(['br_bonito', 'br_bonito_b'], 0.9), rotulos=[R(H('primera'), 'PÁGINA 1', 300, 'negro', 110)]),
     # «En la segunda, la mitad de su hipoteca. La mitad de la comunidad. Y los suministros a partes iguales, en una tabla de colores.»

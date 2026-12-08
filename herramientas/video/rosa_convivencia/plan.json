@@ -41,13 +41,7 @@
      "img/es_portatil.jpg": [
       "img/es_portatil_boca.png"
      ],
-     "img/es_portatil_b.jpg": [
-      "img/es_portatil_boca.png"
-     ],
      "img/es_portatil_d.jpg": [
-      "img/es_portatil_boca.png"
-     ],
-     "img/es_portatil_e.jpg": [
       "img/es_portatil_boca.png"
      ]
     }
@@ -84,13 +78,7 @@
      "img/es_portatil.jpg": [
       "img/es_portatil_boca.png"
      ],
-     "img/es_portatil_b.jpg": [
-      "img/es_portatil_boca.png"
-     ],
      "img/es_portatil_d.jpg": [
-      "img/es_portatil_boca.png"
-     ],
-     "img/es_portatil_e.jpg": [
       "img/es_portatil_boca.png"
      ]
     }
@@ -110,23 +98,12 @@
   {
    "t0": 4.097,
    "fondo": "img/br_pdf.jpg",
-   "zoom": 1.05,
+   "zoom": 1.7,
    "cx": 0.5,
-   "cy": 0.45,
+   "cy": 0.25,
    "bocas": {},
    "habla": false,
    "rotulos": [
-    {
-     "t0": 4.7700000000000005,
-     "texto": "PROPUESTA DE CONVIVENCIA",
-     "x": 540,
-     "y": 330,
-     "color": "negro",
-     "tam": 72,
-     "centro": true,
-     "fijo": true,
-     "caja": true
-    },
     {
      "t0": 6.385000000000001,
      "texto": "3 PÁGINAS",

@@ -324,3 +324,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   TODAS las escenas compartidas «an ADULT EXACTLY AS TALL AS <la otra persona>: the top of his round head at the same
   height as the top of her head» (sentados: los dos sentados, cabezas a la misma altura) y comprobarlo en la hoja antes de
   hacer bocas y gestos. Para rehacerlo, editar la escena anterior con ella y un dibujo del chico como referencias.
+- 2026-12-08 («en el clip inicial salen 3 manos»): en un personaje SENTADO CON UN PORTÁTIL, la IA deja las dos manos en el
+  portátil y añade una tercera para el gesto. Pedirlo así: «his LEFT hand …; his RIGHT hand …; No hand on the keyboard. He
+  has EXACTLY TWO arms and TWO hands in total, no third hand». Y los títulos de un documento en pantalla se escriben DENTRO
+  del documento (en su barra de título, por código), no como rótulo flotante.

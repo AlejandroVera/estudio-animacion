@@ -55,3 +55,5 @@ es_madre_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG
 es_curro_bk https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261208_144715_42e45182-f042-490f-85ac-859805708d9e.png
 es_curro_wk https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261208_144720_0700ce26-418f-4b7f-b018-c9e510e8ea47.png
 es_curro_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261208_144718_f0de709e-7d35-4e19-bfc8-cab42b1f7a71.png
+es_portatil_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261208_162708_1014d614-56b4-41ff-9be9-e9107f9375d6.png
+es_portatil_e https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261208_162706_d2d811eb-2dd3-4af9-9cc9-52056918c473.png
