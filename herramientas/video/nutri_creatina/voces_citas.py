@@ -12,8 +12,8 @@ GANANCIA = {'PACIENTE': 1.0}
 CITAS = [('PACIENTE', 'Vale, pero mi cuñado dice que sí.', 'vale', 'sí', 'final')]
 rehacer = {int(x) for x in (opcion('--rehacer') or '').split(',') if x}
 os.makedirs('voz/citas', exist_ok=True)
-x = leer('voz/cr_v1.mp3')
-pal = [dict(p, quien='ANA') for p in json.load(open('voz/cr_v1.json'))['palabras'] if p['tipo'] == 'word']
+x = leer('voz/cr_v2.mp3')
+pal = [dict(p, quien='ANA') for p in json.load(open('voz/cr_v2.json'))['palabras'] if p['tipo'] == 'word']
 lim = lambda s: s.strip('«»¡!¿?.,;:…"').lower()
 trozos = []
 for i, (quien, texto, w0, w1, desde) in enumerate(CITAS):
@@ -64,14 +64,21 @@ t_out = sum(len(p) for p in partes) / SR
 fin_ = x[int(prev_t * SR):].copy(); F = int(0.01 * SR); fin_[:F] *= np.linspace(0, 1, F)[:len(fin_[:F])]; partes.append(fin_)
 nuevas += [dict(p, inicio=round(p['inicio'] + (t_out - prev_t), 3), fin=round(p['fin'] + (t_out - prev_t), 3)) for p in pal[prev_k:]]
 y = np.concatenate(partes)
-# ritmo: toda pausa entre palabras de más de MAXP se deja en DEJA (con respiración o sin ella), con fundidos
-MAXP, DEJA = 0.18, 0.14   # voz original (Sofía), todas las pausas cortas, también en la intro (Alejandro descartó la voz de Amaia)
+# ritmo (v2, tras «no hace las pausas donde tiene que hacerlas»): pausa SOLO donde hay puntuación.
+# Tras punto/dos puntos 0,2 s, tras coma 0,1 s, y entre palabras sin puntuación casi nada (0,06 s: con menos se comían el final de las palabras).
+def tope(t):
+    if t[-1] in '.:?!…':
+        return 0.2
+    if t[-1] in ',;':
+        return 0.1
+    return 0.06
 F = int(0.012 * SR)
 cortes = []
 for p, q in zip(nuevas, nuevas[1:]):
-    if q['inicio'] - p['fin'] > MAXP and p['fin'] > -1:   # la intro conserva sus pausas (iba atropellada)
-        a0 = p['fin'] + DEJA / 2
-        cortes.append((a0, q['inicio'] - DEJA / 2))
+    lim = tope(p['texto'])
+    if q['inicio'] - p['fin'] > lim + 0.02:
+        a0 = p['fin'] + lim / 2
+        cortes.append((a0, q['inicio'] - lim / 2))
 trozos, prev = [], 0.0
 for a0, a1 in cortes:
     t = y[int(prev * SR):int(a0 * SR)].copy(); t[-F:] *= np.linspace(1, 0, F); trozos.append(t); prev = a1
