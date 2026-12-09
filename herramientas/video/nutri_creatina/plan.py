@@ -91,7 +91,7 @@ P = [
     # «Y lo del pelo.»
     esc('es_ana_piensa', Tt('y', T('gimnasio')) - c, ANA_PIE('es_ana_piensa'), zoom=1.3, cy=0.36),
     # «Dicen que la creatina sube la DHT, que es la hormona que hace que se caiga el pelo.»
-    esc('br_movil', H('dicen'), zoom=1.6, cy=0.12, rotulos=[R(H('dht') - 0.06, 'DHT', RY, 'rojo', 170)]),
+    esc('br_movil', H('dicen'), zoom=1.6, cy=0.12, rotulos=[R(H('dht') - 0.1, 'DHT', RY, 'rojo', 170)]),
     esc('br_peine', Tt('que', T('dht')) - c, zoom=1.15, cy=0.4),
     # «En 2025 por fin lo comprobaron. A treinta y ocho chicos que entrenaban les dieron creatina o un placebo durante tres meses.»
     esc('br_estudio', H('en', 1) if False else Tt('en', T('pelo', 2)) - c, zoom=1.05, cy=0.5,
