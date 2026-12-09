@@ -6,18 +6,21 @@ import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
 BASES = {n: n for n in ['es_consulta', 'br_cuchara', 'br_sangre', 'br_bateria', 'br_esponja', 'br_dermato', 'br_estudio',
-                         'br_cunado', 'br_mili', 'br_movil', 'br_banca', 'br_bascula', 'br_gym', 'br_peine', 'br_bateria_b', 'br_igual']}
+                         'br_cunado', 'br_mili', 'br_movil', 'br_banca', 'br_bascula', 'br_gym', 'br_peine', 'br_bateria_b', 'br_igual',
+                         'es_lado', 'es_hombro', 'es_escucha', 'es_pero']}
 VARIANTES = {'es_consulta_b': 'es_consulta', 'es_consulta_asiente': 'es_consulta', 'es_consulta_dedo': 'es_consulta',
              'es_consulta_brazos': 'es_consulta', 'es_consulta_hombros': 'es_consulta',
              'br_esponja_b': 'br_esponja', 'br_estudio_b': 'br_estudio', 'br_dermato_b': 'br_dermato', 'br_cunado_b': 'br_cunado',
-             'br_gym_b': 'br_gym'}
+             'br_gym_b': 'br_gym', 'es_lado_b': 'es_lado', 'es_hombro_b': 'es_hombro', 'es_escucha_asiente': 'es_escucha'}
 ANA = {'es_ana_bote': 'es_ana', 'es_ana_resignada': 'es_ana'}   # gestos nuevos de Ana de pie (sobre la es_ana de nutri_fibra)
 HASTA_Y = {}
 DENTRO = {}
 DESDE_Y = {}
 DESDE_X = {}
 # boca de Ana en la consulta, boca del paciente, y la del cuñado
-BOCAS = {'es_consulta': ('es_consulta_bk', (0.62, 0.82, 0.38, 0.48)), 'es_consulta_w': ('es_consulta_pk', (0.28, 0.48, 0.38, 0.50))}
+BOCAS = {'es_consulta': ('es_consulta_bk', (0.62, 0.82, 0.38, 0.48)), 'es_consulta_w': ('es_consulta_pk', (0.28, 0.48, 0.38, 0.50)),
+         'es_lado': ('es_lado_k', (0.12, 0.38, 0.40, 0.53)), 'es_hombro': ('es_hombro_k', (0.60, 0.86, 0.40, 0.53)),
+         'es_pero_w': ('es_pero_w', (0.33, 0.68, 0.40, 0.56))}
 
 
 def carga(n, tam=None):

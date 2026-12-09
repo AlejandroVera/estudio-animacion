@@ -25,35 +25,26 @@
  "planos": [
   {
    "t0": 0,
-   "fondo": "img/es_consulta.jpg",
+   "fondo": "img/es_lado.jpg",
    "zoom": 1.12,
    "cx": 0.5,
-   "cy": 0.42,
+   "cy": 0.45,
    "bocas": {},
    "habla": true,
    "hablan": {
     "ANA": {
-     "img/es_consulta.jpg": [
-      "img/es_consulta_boca.png"
+     "img/es_lado.jpg": [
+      "img/es_lado_boca.png"
      ],
-     "img/es_consulta_b.jpg": [
-      "img/es_consulta_boca.png"
-     ],
-     "img/es_consulta_dedo.jpg": [
-      "img/es_consulta_boca.png"
-     ],
-     "img/es_consulta_asiente.jpg": [
-      "img/es_consulta_boca.png"
-     ],
-     "img/es_consulta_hombros.jpg": [
-      "img/es_consulta_boca.png"
+     "img/es_lado_b.jpg": [
+      "img/es_lado_boca.png"
      ]
     }
    },
    "cambios": [
     {
      "t": 1.728,
-     "fondo": "img/es_consulta_b.jpg"
+     "fondo": "img/es_lado_b.jpg"
     }
    ]
   },
@@ -572,59 +563,56 @@
   },
   {
    "t0": 64.503,
-   "fondo": "img/es_consulta_b.jpg",
-   "zoom": 1.12,
+   "fondo": "img/es_hombro.jpg",
+   "zoom": 1.05,
    "cx": 0.5,
-   "cy": 0.42,
+   "cy": 0.45,
    "bocas": {},
    "habla": true,
    "hablan": {
     "ANA": {
-     "img/es_consulta.jpg": [
-      "img/es_consulta_boca.png"
+     "img/es_hombro.jpg": [
+      "img/es_hombro_boca.png"
      ],
-     "img/es_consulta_b.jpg": [
-      "img/es_consulta_boca.png"
-     ],
-     "img/es_consulta_dedo.jpg": [
-      "img/es_consulta_boca.png"
-     ],
-     "img/es_consulta_asiente.jpg": [
-      "img/es_consulta_boca.png"
-     ],
-     "img/es_consulta_hombros.jpg": [
-      "img/es_consulta_boca.png"
+     "img/es_hombro_b.jpg": [
+      "img/es_hombro_boca.png"
      ]
     }
    },
    "cambios": [
     {
-     "t": 65.90899999999999,
-     "fondo": "img/es_consulta.jpg"
-    },
+     "t": 65.118,
+     "fondo": "img/es_hombro_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 65.90899999999999,
+   "fondo": "img/es_escucha.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.42,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
     {
      "t": 66.698,
-     "fondo": "img/es_consulta_asiente.jpg"
+     "fondo": "img/es_escucha_asiente.jpg"
     }
    ]
   },
   {
    "t0": 67.616,
-   "fondo": "img/es_consulta_brazos.jpg",
-   "zoom": 1.35,
-   "cx": 0.42,
+   "fondo": "img/es_pero.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
    "cy": 0.42,
    "bocas": {},
    "habla": true,
    "hablan": {
-    "ANA": {
-     "img/es_consulta_brazos.jpg": [
-      "img/es_consulta_boca.png"
-     ]
-    },
     "PACIENTE": {
-     "img/es_consulta_brazos.jpg": [
-      "img/es_consulta_w_boca.png"
+     "img/es_pero.jpg": [
+      "img/es_pero_w_boca.png"
      ]
     }
    }

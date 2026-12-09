@@ -54,7 +54,7 @@ CON = ana('es_consulta', 'es_consulta_b', 'es_consulta_dedo', 'es_consulta_asien
 ANA_PIE = lambda *d: ana(*d, capa='es_ana')
 P = [
     # «Hoy un paciente me pregunta si deja la creatina,»
-    esc('es_consulta', 0, CON, zoom=1.12, cy=0.42, cambios=[ch(H('creatina'), 'es_consulta_b')]),
+    esc('es_lado', 0, ana('es_lado', 'es_lado_b', capa='es_lado'), zoom=1.12, cy=0.45, cambios=[ch(H('creatina'), 'es_lado_b')]),
     # «que se le está cayendo el pelo.»
     esc('br_peine', H('que'), zoom=1.05, cy=0.42),
     # «Tiene cuarenta y cinco años y entradas desde la mili.»
@@ -104,11 +104,11 @@ P = [
     esc('br_igual', Tt('la', T('aumento')) - c, zoom=1.0, cy=0.5, rotulos=[R(H('subió'), 'DHT: IGUAL', 875, 'verde', 90),
                                                                            R(H('pelo', 3), 'PELO: IGUAL', 990, 'verde', 90)]),
     # «Se lo cuento todo. Me escucha. Asiente.»
-    esc('es_consulta_b', H('se', 2) if False else Tt('se', T('igual')) - c, CON, zoom=1.12, cy=0.42,
-        cambios=[ch(H('escucha'), 'es_consulta'), ch(H('asiente'), 'es_consulta_asiente')]),
+    esc('es_hombro', Tt('se', T('igual')) - c, ana('es_hombro', 'es_hombro_b', capa='es_hombro'), zoom=1.05, cy=0.45,
+        cambios=[ch(H('todo'), 'es_hombro_b')]),
+    esc('es_escucha', H('escucha'), zoom=1.05, cy=0.42, cambios=[ch(H('asiente'), 'es_escucha_asiente')]),
     # «Y al final me dice: vale, pero mi cuñado dice que sí.»
-    esc('es_consulta_brazos', Tt('y', T('asiente')) - c, {'ANA': {'es_consulta_brazos': 'es_consulta'}, 'PACIENTE': {'es_consulta_brazos': 'es_consulta_w'}},
-        zoom=1.35, cx=0.42, cy=0.42),
+    esc('es_pero', Tt('y', T('asiente')) - c, pac('es_pero', capa='es_pero_w'), zoom=1.05, cy=0.42),
     esc('br_cunado', H('cuñado'), zoom=1.05, cy=0.42),
     # «Y contra un cuñado no hay estudio que valga.»
     esc('es_ana_resignada', Tt('y', T('sí', 0) if False else T('cuñado')) - c, ANA_PIE('es_ana_resignada'), zoom=1.25, cy=0.38),

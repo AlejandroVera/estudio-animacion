@@ -344,3 +344,4 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   no pisar las manos que lo sujetan.
 - Al reutilizar gestos de Ana de otro vídeo, mirar que lleven el aguacate en el jersey (es_ana_jarras de la fibra NO lo lleva: no usarlo).
 - Dos rótulos que dicen lo mismo («DHT: IGUAL», «PELO: IGUAL») van apilados y los dos a la vista hasta el corte; si uno sustituye al otro en <1 s no se lee.
+- CONSULTA DE LA NUTRI: no repetir siempre el mismo plano (paciente a la izquierda, Ana a la derecha, mesa de frente). Cada vídeo, encuadres distintos en la consulta: general desde la esquina, por encima del hombro del paciente con Ana explicando, primer plano del paciente escuchando/asintiendo y primer plano suyo cuando habla (con su boca). Se piden con el maestro de la consulta y un primer plano del paciente como referencias para que sea siempre la misma persona.
