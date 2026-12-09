@@ -342,3 +342,5 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   papel grande A LA ALTURA DEL PECHO («ONLY TWO people, each exactly one head»: en una variante salió una cabeza suelta de
   más). El título se escribe en ese papel por código (`rosa_convivencia/portada.py`), con un 74 % del ancho del papel para
   no pisar las manos que lo sujetan.
+- Al reutilizar gestos de Ana de otro vídeo, mirar que lleven el aguacate en el jersey (es_ana_jarras de la fibra NO lo lleva: no usarlo).
+- Dos rótulos que dicen lo mismo («DHT: IGUAL», «PELO: IGUAL») van apilados y los dos a la vista hasta el corte; si uno sustituye al otro en <1 s no se lee.
