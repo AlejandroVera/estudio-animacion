@@ -345,4 +345,18 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
 - Al reutilizar gestos de Ana de otro vídeo, mirar que lleven el aguacate en el jersey (es_ana_jarras de la fibra NO lo lleva: no usarlo).
 - Dos rótulos que dicen lo mismo («DHT: IGUAL», «PELO: IGUAL») van apilados y los dos a la vista hasta el corte; si uno sustituye al otro en <1 s no se lee.
 - CONSULTA DE LA NUTRI: no repetir siempre el mismo plano (paciente a la izquierda, Ana a la derecha, mesa de frente). Cada vídeo, encuadres distintos en la consulta: general desde la esquina, por encima del hombro del paciente con Ana explicando, primer plano del paciente escuchando/asintiendo y primer plano suyo cuando habla (con su boca). Se piden con el maestro de la consulta y un primer plano del paciente como referencias para que sea siempre la misma persona.
-- VOZ DE LA NUTRI CON RITMO (tras «no hace las pausas donde tiene que hacerlas, más hablado y dinámico»): Sofía con multilingual v2 (NUNCA eleven_v3: con v3 Sofía suena LATINA, Alejandro lo rechazó), acelerada con atempo 1.06 (escalando el json), y pausas SOLO por puntuación (`tope` en voces_citas.py de nutri_creatina): tras punto 0,2 s, tras coma 0,1 s, sin puntuación 0,06 s. Recortarlas todas por igual (MAXP/DEJA) dejaba puntos y medias frases con la misma pausa. Medir con palabras/s hablando (~4,1), pausas sin puntuación (0) y variación de tono en semitonos. La transcripción larga de `comprobar` se equivoca a veces: comprobar el trozo dudoso por separado.
+- VOZ DE LA NUTRI (receta aprobada por Alejandro en «La creatina», usarla en TODOS los vídeos de la nutri):
+  1. `python3 ../voz.py generar guion.txt voz/x_v1 --voz eZxqQzb5CuYo3Kl6EXfZ` (Sofía, multilingual v2 = acento de España).
+     NUNCA `--modelo eleven_v3`: con v3 Sofía suena LATINA (rechazado).
+  2. Acelerar un 6 % sin cambiar el tono: `ffmpeg -i voz/x_v1.mp3 -af atempo=1.06 voz/x_v2.mp3` y dividir entre 1.06
+     los tiempos del json (`voz/x_v2.json`).
+  3. Voces de los demás y ritmo con `voces_citas.py` (copiar el de nutri_creatina): parte de `x_v2` y deja pausas SOLO
+     por puntuación (`tope`): tras punto/dos puntos 0,2 s, tras coma 0,1 s, sin puntuación 0,06 s (menos se come el
+     final de las palabras). Recortarlas todas por igual (MAXP/DEJA de antes) dejaba puntos y medias frases con la misma
+     pausa y paraba donde no tocaba («años | y», «sube | y»): «no hace las pausas donde tiene que hacerlas».
+  4. Medir: ~4,4 palabras/s hablando, 0 pausas sin puntuación, LUFS de cada voz iguales; `comprobar` el texto (la
+     transcripción larga a veces se equivoca: repetir el trozo dudoso con `comprobar audio desde hasta`).
+- PORTADA CON CARTEL EN EL CENTRO (creatina): la IA no centra el cartel aunque se le pida. Se toma el dibujo bueno, se
+  añade lienzo blanco por la derecha/arriba para que el cartel quede en el centro (9:16), se sube y se pide a Nano Banana
+  «fill ONLY those white areas continuing the same room» (2 versiones: una dejó franja blanca). En `portada.py` el papel
+  se busca como blanco PURO (la pared rosada se confundía) y `z = 1.25` acerca a los personajes.
