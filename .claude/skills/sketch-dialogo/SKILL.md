@@ -170,6 +170,10 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   («flexibles»), barrido hacia arriba («en crecimiento»), manos juntas sobre la carpeta («eso sí…»). En frases largas,
   2-3 gestos encadenados en sus palabras. El que escucha solo cambia con motivo (barbilla escéptica en «eso sí»).
   Si la IA cambia algo del cuerpo al editar (la blusa salió beige en un gesto) se quita esa zona de la capa en `capas.py`.
+- PORTADA con el título en el centro (la entrevista): un dibujo nuevo con la entrevistadora enseñando un cartel en blanco y el
+  chico escéptico; el título se escribe por código en el papel (`entrevista/portada.py`). La IA no cierra el encuadre aunque
+  se le pida (4 intentos salieron iguales) y el cartel quedaba a la derecha: se amplió el dibujo con `outpaint_image` (dos
+  veces: 4:5 y luego 9:16, que añade suelo y techo) y se recorta lo más ancho posible con el cartel justo en el centro.
 - Un plano de menos de ~0,5 s parpadea: si una palabra suelta («Sí,») dura tan poco, el corte va al plano siguiente.
 - La cara de un personaje con melena: medir el centro de la CARA a mano (el centro del pelo queda descentrado y el
   óvalo cortaba un ojo en el parpadeo y media boca en los gestos).
