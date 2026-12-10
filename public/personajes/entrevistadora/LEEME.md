@@ -4,7 +4,7 @@
   marino, blusa blanca, acreditación colgada, pantalón gris, bailarinas negras y carpeta con un currículum.
   Referencia: `referencia.jpg` (Higgsfield job `1025935b-c849-4f59-a79d-e905a25c97ee`, propuesta 1 de `propuestas/`,
   elegida por Alejandro).
-- **Voz: Azu M – calm & professional & spanish** (ElevenLabs `4v1uoUi065MedHZMinXC`), elegida por Alejandro.
+- **Voz: Carolina Ruiz** (ElevenLabs `h2cd3gvcqTp3m65Dysk7`, natural y de andar por casa), elegida por Alejandro tras descartar Azu M (`4v1uoUi065MedHZMinXC`) por «muy artificial».
 
 ## Repertorio (igual que el agente; Higgsfield Nano Banana 2, ~178 imágenes; ids en `ids.txt`)
 - `posturas/` + `expresivo/` (manifest): reposo, habla, senala, presenta, pulgar, carpeta, cruzado, niega, piensa,

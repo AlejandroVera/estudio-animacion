@@ -53,11 +53,13 @@ SON = Tt('son', L[4])                  # «Son ambiciosos…»
 GENTE = Tt('gente', L[6])
 YA2 = Tt('y', L[7])                    # «¿Y el horario cuál es?»
 P = [
-    charla(0, [G(0, T('salario') - c, E, 'e_presenta'),                          # «tu perfil nos encaja… te cuento la oferta»
-               G(T('salario') - c, L[1] - c, E, 'e_dedo'),                       # «mil cien euros, más incentivos»
-               G(L[1] - c, L[2] - c, R, 'r_dedo'),                               # «¿y los incentivos en qué consisten?»
-               G(L[2] - c, Tt('si', L[2]) - c, E, 'e_dedo'),                     # «son por objetivos»
-               G(Tt('si', L[2]) - c, L[3] - c, E, 'e_presenta'),                 # «si los cumples, cobras un variable»
+    charla(0, [G(0, T('te') - c, E, 'e_pecho'),                                   # «tu perfil nos encaja muy bien»
+               G(T('te') - c, T('salario') - c, E, 'e_presenta'),                 # «te cuento la oferta»
+               G(T('salario') - c, T('más') - c, E, 'e_carpeta'),                 # lee: «el salario es el de convenio, mil cien euros»
+               G(T('más') - c, L[1] - c, E, 'e_mas'),                             # «¡más incentivos!»
+               G(L[1] - c, L[2] - c, R, 'r_dedo'),                                # «¿y los incentivos en qué consisten?»
+               G(L[2] - c, Tt('si', L[2]) - c, E, 'e_arriba'),                    # «son por objetivos»
+               G(Tt('si', L[2]) - c, L[3] - c, E, 'e_palma'),                     # «si los cumples, cobras un variable»
                G(L[3] - c, L[4] - c, R, 'r_palmas')]),                           # «¿y qué objetivos son?»
     esc('br_dardos', L[4] - c, cambios=[ch(T('trimestre') - c, 'br_dardos_b')]),  # «los marca dirección cada trimestre»
     esc('br_grafico', SON - c, alterna=alt('br_grafico', 'br_grafico_b', 0.4)),   # «son ambiciosos, pero con esfuerzo se llega»
@@ -67,15 +69,17 @@ P = [
     esc('es_pprosa', L[7] - c, {R: {'es_pprosa': 'es_pprosa'}}),                  # «Ya. ¿Y el horario cuál es?»
     charla(L[8] - c, [G(L[8] - c, L[9] - c, E, 'e_comillas'),                    # «"oficialmente" de nueve a seis»
                       G(L[8] - c, L[9] - c, R, 'r_cruzado'),
-                      G(L[9] - c, L[10] - c, R, 'r_palmas'),                     # «¿y las vacaciones?»
-                      G(L[10] - c, T('cierre') - c, E, 'e_abre')]),              # «flexibles. eso sí…»
+                      G(L[9] - c, Tt('eso', L[10]) - c, R, 'r_cruzado'),         # «¿y las vacaciones?» (sigue cruzado)
+                      G(L[10] - c, Tt('eso', L[10]) - c, E, 'e_quita'),          # «flexibles»
+                      G(Tt('eso', L[10]) - c, T('cierre') - c, E, 'e_juntas'),   # «eso sí…»
+                      G(Tt('eso', L[10]) - c, T('cierre') - c, R, 'r_barbilla')]),   # él, escéptico
     esc('br_calendario', T('cierre') - c, cambios=[ch(T('cogerlas') - c, 'br_calendario_b')]),  # «en cierre de trimestre…»
     esc('es_pprosa', FN[10] + 0.05, alterna=alt('es_pprosa', 'es_pprosa_b', 0.5)),   # (asiente despacio)
-    charla(L[11] - c, [G(L[11] - c, T('lunes') - c, E, 'e_abre'),               # «somos una empresa en crecimiento…»
+    charla(L[11] - c, [G(L[11] - c, T('ambiente') - c, E, 'e_crece'),     # «somos una empresa en crecimiento»
+                       G(T('ambiente') - c, T('lunes') - c, E, 'e_abre'),               # «el ambiente es muy bueno…»
                        G(T('lunes') - c, L[12] - c, E, 'e_dedo')]),              # «…y los lunes hay fruta»
     esc('es_pprosa_c', L[12] - c),                                               # «¿Fruta?»
-    charla(L[13] - c, [G(L[13] - c, 99, E, 'e_presenta')]),                      # «Sí,…»
-    esc('br_fruta', T('plátanos') - c, alterna=alt('br_fruta', 'br_fruta_b', 0.35)),   # «…plátanos normalmente»
+    esc('br_fruta', L[13] - c, alterna=alt('br_fruta', 'br_fruta_b', 0.35)),   # «Sí, plátanos normalmente» (con esta voz el «Sí» dura 0,4 s: un plano tan corto parpadeaba)
     charla(FN[13] + 0.35, [G(FN[13] + 0.35, 99, R, 'r_camara')]),                # él mira a cámara, serio
 ]
 FIN = FN[-1] + 2.6

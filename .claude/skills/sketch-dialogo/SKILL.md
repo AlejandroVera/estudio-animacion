@@ -159,8 +159,18 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   Las capas de complementos pueden arrastrar pelo movido (la bombilla): quedarse solo con la pieza.
 - Los job_id de otra cuenta/espacio de Higgsfield NO sirven de referencia (404 «Medio de entrada no encontrado»): subir la
   referencia del chico (`public/personajes/chico-magenta/referencia.jpg`) y un plano de estilo con `media_upload`.
-- La voz Azu M sale a −38 LUFS (el chico a −20): `igualar.py` sube cada frase a la vez y pasa `afftdn` para que no se
-  oiga el soplido al subirla.
+- VOZ DE LA ENTREVISTADORA: Carolina Ruiz (`h2cd3gvcqTp3m65Dysk7`). Azu M (`4v1uoUi065MedHZMinXC`) se descartó por «muy
+  artificial» (salía a −38 LUFS y al subirla y limpiarla con `afftdn` sonaba peor). Para elegir voz: muestras de 4-5 voces
+  de España (`creative_list_voices`, accent peninsular, conversational) diciendo 2-3 frases del personaje y que Alejandro
+  elija; preferir las «natural/casual» a las «professional/calm». Comprobar cada frase con `voz.py comprobar`: Carolina
+  a veces tartamudea («p-por») o mete un «eh» que no está en el guion → `--rehacer N` hasta que salga limpia.
+- GESTOS «muy repetitivos» (v1: el mismo brazo extendido hacia él en casi todas las frases, dedo ×3, presenta ×3): un
+  gesto DISTINTO por idea y que cambie de tipo, no solo de ángulo: mano al pecho («tu perfil nos encaja»), lee la carpeta
+  (las cifras), mano arriba entusiasta («más incentivos»), palma abierta tranquilizadora, gesto de quitar importancia
+  («flexibles»), barrido hacia arriba («en crecimiento»), manos juntas sobre la carpeta («eso sí…»). En frases largas,
+  2-3 gestos encadenados en sus palabras. El que escucha solo cambia con motivo (barbilla escéptica en «eso sí»).
+  Si la IA cambia algo del cuerpo al editar (la blusa salió beige en un gesto) se quita esa zona de la capa en `capas.py`.
+- Un plano de menos de ~0,5 s parpadea: si una palabra suelta («Sí,») dura tan poco, el corte va al plano siguiente.
 - La cara de un personaje con melena: medir el centro de la CARA a mano (el centro del pelo queda descentrado y el
   óvalo cortaba un ojo en el parpadeo y media boca en los gestos).
 - Capas y variantes: borrar siempre 40-60 px de borde de la máscara (la alineación deja rayas negras abajo y a la

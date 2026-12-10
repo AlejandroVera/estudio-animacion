@@ -207,3 +207,11 @@ br_grafico_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0Pur
 br_noche_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_175245_e5dc313a-7d0d-4d24-940d-34614c7b74fa.png
 br_calendario_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_175243_f07227f4-75cc-4067-9367-d7ca5da49ab8.png
 br_fruta_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_175246_4ea24892-0b61-465f-8b02-c6a105a17f2d.png
+cv_e_pecho https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_180929_57dda7e6-02d5-49f6-98d5-c476cf059e80.png
+cv_e_carpeta https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_180925_ffc52dfa-cdd5-45ce-a28e-8995d5c116bf.png
+cv_e_mas https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_180928_a6f894a8-e246-4320-9c63-06fec674a959.png
+cv_e_palma https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_180929_608546ca-68c6-4857-bb39-49eac41d3a8e.png
+cv_e_quita https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_180934_f3d07127-b981-4c23-9304-fa0a7c8d050f.png
+cv_e_crece https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_180930_bbb50e2e-d987-4515-b3b6-d12e0e0aea37.png
+cv_e_juntas https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_180927_3929667b-eacf-47fa-9419-4f5a79b537e6.png
+cv_r_barbilla https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261210_180930_8a1b4222-2efa-4304-92ec-d267c786384e.png

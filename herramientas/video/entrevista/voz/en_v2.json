@@ -1,0 +1,972 @@
+{
+"palabras": [
+{
+"texto": "Bueno,",
+"inicio": 0.0,
+"fin": 0.325,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "pues",
+"inicio": 0.348,
+"fin": 0.488,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "tu",
+"inicio": 0.534,
+"fin": 0.592,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "perfil",
+"inicio": 0.639,
+"fin": 0.929,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "nos",
+"inicio": 0.987,
+"fin": 1.126,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "encaja",
+"inicio": 1.184,
+"fin": 1.498,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "muy",
+"inicio": 1.544,
+"fin": 1.695,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "bien.",
+"inicio": 1.73,
+"fin": 2.043,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "Te",
+"inicio": 2.287,
+"fin": 2.415,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "cuento",
+"inicio": 2.45,
+"fin": 2.705,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "la",
+"inicio": 2.752,
+"fin": 2.81,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "oferta:",
+"inicio": 2.833,
+"fin": 3.355,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "el",
+"inicio": 3.68,
+"fin": 3.796,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "salario",
+"inicio": 3.866,
+"fin": 4.423,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "es",
+"inicio": 4.481,
+"fin": 4.586,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "el",
+"inicio": 4.656,
+"fin": 4.725,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "de",
+"inicio": 4.783,
+"fin": 4.841,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "convenio,",
+"inicio": 4.899,
+"fin": 5.538,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "mil",
+"inicio": 5.747,
+"fin": 6.026,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "cien",
+"inicio": 6.084,
+"fin": 6.304,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "euros,",
+"inicio": 6.362,
+"fin": 6.873,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "más",
+"inicio": 7.047,
+"fin": 7.349,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "incentivos.",
+"inicio": 7.419,
+"fin": 8.348,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "¿Y",
+"inicio": 8.66,
+"fin": 8.904,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "los",
+"inicio": 8.973,
+"fin": 9.078,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "incentivos",
+"inicio": 9.136,
+"fin": 9.612,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "en",
+"inicio": 9.658,
+"fin": 9.705,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "qué",
+"inicio": 9.74,
+"fin": 9.821,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "consisten?",
+"inicio": 9.879,
+"fin": 10.564,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Son",
+"inicio": 10.724,
+"fin": 10.921,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "por",
+"inicio": 10.968,
+"fin": 11.096,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "objetivos.",
+"inicio": 11.142,
+"fin": 11.769,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "Si",
+"inicio": 11.92,
+"fin": 12.024,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "los",
+"inicio": 12.082,
+"fin": 12.198,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "cumples,",
+"inicio": 12.257,
+"fin": 12.698,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "cobras",
+"inicio": 12.733,
+"fin": 13.023,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "un",
+"inicio": 13.104,
+"fin": 13.15,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "variable",
+"inicio": 13.197,
+"fin": 13.557,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "a",
+"inicio": 13.592,
+"fin": 13.615,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "final",
+"inicio": 13.65,
+"fin": 13.905,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "de",
+"inicio": 13.952,
+"fin": 14.033,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "año.",
+"inicio": 14.056,
+"fin": 14.451,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "¿Y",
+"inicio": 15.014,
+"fin": 15.293,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "qué",
+"inicio": 15.362,
+"fin": 15.444,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "objetivos",
+"inicio": 15.49,
+"fin": 15.966,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "son?",
+"inicio": 15.989,
+"fin": 16.407,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Los",
+"inicio": 16.567,
+"fin": 16.764,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "marca",
+"inicio": 16.834,
+"fin": 17.078,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "dirección",
+"inicio": 17.113,
+"fin": 17.542,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "cada",
+"inicio": 17.589,
+"fin": 17.763,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "trimestre.",
+"inicio": 17.809,
+"fin": 18.459,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "Son",
+"inicio": 18.61,
+"fin": 18.796,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "ambiciosos,",
+"inicio": 18.843,
+"fin": 19.562,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "pero",
+"inicio": 19.597,
+"fin": 19.783,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "con",
+"inicio": 19.818,
+"fin": 19.934,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "esfuerzo",
+"inicio": 19.992,
+"fin": 20.433,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "se",
+"inicio": 20.491,
+"fin": 20.607,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "llega.",
+"inicio": 20.63,
+"fin": 21.095,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "¿Y",
+"inicio": 21.537,
+"fin": 21.792,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "en",
+"inicio": 21.85,
+"fin": 21.897,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "horario",
+"inicio": 21.932,
+"fin": 22.222,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "normal",
+"inicio": 22.257,
+"fin": 22.547,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "se",
+"inicio": 22.594,
+"fin": 22.686,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "llega?",
+"inicio": 22.71,
+"fin": 23.116,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Hombre,",
+"inicio": 23.276,
+"fin": 23.543,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "la",
+"inicio": 23.589,
+"fin": 23.659,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "gente",
+"inicio": 23.694,
+"fin": 23.903,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "que",
+"inicio": 23.949,
+"fin": 24.031,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "llega",
+"inicio": 24.054,
+"fin": 24.263,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "es",
+"inicio": 24.286,
+"fin": 24.333,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "la",
+"inicio": 24.391,
+"fin": 24.449,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "que",
+"inicio": 24.495,
+"fin": 24.565,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "se",
+"inicio": 24.611,
+"fin": 24.669,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "implica",
+"inicio": 24.692,
+"fin": 25.017,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "un",
+"inicio": 25.041,
+"fin": 25.087,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "poquito",
+"inicio": 25.145,
+"fin": 25.563,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "más.",
+"inicio": 25.633,
+"fin": 25.97,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "Ya.",
+"inicio": 26.25,
+"fin": 26.587,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "¿Y",
+"inicio": 26.912,
+"fin": 27.144,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "el",
+"inicio": 27.202,
+"fin": 27.26,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "horario",
+"inicio": 27.295,
+"fin": 27.62,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "cuál",
+"inicio": 27.655,
+"fin": 27.841,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "es?",
+"inicio": 27.899,
+"fin": 28.247,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Oficialmente",
+"inicio": 28.407,
+"fin": 29.046,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "de",
+"inicio": 29.092,
+"fin": 29.162,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "nueve",
+"inicio": 29.208,
+"fin": 29.429,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "a",
+"inicio": 29.464,
+"fin": 29.487,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "seis.",
+"inicio": 29.533,
+"fin": 29.8,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "¿Y",
+"inicio": 30.053,
+"fin": 30.274,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "las",
+"inicio": 30.355,
+"fin": 30.448,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "vacaciones?",
+"inicio": 30.494,
+"fin": 31.075,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Flexibles.",
+"inicio": 31.235,
+"fin": 32.129,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "Eso",
+"inicio": 32.454,
+"fin": 32.709,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "sí,",
+"inicio": 32.768,
+"fin": 33.081,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "en",
+"inicio": 33.255,
+"fin": 33.418,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "cierre",
+"inicio": 33.464,
+"fin": 33.731,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "de",
+"inicio": 33.766,
+"fin": 33.812,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "trimestre",
+"inicio": 33.87,
+"fin": 34.474,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "se",
+"inicio": 34.521,
+"fin": 34.672,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "recomienda",
+"inicio": 34.73,
+"fin": 35.24,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "no",
+"inicio": 35.287,
+"fin": 35.357,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "cogerlas,",
+"inicio": 35.403,
+"fin": 36.076,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "por",
+"inicio": 36.111,
+"fin": 36.251,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "los",
+"inicio": 36.285,
+"fin": 36.413,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "objetivos.",
+"inicio": 36.494,
+"fin": 37.261,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "Y",
+"inicio": 39.011,
+"fin": 39.127,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "bueno,",
+"inicio": 39.185,
+"fin": 39.475,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "somos",
+"inicio": 39.591,
+"fin": 39.87,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "una",
+"inicio": 39.928,
+"fin": 40.033,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "empresa",
+"inicio": 40.056,
+"fin": 40.404,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "en",
+"inicio": 40.427,
+"fin": 40.474,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "crecimiento,",
+"inicio": 40.52,
+"fin": 41.298,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "el",
+"inicio": 41.333,
+"fin": 41.437,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "ambiente",
+"inicio": 41.496,
+"fin": 41.855,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "es",
+"inicio": 41.879,
+"fin": 41.948,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "muy",
+"inicio": 42.018,
+"fin": 42.273,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "bueno…",
+"inicio": 42.32,
+"fin": 42.831,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "y",
+"inicio": 43.074,
+"fin": 43.156,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "los",
+"inicio": 43.249,
+"fin": 43.365,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "lunes",
+"inicio": 43.434,
+"fin": 43.759,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "hay",
+"inicio": 43.876,
+"fin": 43.98,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "fruta.",
+"inicio": 44.108,
+"fin": 44.7,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "¿Fruta?",
+"inicio": 44.98,
+"fin": 45.769,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Sí,",
+"inicio": 45.929,
+"fin": 46.347,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "plátanos",
+"inicio": 46.382,
+"fin": 46.835,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+},
+{
+"texto": "normalmente.",
+"inicio": 46.881,
+"fin": 47.682,
+"tipo": "word",
+"quien": "ENTREVISTADORA"
+}
+],
+"frases": [
+{
+"quien": "ENTREVISTADORA",
+"texto": "Bueno, pues tu perfil nos encaja muy bien. Te cuento la oferta: el salario es el de convenio, mil cien euros, más incentivos.",
+"inicio": 0.0,
+"fin": 8.5
+},
+{
+"quien": "ROSA",
+"texto": "¿Y los incentivos en qué consisten?",
+"inicio": 8.66,
+"fin": 10.564
+},
+{
+"quien": "ENTREVISTADORA",
+"texto": "Son por objetivos. Si los cumples, cobras un variable a final de año.",
+"inicio": 10.724,
+"fin": 14.854
+},
+{
+"quien": "ROSA",
+"texto": "¿Y qué objetivos son?",
+"inicio": 15.014,
+"fin": 16.407
+},
+{
+"quien": "ENTREVISTADORA",
+"texto": "Los marca dirección cada trimestre. Son ambiciosos, pero con esfuerzo se llega.",
+"inicio": 16.567,
+"fin": 21.377
+},
+{
+"quien": "ROSA",
+"texto": "¿Y en horario normal se llega?",
+"inicio": 21.537,
+"fin": 23.116
+},
+{
+"quien": "ENTREVISTADORA",
+"texto": "Hombre, la gente que llega es la que se implica un poquito más.",
+"inicio": 23.276,
+"fin": 26.09
+},
+{
+"quien": "ROSA",
+"texto": "Ya. ¿Y el horario cuál es?",
+"inicio": 26.25,
+"fin": 28.247
+},
+{
+"quien": "ENTREVISTADORA",
+"texto": "Oficialmente de nueve a seis.",
+"inicio": 28.407,
+"fin": 29.893
+},
+{
+"quien": "ROSA",
+"texto": "¿Y las vacaciones?",
+"inicio": 30.053,
+"fin": 31.075
+},
+{
+"quien": "ENTREVISTADORA",
+"texto": "Flexibles. Eso sí, en cierre de trimestre se recomienda no cogerlas, por los objetivos.",
+"inicio": 31.235,
+"fin": 37.551
+},
+{
+"quien": "ENTREVISTADORA",
+"texto": "Y bueno, somos una empresa en crecimiento, el ambiente es muy bueno… y los lunes hay fruta.",
+"inicio": 39.011,
+"fin": 44.82
+},
+{
+"quien": "ROSA",
+"texto": "¿Fruta?",
+"inicio": 44.98,
+"fin": 45.769
+},
+{
+"quien": "ENTREVISTADORA",
+"texto": "Sí, plátanos normalmente.",
+"inicio": 45.929,
+"fin": 47.88
+}
+]
+}

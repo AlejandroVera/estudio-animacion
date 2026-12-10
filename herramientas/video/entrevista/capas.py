@@ -37,7 +37,7 @@ cab_vet = ((xx - vx) / (0.105 * W)) ** 2 + ((yy - vy) / (0.068 * H)) ** 2 <= 1  
 bajo = yy > int(0.3 * H)
 lado_chico = (xx < int(0.5 * W)) & bajo
 lado_vet = (xx > int(0.38 * W)) & ~cab_chico & bajo
-CABEZA = {'cv_r_camara', 'cv_r_asiente'}
+CABEZA = {'cv_r_camara', 'cv_r_asiente', 'cv_r_barbilla'}
 
 
 def guardar(e, m, nom, blur=3):
@@ -54,7 +54,7 @@ def capa(nom):
     e = np.asarray(alineada(nom, A)).astype(int)
     d = np.abs(a - e).max(2) > 45
     lado = lado_vet if quien == 'VET' else lado_chico
-    if nom == 'cv_e_arriba':   # la mano alzada sube por encima de la línea de corte
+    if nom in ('cv_e_arriba', 'cv_e_crece', 'cv_e_mas', 'cv_e_quita'):   # la mano alzada sube por encima de la línea de corte
         lado = lado | ((yy > int(0.2 * H)) & (xx > int(0.6 * W)))
     d &= lado
     if quien == 'VET':
@@ -65,6 +65,9 @@ def capa(nom):
     lab, n = ndi.label(ndi.binary_dilation(d, iterations=8))
     m = np.isin(lab, [i + 1 for i, t in enumerate(ndi.sum(d, lab, range(1, n + 1))) if t > 1500]) if n else d
     m = ndi.binary_fill_holes(m) & lado
+    if nom == 'cv_e_palma':   # la IA le cambió la blusa a beige: solo el brazo
+        bl = (a.min(2) > 215) & (np.abs(a - e).max(2) > 12) & (xx > int(0.74 * W))
+        m &= ~ndi.binary_dilation(bl, iterations=6)
     if quien != 'CAB': m &= ~(cab_vet if quien == 'VET' else cab_chico)
     guardar(e, m, nom)
 
