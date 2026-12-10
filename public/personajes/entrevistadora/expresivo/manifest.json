@@ -1,0 +1,54 @@
+{
+  "lienzo": [
+    14,
+    133,
+    1481,
+    2608
+  ],
+  "pies": [
+    786.0,
+    2700.0
+  ],
+  "cabeza": [
+    788.0,
+    456.5,
+    360.0
+  ],
+  "poses": [
+    "reposo",
+    "reposo~b",
+    "habla",
+    "habla~b",
+    "senala",
+    "senala~b",
+    "presenta",
+    "presenta~b",
+    "pulgar",
+    "pulgar~b",
+    "carpeta",
+    "carpeta~b",
+    "cruzado",
+    "cruzado~b",
+    "niega",
+    "niega~b",
+    "piensa",
+    "piensa~b",
+    "sorpresa",
+    "sorpresa~b",
+    "apunta",
+    "apunta~b",
+    "risa",
+    "risa~b",
+    "movil",
+    "movil~b"
+  ],
+  "bocas": [],
+  "original": [
+    1536,
+    2752
+  ],
+  "voz": {
+    "nombre": "Azu M \u2013 calm & professional & spanish",
+    "id": "4v1uoUi065MedHZMinXC"
+  }
+}

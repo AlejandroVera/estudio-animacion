@@ -13,8 +13,11 @@ from PIL import Image
 from scipy import ndimage as ndi
 
 D = sys.argv[1]
-CABEZON = '--cabezon' in sys.argv  # ojos enormes (Alejandro): no se borra ningún blanco a la altura de la cabeza
-CON_BLANCO = {'p_libreta', 's_consulta', 'p_taza', 'p_ensalada', 's_come', 'p_movil_ensena'}
+CABEZON = '--cabezon' in sys.argv
+# ropa o papeles blancos (la entrevistadora): solo se borran los huecos LISOS, a los LADOS del cuerpo y sin el marrón
+# de una carpeta alrededor; el blanco del centro (camiseta) y los papeles con renglones se quedan
+ROPA_BLANCA = '--ropa_blanca' in sys.argv  # ojos enormes (Alejandro): no se borra ningún blanco a la altura de la cabeza
+CON_BLANCO = {'p_calendario', 'p_grafico', 'p_cartel', 'p_libreta', 's_consulta', 'p_taza', 'p_ensalada', 's_come', 'p_movil_ensena'}
 
 
 def cara(a):
@@ -66,6 +69,19 @@ for f in sorted(glob.glob(f'{D}/crudo/*.jpg')):
                     continue  # dientes, ojos con brillos: dentro del ancho de la cara
             if cx0 + 0.08 * cw < xc < cx1 - 0.08 * cw and cy0 - 0.9 * chh < yc < cy0 + 0.45 * chh and area < 30000:
                 continue  # blanco de los ojos (dentro de las gafas); el blanco junto a las orejas sí se borra
+            if ROPA_BLANCA:
+                if abs(xc - (cx0 + cx1) / 2) < 0.75 * cw:
+                    continue  # camiseta blanca del centro
+                if (ndi.binary_fill_holes(zona).sum() - area) > 0.02 * area:
+                    continue  # papel con renglones o dibujos dentro
+                ext = (slice(max(0, y0 - 25), y1 + 25), slice(max(0, x0 - 25), x1 + 25))
+                z2 = np.zeros(lab.shape, bool); z2[sl] = zona
+                anillo = ndi.binary_dilation(z2[ext], iterations=22) & ~ndi.binary_dilation(z2[ext], iterations=8)
+                px = a[ext][anillo][:, :3].astype(int)
+                marron = ((px[:, 0] > 110) & (px[:, 0] < 190) & (px[:, 1] > 60) & (px[:, 1] < 130) & (px[:, 2] < 100)
+                          & (px[:, 0] - px[:, 2] > 50)).mean() if len(px) else 0
+                if marron > 0.12:
+                    continue  # papel sujeto en una carpeta
             op = a[..., 3] > 40
             ys = np.where(op.any(1))[0]
             if (y0 + y1) / 2 > ys.max() - (ys.max() - ys.min()) * 0.1:

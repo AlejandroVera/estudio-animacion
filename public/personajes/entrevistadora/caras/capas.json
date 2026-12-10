@@ -1,0 +1,170 @@
+{
+ "cabeza": [
+  1030,
+  1050,
+  420
+ ],
+ "nota": "x,y,w,h en radios de cabeza desde el centro de la cara; base 2048 = caras/crudo/base1.png",
+ "capas": {
+  "a_aureola": {
+   "tipo": "extra",
+   "x": -1.295,
+   "y": -2.45,
+   "w": 2.638,
+   "h": 0.65,
+   "desc": "aureola de santa (inocente)"
+  },
+  "a_auriculares": {
+   "tipo": "extra",
+   "x": -1.414,
+   "y": -2.171,
+   "w": 3.012,
+   "h": 3.098,
+   "desc": "auriculares con notas"
+  },
+  "a_bombilla": {
+   "tipo": "extra",
+   "x": -1.021,
+   "y": -2.381,
+   "w": 3.269,
+   "h": 4.107,
+   "desc": "bombilla encendida (idea)"
+  },
+  "a_brillos": {
+   "tipo": "extra",
+   "x": -2.007,
+   "y": -2.386,
+   "w": 3.983,
+   "h": 1.44,
+   "desc": "brillos (orgullo, limpio, perfecto)"
+  },
+  "a_corazones": {
+   "tipo": "extra",
+   "x": -2.195,
+   "y": -2.321,
+   "w": 4.379,
+   "h": 1.498,
+   "desc": "corazones alrededor (amor)"
+  },
+  "a_corona": {
+   "tipo": "extra",
+   "x": -1.564,
+   "y": -2.493,
+   "w": 3.19,
+   "h": 1.521,
+   "desc": "corona (reina)"
+  },
+  "a_cuernos": {
+   "tipo": "extra",
+   "x": -1.186,
+   "y": -2.329,
+   "w": 2.398,
+   "h": 0.814,
+   "desc": "cuernos de diablilla"
+  },
+  "a_euros": {
+   "tipo": "extra",
+   "x": -2.264,
+   "y": -2.36,
+   "w": 4.5,
+   "h": 4.057,
+   "desc": "billetes y monedas de euro (dinero)"
+  },
+  "a_exclamacion": {
+   "tipo": "extra",
+   "x": 1.679,
+   "y": -2.324,
+   "w": 0.488,
+   "h": 1.321,
+   "desc": "exclamación (idea, alerta)"
+  },
+  "a_gafas": {
+   "tipo": "extra",
+   "x": -1.107,
+   "y": -0.783,
+   "w": 2.205,
+   "h": 0.798,
+   "desc": ""
+  },
+  "a_humo": {
+   "tipo": "extra",
+   "x": -2.269,
+   "y": -2.171,
+   "w": 4.548,
+   "h": 1.283,
+   "desc": "humo por las orejas (enfado)"
+  },
+  "a_interrogacion": {
+   "tipo": "extra",
+   "x": 1.46,
+   "y": -2.333,
+   "w": 0.8,
+   "h": 1.417,
+   "desc": "interrogación (duda)"
+  },
+  "a_lagrimas": {
+   "tipo": "extra",
+   "x": -0.867,
+   "y": -0.293,
+   "w": 1.726,
+   "h": 1.286,
+   "desc": "lágrimas cayendo"
+  },
+  "a_mareo": {
+   "tipo": "extra",
+   "x": -1.767,
+   "y": -2.417,
+   "w": 3.507,
+   "h": 1.029,
+   "desc": "estrellas y pajaritos girando (mareo, golpe)"
+  },
+  "a_nube": {
+   "tipo": "extra",
+   "x": -0.633,
+   "y": -2.455,
+   "w": 1.274,
+   "h": 1.029,
+   "desc": "nube negra con lluvia (mal día)"
+  },
+  "a_rubor": {
+   "tipo": "extra",
+   "x": -0.89,
+   "y": -0.045,
+   "w": 1.781,
+   "h": 0.281,
+   "desc": "mejillas sonrojadas"
+  },
+  "a_sudor": {
+   "tipo": "extra",
+   "x": -2.174,
+   "y": -1.683,
+   "w": 4.357,
+   "h": 1.321,
+   "desc": "gotas de sudor a los lados"
+  },
+  "a_susto": {
+   "tipo": "extra",
+   "x": -2.043,
+   "y": -2.438,
+   "w": 4.093,
+   "h": 1.505,
+   "desc": "rayitas de susto alrededor"
+  },
+  "a_vena": {
+   "tipo": "extra",
+   "x": 0.338,
+   "y": -1.69,
+   "w": 0.776,
+   "h": 0.788,
+   "desc": "vena de enfado"
+  },
+  "a_zzz": {
+   "tipo": "extra",
+   "x": 0.821,
+   "y": -2.305,
+   "w": 1.336,
+   "h": 1.319,
+   "desc": "zzz (sueño, aburrimiento)"
+  }
+ }
+}
