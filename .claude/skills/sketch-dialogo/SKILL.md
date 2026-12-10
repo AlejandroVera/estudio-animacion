@@ -151,3 +151,21 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
 - «El banco» («no está bien sincronizado»): al rehacer una frase de voz, el audio igualado y su JSON de tiempos tienen que
   salir JUNTOS del mismo paso (`igualar.py` copia `bc_v0.json` → `bc.json`); si no, el vídeo usa los tiempos viejos y todo
   lo de después de la frase va desfasado. Comprobar con `voz.py comprobar entrega.mp4 t0 t1` en los tramos tocados.
+
+## «La entrevista» (2026-12-10, chico rosa + entrevistadora de RR. HH., `herramientas/video/entrevista/`)
+- Personaje nuevo hecho entero en Higgsfield (`public/personajes/entrevistadora/`, ~178 imágenes): si lleva ropa BLANCA
+  (blusa), NO pasar `huecos_secundario` a las posturas (le borraba la blusa y los papeles) y usar
+  `inventario_secundario.py … --cabezon --ropa_blanca` (los cuerpos con calendario, gráfica o cartel van en `CON_BLANCO`).
+  Las capas de complementos pueden arrastrar pelo movido (la bombilla): quedarse solo con la pieza.
+- Los job_id de otra cuenta/espacio de Higgsfield NO sirven de referencia (404 «Medio de entrada no encontrado»): subir la
+  referencia del chico (`public/personajes/chico-magenta/referencia.jpg`) y un plano de estilo con `media_upload`.
+- La voz Azu M sale a −38 LUFS (el chico a −20): `igualar.py` sube cada frase a la vez y pasa `afftdn` para que no se
+  oiga el soplido al subirla.
+- La cara de un personaje con melena: medir el centro de la CARA a mano (el centro del pelo queda descentrado y el
+  óvalo cortaba un ojo en el parpadeo y media boca en los gestos).
+- Capas y variantes: borrar siempre 40-60 px de borde de la máscara (la alineación deja rayas negras abajo y a la
+  izquierda) y los planos sueltos a zoom 1,02 (los dibujos 1536×2752 son un pelín más estrechos que 9:16).
+- Estructura que funcionó (46 s): plano fijo sentados frente a frente; gags de 2-3 s en la respuesta absurda (dardos de
+  dirección, escalera hacia el objetivo, oficina de noche, calendario con los trimestres tachados, frutero de plátanos);
+  primer plano del chico en «Ya.», «(asiente despacio)» con dos dibujos alternos y «¿Fruta?»; comillas con los dedos
+  en «oficialmente»; remate: vuelta al plano fijo y él mira a cámara 2 s.
