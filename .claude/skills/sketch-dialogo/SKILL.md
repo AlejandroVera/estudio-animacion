@@ -188,8 +188,11 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
 - Con más gente en el plano fijo (compañeros de mesa), sus gestos van como un tercer personaje en `VIVAS`
   (`'COMP'` sin parpadeo) y su zona en `capas.py` excluye la cabeza del chico; a los gestos del jefe se les quitan
   las cabezas de los compañeros (círculos medidos a mano) para que la IA no cuele caras redibujadas.
-- Mirar en cada gesto que la mano ANTERIOR desaparezca: en `cv_j_pulgar` la copa de la postura base seguía
-  pegada y salían tres manos. Si una capa no la borra, no se usa ese gesto.
+- Mirar en cada gesto que la mano ANTERIOR desaparezca y CONTAR manos y objetos (copas) en una hoja ampliada de
+  todas las capas: `cv_j_pulgar` y `cv_j_vosotros` salían con tres manos y `cv_j_senala` con dos copas (Alejandro lo
+  vio). Al pedir el gesto: «his hand holding the glass EXACTLY as it is… change ONLY his OTHER arm… ONLY ONE glass».
+- Los gestos de un grupo: nombrar a TODOS en la petición (la chica de la coleta no aplaudía) y, como manos de piel
+  sobre pared clara dan poco contraste, su capa usa umbral 25 y manchas desde 400 px.
 - Al pedir una variante de un gag con el chico dentro, insistir en «EXACTLY one magenta character»: la roca
   salió con dos chicos rosas.
 - Una frase que se dice «en voz baja» se iguala 4 dB por debajo (`igualar.py`).

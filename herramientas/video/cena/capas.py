@@ -33,7 +33,7 @@ for cx, cy, cr in ((540, 1040, 125), (740, 960, 125), (930, 960, 105)):
     compas |= (xx - cx) ** 2 + (yy - cy) ** 2 <= cr ** 2
 lado_chico = (xx < int(0.45 * W)) & (yy > int(0.2 * H))
 lado_vet = (xx > int(0.4 * W)) & ~cab_chico & (yy > int(0.08 * H)) & ~compas
-zona_comp = (xx > int(0.2 * W)) & (xx < int(0.64 * W)) & (yy > int(0.3 * H)) & (yy < int(0.52 * H)) & ~cab_chico
+zona_comp = (xx > int(0.2 * W)) & (xx < int(0.74 * W)) & (yy > int(0.3 * H)) & (yy < int(0.52 * H)) & ~cab_chico
 CABEZA = {'cv_r_camara'}
 
 
@@ -49,7 +49,7 @@ def capa(nom):
     quien = 'ROSA' if nom.startswith('cv_r_') else 'COMP' if nom.startswith('cv_c_') else 'VET'
     if nom in CABEZA: quien = 'CAB'
     e = np.asarray(alineada(nom, A)).astype(int)
-    d = np.abs(a - e).max(2) > 45
+    d = np.abs(a - e).max(2) > (25 if quien == 'COMP' else 45)   # manos de piel sobre la pared amarilla: poco contraste
     lado = lado_vet if quien == 'VET' else zona_comp if quien == 'COMP' else lado_chico
     d &= lado
     if quien == 'VET':
@@ -58,7 +58,7 @@ def capa(nom):
         d &= ~cab_chico
     d = ndi.binary_opening(d, iterations=2)
     lab, n = ndi.label(ndi.binary_dilation(d, iterations=8))
-    m = np.isin(lab, [i + 1 for i, t in enumerate(ndi.sum(d, lab, range(1, n + 1))) if t > 1500]) if n else d
+    m = np.isin(lab, [i + 1 for i, t in enumerate(ndi.sum(d, lab, range(1, n + 1))) if t > (400 if quien == 'COMP' else 1500)]) if n else d
     m = ndi.binary_fill_holes(m) & lado
     if quien in ('VET', 'ROSA'): m &= ~(cab_vet if quien == 'VET' else cab_chico)
     guardar(e, m, nom)

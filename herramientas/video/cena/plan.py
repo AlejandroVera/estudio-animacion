@@ -66,10 +66,10 @@ P = [
                ]),
     esc('br_cinturon', T('apretarse') - c, alterna=alt('br_cinturon', 'br_cinturon_b', 0.4)),   # «apretarse el cinturón, ajustar costes»
     charla(PERO - c, [G(PERO - c, SOMOS2 - c, J, 'j_palma'),                     # «pero si algo he aprendido… no somos una empresa»
-                      G(SOMOS2 - c, L[1] - c, J, 'j_abre')] + APL +             # «somos una familia» (brinda hacia la mesa)
+                      G(SOMOS2 - c, FN[0] + 0.1, J, 'j_abre')] + APL +             # «somos una familia» (brinda hacia la mesa)
                      [G(L[1] - c, Tt('en', L[1]) - c, R, 'r_mano'),             # «Perdona, una pregunta» (levanta la mano)
                       G(Tt('en', L[1]) - c, L[2] - c, R, 'r_palmas'),           # «¿en enero va a haber subida de sueldo?»
-                      G(L[2] - c, EN2 - c, J, 'j_senala'),                      # «Mira, eso es justo de lo que hablaba»
+                      G(L[2] - c, EN2 - c, J, 'j_palma'),                      # «Mira, eso es justo de lo que hablaba»
                       G(EN2 - c, TODOS - c, J, 'j_pecho')]),                    # «en una familia, cuando las cosas van mal»
     esc('br_roca', TODOS - c, alterna=alt('br_roca', 'br_roca_b', 0.45)),       # «todos arriman el hombro»
     charla(L[3] - c, [G(L[3] - c, L[4] - c, R, 'r_palmas'),                     # «¿Y cuando van bien?»
@@ -77,7 +77,7 @@ P = [
     esc('br_yate', PARA - c, cambios=[ch(T('creciendo') - c, 'br_yate_b')]),    # «para que la familia siga creciendo»
     esc('es_pprosa', L[5] - c, {R: {'es_pprosa': 'es_pprosa'}}, cambios=[ch(FN[5] + 0.1, 'es_pprosa_b')]),   # «Ya.» y le mira escéptico
     esc('br_practicas', ENTRAN - c, alterna=alt('br_practicas', 'br_practicas_b', 0.5)),   # «entran dos personas nuevas en prácticas»
-    charla(A_LAS - c, [G(A_LAS - c, FN[6] + 0.4, J, 'j_vosotros'),             # «a las que vais a formar vosotros»
+    charla(A_LAS - c, [G(A_LAS - c, FN[6] + 0.4, J, 'j_senala'),             # «a las que vais a formar vosotros»
                        G(A_LAS - c, 99, R, 'r_cruzado')]),
     esc('br_silencio', FN[6] + 0.4, cambios=[ch(FN[6] + 0.9, 'br_silencio_b')]),   # (silencio: aparece un grillo)
     charla(L[7] - c, [G(L[7] - c, T('postre') - c, J, 'j_aplaude')]),           # «¡Bueno! Que nadie se vaya sin probar el postre»

@@ -137,7 +137,7 @@
     },
     {
      "t0": 13.747,
-     "t1": 17.516000000000002,
+     "t1": 15.336,
      "quien": "JEFE",
      "img": "img/cv_j_abre.png"
     },
@@ -193,7 +193,7 @@
      "t0": 21.484,
      "t1": 24.096,
      "quien": "JEFE",
-     "img": "img/cv_j_senala.png"
+     "img": "img/cv_j_palma.png"
     },
     {
      "t0": 24.096,
@@ -362,7 +362,7 @@
      "t0": 40.595,
      "t1": 42.774,
      "quien": "JEFE",
-     "img": "img/cv_j_vosotros.png"
+     "img": "img/cv_j_senala.png"
     },
     {
      "t0": 40.595,

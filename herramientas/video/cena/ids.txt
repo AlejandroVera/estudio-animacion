@@ -8,7 +8,7 @@ cv_j_dos https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/h
 cv_j_pecho https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093433_68babb12-eece-4210-b194-14a3bbc62c7c.png
 cv_j_cinturon https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093434_7e593cb4-55d6-4f1d-8ed0-bf91b8f1709b.png
 cv_j_abre https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093430_7c5549fb-2201-404a-94c0-bd28e53b87a3.png
-cv_j_senala https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093428_a5a5c7b6-1954-4822-b5e1-336404e13564.png
+cv_j_senala_v1 https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093428_a5a5c7b6-1954-4822-b5e1-336404e13564.png
 cv_j_hombro https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093427_d721adf9-9122-45a0-b3ff-915e209c8641.png
 cv_j_palma https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093429_95438d1b-a70c-4a28-944d-e1ef53018c16.png
 cv_j_crece https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093427_8ba285a1-06f1-4ea8-a0af-861327ae96bb.png
@@ -20,8 +20,8 @@ cv_r_mano https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/
 cv_r_palmas https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093505_da38aa49-9334-46e4-a041-10b073fa716e.png
 cv_r_cruzado https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093506_73638686-06e7-40fa-a1de-616b71fced2c.png
 cv_r_camara https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093508_92e5379a-e36d-4653-93cc-b14d54ea6b86.png
-cv_c_aplauden_a https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093511_bc610510-214d-4467-bfdf-e904c13dff63.png
-cv_c_aplauden_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093505_6d3d5600-753e-4ee0-beae-eb729e5c1c94.png
+cv_c_aplauden_a_v1 https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093511_bc610510-214d-4467-bfdf-e904c13dff63.png
+cv_c_aplauden_b_v1 https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093505_6d3d5600-753e-4ee0-beae-eb729e5c1c94.png
 br_cinturon https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093513_37f3a0ac-511f-4f12-b198-8e7ca129532f.png
 br_roca https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093512_66ec2205-298c-4edd-8762-ae48cbdab7cb.png
 br_yate https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_093508_5ca6739f-d1a7-4188-a95c-da1061003d1d.png
@@ -41,3 +41,6 @@ es_pprosa_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurF
 es_ppjefe_bk https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_094123_0e9bd75c-66c9-4db9-b9b1-adf8817ba3f0.png
 es_ppjefe_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_094127_7d3a0def-6e8a-4a5f-8367-023a6c8efd49.png
 br_roca_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_094442_61f8dc98-6030-486d-9f7a-e78e598d1624.png
+cv_j_senala https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_100430_d9929d88-6463-4b89-a8af-5396a8e18134.png
+cv_c_aplauden_a https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_100429_9d3e20a3-d3b8-4ead-8fbb-29af4dbf9d9a.png
+cv_c_aplauden_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261211_100432_6c2a8b8b-2e5e-48f6-af5f-58f0aec45e09.png
