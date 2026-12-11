@@ -183,3 +183,13 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   dirección, escalera hacia el objetivo, oficina de noche, calendario con los trimestres tachados, frutero de plátanos);
   primer plano del chico en «Ya.», «(asiente despacio)» con dos dibujos alternos y «¿Fruta?»; comillas con los dedos
   en «oficialmente»; remate: vuelta al plano fijo y él mira a cámara 2 s.
+
+## Lecciones de «La cena de empresa» (`herramientas/video/cena/`)
+- Con más gente en el plano fijo (compañeros de mesa), sus gestos van como un tercer personaje en `VIVAS`
+  (`'COMP'` sin parpadeo) y su zona en `capas.py` excluye la cabeza del chico; a los gestos del jefe se les quitan
+  las cabezas de los compañeros (círculos medidos a mano) para que la IA no cuele caras redibujadas.
+- Mirar en cada gesto que la mano ANTERIOR desaparezca: en `cv_j_pulgar` la copa de la postura base seguía
+  pegada y salían tres manos. Si una capa no la borra, no se usa ese gesto.
+- Al pedir una variante de un gag con el chico dentro, insistir en «EXACTLY one magenta character»: la roca
+  salió con dos chicos rosas.
+- Una frase que se dice «en voz baja» se iguala 4 dB por debajo (`igualar.py`).

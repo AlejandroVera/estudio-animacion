@@ -1,0 +1,956 @@
+{
+"palabras": [
+{
+"texto": "Bueno,",
+"inicio": 0.0,
+"fin": 0.511,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "solo",
+"inicio": 0.952,
+"fin": 1.196,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "dos",
+"inicio": 1.231,
+"fin": 1.347,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "palabras.",
+"inicio": 1.405,
+"fin": 2.043,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "Ha",
+"inicio": 2.485,
+"fin": 2.601,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "sido",
+"inicio": 2.67,
+"fin": 2.914,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "un",
+"inicio": 3.007,
+"fin": 3.111,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "año",
+"inicio": 3.158,
+"fin": 3.39,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "duro,",
+"inicio": 3.413,
+"fin": 3.831,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "no",
+"inicio": 4.04,
+"fin": 4.203,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "os",
+"inicio": 4.226,
+"fin": 4.307,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "voy",
+"inicio": 4.365,
+"fin": 4.516,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "a",
+"inicio": 4.54,
+"fin": 4.563,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "engañar.",
+"inicio": 4.586,
+"fin": 5.178,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "Ha",
+"inicio": 5.561,
+"fin": 5.666,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "habido",
+"inicio": 5.7,
+"fin": 6.037,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "que",
+"inicio": 6.095,
+"fin": 6.177,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "apretarse",
+"inicio": 6.211,
+"fin": 6.78,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "el",
+"inicio": 6.803,
+"fin": 6.861,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "cinturón,",
+"inicio": 6.908,
+"fin": 7.639,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "ajustar",
+"inicio": 7.848,
+"fin": 8.348,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "costes…",
+"inicio": 8.417,
+"fin": 9.16,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "Pero",
+"inicio": 9.543,
+"fin": 9.787,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "si",
+"inicio": 9.857,
+"fin": 9.973,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "algo",
+"inicio": 10.043,
+"fin": 10.31,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "he",
+"inicio": 10.356,
+"fin": 10.403,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "aprendido",
+"inicio": 10.449,
+"fin": 10.971,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "este",
+"inicio": 10.995,
+"fin": 11.18,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "año",
+"inicio": 11.215,
+"fin": 11.54,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "es",
+"inicio": 11.714,
+"fin": 11.9,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "que",
+"inicio": 11.958,
+"fin": 12.028,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "aquí",
+"inicio": 12.063,
+"fin": 12.237,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "no",
+"inicio": 12.295,
+"fin": 12.376,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "somos",
+"inicio": 12.434,
+"fin": 12.701,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "una",
+"inicio": 12.783,
+"fin": 12.875,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "empresa.",
+"inicio": 12.899,
+"fin": 13.502,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "Somos",
+"inicio": 13.827,
+"fin": 14.211,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "una",
+"inicio": 14.327,
+"fin": 14.466,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "familia.",
+"inicio": 14.524,
+"fin": 15.116,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "Perdona,",
+"inicio": 17.596,
+"fin": 18.095,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "una",
+"inicio": 18.176,
+"fin": 18.339,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "pregunta.",
+"inicio": 18.374,
+"fin": 18.885,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "¿En",
+"inicio": 19.001,
+"fin": 19.256,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "enero",
+"inicio": 19.314,
+"fin": 19.558,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "va",
+"inicio": 19.593,
+"fin": 19.639,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "a",
+"inicio": 19.663,
+"fin": 19.686,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "haber",
+"inicio": 19.709,
+"fin": 19.86,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "subida",
+"inicio": 19.906,
+"fin": 20.185,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "de",
+"inicio": 20.231,
+"fin": 20.29,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "sueldo?",
+"inicio": 20.324,
+"fin": 21.404,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Mira,",
+"inicio": 21.564,
+"fin": 22.086,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "eso",
+"inicio": 22.33,
+"fin": 22.562,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "es",
+"inicio": 22.597,
+"fin": 22.655,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "justo",
+"inicio": 22.702,
+"fin": 22.98,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "de",
+"inicio": 23.027,
+"fin": 23.073,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "lo",
+"inicio": 23.12,
+"fin": 23.201,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "que",
+"inicio": 23.247,
+"fin": 23.317,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "hablaba.",
+"inicio": 23.34,
+"fin": 23.851,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "En",
+"inicio": 24.176,
+"fin": 24.292,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "una",
+"inicio": 24.35,
+"fin": 24.478,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "familia,",
+"inicio": 24.525,
+"fin": 25.105,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "cuando",
+"inicio": 25.314,
+"fin": 25.593,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "las",
+"inicio": 25.639,
+"fin": 25.744,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "cosas",
+"inicio": 25.802,
+"fin": 26.045,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "van",
+"inicio": 26.08,
+"fin": 26.22,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "mal,",
+"inicio": 26.278,
+"fin": 26.626,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "todos",
+"inicio": 26.8,
+"fin": 27.079,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "arriman",
+"inicio": 27.137,
+"fin": 27.45,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "el",
+"inicio": 27.497,
+"fin": 27.566,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "hombro.",
+"inicio": 27.613,
+"fin": 28.019,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "¿Y",
+"inicio": 28.299,
+"fin": 28.52,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "cuando",
+"inicio": 28.589,
+"fin": 28.833,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "van",
+"inicio": 28.868,
+"fin": 28.996,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "bien?",
+"inicio": 29.042,
+"fin": 29.46,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Cuando",
+"inicio": 29.62,
+"fin": 29.968,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "van",
+"inicio": 30.015,
+"fin": 30.154,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "bien…",
+"inicio": 30.212,
+"fin": 30.607,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "se",
+"inicio": 30.99,
+"fin": 31.118,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "reinvierte.",
+"inicio": 31.187,
+"fin": 31.907,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "Para",
+"inicio": 32.232,
+"fin": 32.453,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "que",
+"inicio": 32.499,
+"fin": 32.569,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "la",
+"inicio": 32.615,
+"fin": 32.673,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "familia",
+"inicio": 32.731,
+"fin": 33.115,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "siga",
+"inicio": 33.173,
+"fin": 33.382,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "creciendo.",
+"inicio": 33.416,
+"fin": 34.125,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "Ya.",
+"inicio": 34.405,
+"fin": 34.753,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Y",
+"inicio": 35.033,
+"fin": 35.161,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "en",
+"inicio": 35.242,
+"fin": 35.3,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "enero",
+"inicio": 35.358,
+"fin": 35.602,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "vamos",
+"inicio": 35.776,
+"fin": 36.124,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "a",
+"inicio": 36.182,
+"fin": 36.206,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "estar",
+"inicio": 36.229,
+"fin": 36.473,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "muy",
+"inicio": 36.589,
+"fin": 36.879,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "ocupados,",
+"inicio": 36.925,
+"fin": 37.645,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "porque",
+"inicio": 37.761,
+"fin": 38.063,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "entran",
+"inicio": 38.11,
+"fin": 38.446,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "dos",
+"inicio": 38.528,
+"fin": 38.702,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "personas",
+"inicio": 38.771,
+"fin": 39.166,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "nuevas",
+"inicio": 39.224,
+"fin": 39.514,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "en",
+"inicio": 39.573,
+"fin": 39.631,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "prácticas.",
+"inicio": 39.677,
+"fin": 40.397,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "A",
+"inicio": 40.675,
+"fin": 40.733,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "las",
+"inicio": 40.815,
+"fin": 40.919,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "que",
+"inicio": 40.977,
+"fin": 41.047,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "vais",
+"inicio": 41.093,
+"fin": 41.233,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "a",
+"inicio": 41.291,
+"fin": 41.314,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "formar",
+"inicio": 41.36,
+"fin": 41.651,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "vosotros.",
+"inicio": 41.697,
+"fin": 42.254,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "¡Bueno!",
+"inicio": 44.334,
+"fin": 44.961,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "Que",
+"inicio": 45.205,
+"fin": 45.298,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "nadie",
+"inicio": 45.367,
+"fin": 45.623,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "se",
+"inicio": 45.669,
+"fin": 45.75,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "vaya",
+"inicio": 45.797,
+"fin": 46.017,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "sin",
+"inicio": 46.064,
+"fin": 46.215,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "probar",
+"inicio": 46.261,
+"fin": 46.517,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "el",
+"inicio": 46.552,
+"fin": 46.61,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "postre.",
+"inicio": 46.668,
+"fin": 47.167,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "Recordad",
+"inicio": 47.447,
+"fin": 47.969,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "que",
+"inicio": 48.039,
+"fin": 48.109,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "la",
+"inicio": 48.155,
+"fin": 48.236,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "cena",
+"inicio": 48.295,
+"fin": 48.538,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "la",
+"inicio": 48.596,
+"fin": 48.678,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "paga",
+"inicio": 48.747,
+"fin": 48.968,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "la",
+"inicio": 49.003,
+"fin": 49.049,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "empresa.",
+"inicio": 49.072,
+"fin": 49.676,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "¡De",
+"inicio": 49.85,
+"fin": 50.152,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "nada,",
+"inicio": 50.233,
+"fin": 50.489,
+"tipo": "word",
+"quien": "JEFE"
+},
+{
+"texto": "chicos!",
+"inicio": 50.512,
+"fin": 51.034,
+"tipo": "word",
+"quien": "JEFE"
+}
+],
+"frases": [
+{
+"quien": "JEFE",
+"texto": "Bueno, solo dos palabras. Ha sido un año duro, no os voy a engañar. Ha habido que apretarse el cinturón, ajustar costes… Pero si algo he aprendido este año es que aquí no somos una empresa. Somos una familia.",
+"inicio": 0.0,
+"fin": 15.236
+},
+{
+"quien": "ROSA",
+"texto": "Perdona, una pregunta. ¿En enero va a haber subida de sueldo?",
+"inicio": 17.596,
+"fin": 21.404
+},
+{
+"quien": "JEFE",
+"texto": "Mira, eso es justo de lo que hablaba. En una familia, cuando las cosas van mal, todos arriman el hombro.",
+"inicio": 21.564,
+"fin": 28.139
+},
+{
+"quien": "ROSA",
+"texto": "¿Y cuando van bien?",
+"inicio": 28.299,
+"fin": 29.46
+},
+{
+"quien": "JEFE",
+"texto": "Cuando van bien… se reinvierte. Para que la familia siga creciendo.",
+"inicio": 29.62,
+"fin": 34.245
+},
+{
+"quien": "ROSA",
+"texto": "Ya.",
+"inicio": 34.405,
+"fin": 34.873
+},
+{
+"quien": "JEFE",
+"texto": "Y en enero vamos a estar muy ocupados, porque entran dos personas nuevas en prácticas. A las que vais a formar vosotros.",
+"inicio": 35.033,
+"fin": 42.374
+},
+{
+"quien": "JEFE",
+"texto": "¡Bueno! Que nadie se vaya sin probar el postre.",
+"inicio": 44.334,
+"fin": 47.287
+},
+{
+"quien": "JEFE",
+"texto": "Recordad que la cena la paga la empresa. ¡De nada, chicos!",
+"inicio": 47.447,
+"fin": 51.154
+}
+]
+}
