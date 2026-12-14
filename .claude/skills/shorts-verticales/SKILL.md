@@ -360,3 +360,10 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   añade lienzo blanco por la derecha/arriba para que el cartel quede en el centro (9:16), se sube y se pide a Nano Banana
   «fill ONLY those white areas continuing the same room» (2 versiones: una dejó franja blanca). En `portada.py` el papel
   se busca como blanco PURO (la pared rosada se confundía) y `z = 1.25` acerca a los personajes.
+- «Comer deprisa» (nutri sin paciente, todo en «tú»): el «tú» es un PROTAGONISTA GENÉRICO dibujado una vez (chico de camiseta
+  mostaza en su comedor, `nutri_deprisa/crudo/m_1.png`) y todas sus escenas se piden con ese dibujo de referencia (mismo
+  comedor y misma ropa). Las explicaciones del cuerpo como corte transparente (estómago-globo, intestino que manda un sobre
+  al cerebro) y una metáfora que vuelve como remate (el caracol cartero de los «20 minutos» llega cuando el plato ya está
+  vacío). La IA escribe onomatopeyas en inglés («burp», «BUTTER COOKIES»): repetir quitando las letras. Sonidos que no hay
+  en la biblioteca (eructo, aspiradora): `search_sound_effects` + `download_sound_effect` de Higgsfield, y medir dónde
+  empieza el sonido de verdad para adelantarlo (la aspiradora arranca a los 0,25 s).
