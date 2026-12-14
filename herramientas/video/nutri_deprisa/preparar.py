@@ -7,10 +7,11 @@ from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
 BASES = {n: n for n in ['br_levanta', 'br_deprisa', 'br_aire', 'br_globo', 'br_pedo', 'br_senal', 'br_caracol', 'br_despacio',
                          'br_rapido', 'br_compara', 'br_sofa', 'br_tenedor', 'br_crono', 'br_aspira']}
-BASES['br_eructo'] = 'br_eructo_b'      # el primer eructo traía «burp» escrito: la base es la versión sin letras
+BASES['br_eructo_a'] = 'br_eructo_a'   # antes de eructar (sin nube) es la base; el eructo (versión sin «burp») es la variante
 VARIANTES = {k + '_b': k for k in ['br_levanta', 'br_deprisa', 'br_aire', 'br_globo', 'br_pedo', 'br_senal', 'br_caracol',
                                      'br_despacio', 'br_rapido', 'br_compara', 'br_tenedor', 'br_crono', 'br_aspira']}
-VARIANTES['br_eructo_a'] = 'br_eructo'
+VARIANTES['br_eructo'] = 'br_eructo_a'
+CRUDO = {'br_eructo': 'br_eructo_b'}
 ANA = {'es_ana_freno': 'es_ana', 'es_ana_tenedor': 'es_ana', 'es_ana_estudios': 'es_ana'}
 HASTA_Y = {}
 DENTRO = {}
@@ -20,7 +21,7 @@ BOCAS = {}
 
 
 def carga(n, tam=None):
-    im = Image.open(f'crudo/{n}.png').convert('RGB')
+    im = Image.open(f'crudo/{globals().get("CRUDO", {}).get(n, n)}.png').convert('RGB')
     return im.resize(tam) if tam else im
 
 

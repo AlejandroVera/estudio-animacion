@@ -35,3 +35,6 @@ br_tenedor_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0Pur
 br_crono_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_122425_d008bde9-d09b-4d25-9f57-633d1f6de498.png
 br_aspira_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_122422_c8b9a7d5-d996-4669-b573-5a7fc6a422ca.png
 br_senal_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_122717_1767e9c8-bd51-4037-88a3-35451336f1a2.png
+br_eructo_a https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_132356_8672c087-c720-468f-b8b8-5a904a421228.png
+br_aspira https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_132403_b029adf4-2a8c-4ff0-946d-44608a20d98c.png
+br_aspira_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_132458_4b7c1d71-5f62-4ca1-9e08-ffd4e86f9464.png

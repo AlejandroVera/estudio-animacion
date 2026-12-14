@@ -367,3 +367,6 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   vacío). La IA escribe onomatopeyas en inglés («burp», «BUTTER COOKIES»): repetir quitando las letras. Sonidos que no hay
   en la biblioteca (eructo, aspiradora): `search_sound_effects` + `download_sound_effect` de Higgsfield, y medir dónde
   empieza el sonido de verdad para adelantarlo (la aspiradora arranca a los 0,25 s).
+  Revisión: los rótulos de una palabra al final de un plano corto se veían enteros < 0,9 s: `vel` 0,015 y 0,08 s antes en
+  todos (en `R`), y si la idea sigue en el plano siguiente se repite allí con `t1` (AIRE, EL FRENO). Al pedir «quita X» la IA
+  a veces deja X tenue y la mezcla por diferencias no lo quita: usar ese dibujo limpio como BASE y el otro como variante.

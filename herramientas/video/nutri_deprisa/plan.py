@@ -38,7 +38,7 @@ def alt(imgs, cada, desde=0, hasta=999):
 
 
 def R(t0, txt, y, col='negro', tam=120, t1=None, x=540):
-    d = {'t0': t0, 'texto': txt, 'x': x, 'y': y, 'color': col, 'tam': tam, 'centro': True, 'fijo': True, 'caja': True}
+    d = {'t0': t0 - 0.08, 'vel': 0.015, 'texto': txt, 'x': x, 'y': y, 'color': col, 'tam': tam, 'centro': True, 'fijo': True, 'caja': True}
     if t1:
         d['t1'] = t1
     return d
@@ -61,7 +61,8 @@ P = [
     # «con cada bocado te tragas también aire.»
     esc('br_aire', H('con'), zoom=1.0, cy=0.5, cambios=[ch(H('aire') - 0.05, 'br_aire_b')], rotulos=[R(H('aire'), 'AIRE', 1650, 'azul', 170)]),
     # «Ese aire se queda en el estómago y lo hincha como un globo.»
-    esc('br_globo', H('ese'), zoom=1.12, cy=0.5, cambios=[ch(H('hincha'), 'br_globo_b')]),
+    esc('br_globo', H('ese'), zoom=1.12, cy=0.5, cambios=[ch(H('hincha'), 'br_globo_b')],
+        rotulos=[R(H('ese') + 0.08, 'AIRE', 1650, 'azul', 170, H('queda'))]),
     # «Una parte la sueltas en un eructo,»
     esc('br_eructo_a', H('una'), zoom=1.25, cy=0.38, cambios=[ch(H('eructo'), 'br_eructo')]),
     # «y el resto sigue bajando hasta salir por donde ya sabes.»
@@ -73,7 +74,7 @@ P = [
         cambios=[ch(H('freno'), 'es_ana_freno')], rotulos=[R(H('freno'), 'EL FRENO', 1660, 'rojo', 150)]),
     # «Cuando la comida llega al intestino, este manda una señal al cerebro para decirle que ya tienes suficiente.»
     esc('br_senal', F('cuando', T('freno')), zoom=1.15, cy=0.42, cambios=[ch(H('cerebro'), 'br_senal_b')],
-        rotulos=[R(H('suficiente'), 'SUFICIENTE', 1600, 'verde', 130)]),
+        rotulos=[R(F('cuando', T('freno')) + 0.08, 'EL FRENO', 1660, 'rojo', 150, H('llega')), R(H('suficiente'), 'SUFICIENTE', 1600, 'verde', 130)]),
     # «El problema es que esa señal tarda en llegar unos veinte minutos.»
     esc('br_caracol', H('el', 0) if False else F('el', T('suficiente')), zoom=1.1, cy=0.45,
         alterna=alt(['br_caracol', 'br_caracol_b'], 0.5), rotulos=[R(H('veinte'), '20 MINUTOS', 1650, 'rojo', 140)]),
