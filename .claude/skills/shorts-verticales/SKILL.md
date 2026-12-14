@@ -370,3 +370,8 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   Revisión: los rótulos de una palabra al final de un plano corto se veían enteros < 0,9 s: `vel` 0,015 y 0,08 s antes en
   todos (en `R`), y si la idea sigue en el plano siguiente se repite allí con `t1` (AIRE, EL FRENO). Al pedir «quita X» la IA
   a veces deja X tenue y la mezcla por diferencias no lo quita: usar ese dibujo limpio como BASE y el otro como variante.
+- PORTADA SIN CARTELES (2026-12-14, «Comer deprisa»: «no quiero carteles, el título integrado dentro de la imagen»): pedir a
+  Nano Banana que DIBUJE el título dentro de la escena (texto corto en español entre comillas, en dos líneas, «Exactly this
+  text, correct spelling, nothing else written»). Tres ideas a la vez: letras hechas del objeto del gag (espaguetis), rotulado
+  en la pared y letras gordas de dibujo animado metidas en la acción (que se traga la aspiradora). Las tres salieron bien
+  escritas; se eligió la de las letras en la acción, centrada, sin taparle la cara. `portada.py` solo recorta para centrar.
