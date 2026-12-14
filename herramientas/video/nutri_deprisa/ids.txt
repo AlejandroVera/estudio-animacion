@@ -40,3 +40,5 @@ br_aspira https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/
 br_aspira_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_132458_4b7c1d71-5f62-4ca1-9e08-ffd4e86f9464.png
 br_crono https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_134057_7b7a0cce-eba8-410d-8842-4057eccfa586.png
 br_crono_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_134314_bf4488fd-d453-488a-8e00-cb3b131ae34e.png
+portada_1 https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_135455_204f06d6-432b-41e7-8237-ea5beb46ab4b.png
+portada_2 https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261214_135451_4f1ecae5-8ac9-457b-b248-fc5fce2c0bd9.png
