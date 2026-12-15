@@ -375,3 +375,8 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   text, correct spelling, nothing else written»). Tres ideas a la vez: letras hechas del objeto del gag (espaguetis), rotulado
   en la pared y letras gordas de dibujo animado metidas en la acción (que se traga la aspiradora). Las tres salieron bien
   escritas; se eligió la de las letras en la acción, centrada, sin taparle la cara. `portada.py` solo recorta para centrar.
+- 2026-12-15 («Dejar el Ozempic», nutri): Nano Banana 2 de Higgsfield fallaba SIEMPRE que llevaba imagen de referencia
+  («Algo salió mal», también con imágenes recién subidas); sin referencia sí iba. Se hizo todo con `gpt_image_2_6` (2k, 9:16,
+  `image_references`): mismo trazo que las escenas de la nutri y sus EDICIONES conservan el encuadre al píxel (cambia solo
+  lo pedido, 5-25 %), así que `preparar.py` y las capas de boca funcionan igual. Si Nano Banana vuelve a fallar con
+  referencias, usar ese modelo en lugar de esperar. Coste: 41 imágenes para 70 s.
