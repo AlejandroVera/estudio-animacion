@@ -57,9 +57,9 @@ P = [
     # «Con la inyección comían con la mitad de ganas.»
     esc('br_mesa', H('con'), zoom=1.15, cy=0.42, cambios=[ch(H('mitad'), 'br_mesa_b')]),
     # «Un año pasando por delante de la panadería»
-    esc('br_panaderia', H('un'), zoom=1.05, cy=0.5, alterna=alt(['br_panaderia', 'br_panaderia_b'], 0.35), rotulos=[R(H('año'), '1 AÑO', 300, 'negro', 140)]),
+    esc('br_panaderia', H('un'), zoom=1.05, cy=0.5, rotulos=[R(H('año'), '1 AÑO', 300, 'negro', 140)]),
     # «como quien pasa por delante de una notaría.»
-    esc('br_notaria', H('como'), zoom=1.05, cy=0.5, alterna=alt(['br_notaria', 'br_notaria_b'], 0.35)),
+    esc('br_notaria', H('como'), zoom=1.05, cy=0.5),
     # «Y a las pocas semanas de dejarla,»
     esc('br_basura', F('y', T('notaría')), zoom=1.1, cy=0.5, cambios=[ch(H('dejarla'), 'br_basura_b')]),
     # «vuelve el hambre.»

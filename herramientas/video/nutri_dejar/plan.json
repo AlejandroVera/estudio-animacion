@@ -58,15 +58,6 @@
    "cy": 0.5,
    "bocas": {},
    "habla": false,
-   "alterna": {
-    "imgs": [
-     "img/br_panaderia.jpg",
-     "img/br_panaderia_b.jpg"
-    ],
-    "cada": 0.35,
-    "desde": 0,
-    "hasta": 999
-   },
    "rotulos": [
     {
      "t0": 6.072,
@@ -89,16 +80,7 @@
    "cx": 0.5,
    "cy": 0.5,
    "bocas": {},
-   "habla": false,
-   "alterna": {
-    "imgs": [
-     "img/br_notaria.jpg",
-     "img/br_notaria_b.jpg"
-    ],
-    "cada": 0.35,
-    "desde": 0,
-    "hasta": 999
-   }
+   "habla": false
   },
   {
    "t0": 9.475999999999999,
@@ -108,15 +90,6 @@
    "cy": 0.33,
    "bocas": {},
    "habla": false,
-   "alterna": {
-    "imgs": [
-     "img/br_notaria.jpg",
-     "img/br_notaria_b.jpg"
-    ],
-    "cada": 0.35,
-    "desde": 0,
-    "hasta": 999
-   },
    "cambios": [],
    "golpe": true
   },
