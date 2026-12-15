@@ -9,7 +9,10 @@ BASES = {n: n for n in ['br_sala', 'br_mesa', 'br_panaderia', 'br_notaria', 'br_
                          'br_bechamel', 'br_huevo', 'br_defiende', 'br_grafica', 'br_pulso', 'br_plan', 'br_canela', 'br_vinagre',
                          'br_batido', 'br_vuelve', 'br_suspende', 'br_final']}
 VARIANTES = {k: k[:-2] for k in ['br_sala_b', 'br_mesa_b', 'br_camion_b', 'br_bechamel_b', 'br_pulso_b', 'br_vinagre_b',
-                                  'br_batido_b', 'br_final_b']}
+                                  'br_batido_b', 'br_final_b', 'br_panaderia_b', 'br_notaria_b', 'br_basura_b', 'br_nevera_b',
+                                  'br_tres_b', 'br_huevo_b', 'br_defiende_b', 'br_grafica_b', 'br_plan_b', 'br_canela_b',
+                                  'br_vuelve_b', 'br_suspende_b']}
+VARIANTES.update({'br_bechamel_c': 'br_bechamel', 'br_bechamel_d': 'br_bechamel_b', 'br_batido_c': 'br_batido', 'br_sala_c': 'br_sala', 'br_vuelve_c': 'br_vuelve', 'br_final_c': 'br_final'})
 CRUDO = {}
 ANA = {}
 HASTA_Y = {}

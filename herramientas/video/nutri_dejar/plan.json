@@ -26,6 +26,10 @@
    "habla": false,
    "cambios": [
     {
+     "t": 1.758,
+     "fondo": "img/br_sala_c.jpg"
+    },
+    {
      "t": 2.733,
      "fondo": "img/br_sala_b.jpg"
     }
@@ -54,6 +58,15 @@
    "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_panaderia.jpg",
+     "img/br_panaderia_b.jpg"
+    ],
+    "cada": 0.35,
+    "desde": 0,
+    "hasta": 999
+   },
    "rotulos": [
     {
      "t0": 6.072,
@@ -76,7 +89,16 @@
    "cx": 0.5,
    "cy": 0.5,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_notaria.jpg",
+     "img/br_notaria_b.jpg"
+    ],
+    "cada": 0.35,
+    "desde": 0,
+    "hasta": 999
+   }
   },
   {
    "t0": 9.475999999999999,
@@ -86,6 +108,15 @@
    "cy": 0.33,
    "bocas": {},
    "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_notaria.jpg",
+     "img/br_notaria_b.jpg"
+    ],
+    "cada": 0.35,
+    "desde": 0,
+    "hasta": 999
+   },
    "cambios": [],
    "golpe": true
   },
@@ -96,7 +127,13 @@
    "cx": 0.5,
    "cy": 0.5,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "cambios": [
+    {
+     "t": 11.373999999999999,
+     "fondo": "img/br_basura_b.jpg"
+    }
+   ]
   },
   {
    "t0": 12.032,
@@ -106,6 +143,12 @@
    "cy": 0.45,
    "bocas": {},
    "habla": false,
+   "cambios": [
+    {
+     "t": 12.447999999999999,
+     "fondo": "img/br_nevera_b.jpg"
+    }
+   ],
    "rotulos": [
     {
      "t0": 12.367999999999999,
@@ -223,6 +266,12 @@
    "cy": 0.42,
    "bocas": {},
    "habla": false,
+   "cambios": [
+    {
+     "t": 22.329,
+     "fondo": "img/br_tres_b.jpg"
+    }
+   ],
    "rotulos": [
     {
      "t0": 21.439000000000004,
@@ -261,7 +310,16 @@
    "cx": 0.5,
    "cy": 0.45,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_bechamel_b.jpg",
+     "img/br_bechamel_d.jpg"
+    ],
+    "cada": 0.4,
+    "desde": 0,
+    "hasta": 999
+   }
   },
   {
    "t0": 25.327,
@@ -270,7 +328,16 @@
    "cx": 0.5,
    "cy": 0.45,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_bechamel.jpg",
+     "img/br_bechamel_c.jpg"
+    ],
+    "cada": 0.25,
+    "desde": 0,
+    "hasta": 999
+   }
   },
   {
    "t0": 26.677,
@@ -279,7 +346,13 @@
    "cx": 0.5,
    "cy": 0.42,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "cambios": [
+    {
+     "t": 28.092000000000002,
+     "fondo": "img/br_huevo_b.jpg"
+    }
+   ]
   },
   {
    "t0": 27.709,
@@ -289,7 +362,12 @@
    "cy": 0.3,
    "bocas": {},
    "habla": false,
-   "cambios": [],
+   "cambios": [
+    {
+     "t": 28.092000000000002,
+     "fondo": "img/br_huevo_b.jpg"
+    }
+   ],
    "golpe": true
   },
   {
@@ -315,7 +393,13 @@
    "cx": 0.5,
    "cy": 0.48,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "cambios": [
+    {
+     "t": 30.641000000000002,
+     "fondo": "img/br_defiende_b.jpg"
+    }
+   ]
   },
   {
    "t0": 31.815,
@@ -329,9 +413,18 @@
     "ANA": {
      "img/br_grafica.jpg": [
       "img/br_grafica_w_boca.png"
+     ],
+     "img/br_grafica_b.jpg": [
+      "img/br_grafica_w_boca.png"
      ]
     }
    },
+   "cambios": [
+    {
+     "t": 33.599999999999994,
+     "fondo": "img/br_grafica_b.jpg"
+    }
+   ],
    "rotulos": [
     {
      "t0": 34.006,
@@ -400,6 +493,12 @@
    "cy": 0.48,
    "bocas": {},
    "habla": false,
+   "cambios": [
+    {
+     "t": 42.306,
+     "fondo": "img/br_plan_b.jpg"
+    }
+   ],
    "rotulos": [
     {
      "t0": 42.226,
@@ -506,8 +605,20 @@
     "PACIENTE": {
      "img/br_canela.jpg": [
       "img/br_canela_w_boca.png"
+     ],
+     "img/br_canela_b.jpg": [
+      "img/br_canela_w_boca.png"
      ]
     }
+   },
+   "alterna": {
+    "imgs": [
+     "img/br_canela.jpg",
+     "img/br_canela_b.jpg"
+    ],
+    "cada": 0.45,
+    "desde": 0,
+    "hasta": 999
    }
   },
   {
@@ -535,6 +646,10 @@
    "habla": false,
    "cambios": [
     {
+     "t": 55.044999999999995,
+     "fondo": "img/br_batido_c.jpg"
+    },
+    {
      "t": 57.799,
      "fondo": "img/br_batido_b.jpg"
     }
@@ -548,6 +663,12 @@
    "cy": 0.45,
    "bocas": {},
    "habla": false,
+   "cambios": [
+    {
+     "t": 59.422999999999995,
+     "fondo": "img/br_vuelve_c.jpg"
+    }
+   ],
    "rotulos": [
     {
      "t0": 58.807,
@@ -570,7 +691,13 @@
    "cx": 0.5,
    "cy": 0.5,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "cambios": [
+    {
+     "t": 62.442,
+     "fondo": "img/br_suspende_b.jpg"
+    }
+   ]
   },
   {
    "t0": 63.311,
@@ -587,10 +714,17 @@
      ],
      "img/br_final_b.jpg": [
       "img/br_final_w_boca.png"
+     ],
+     "img/br_final_c.jpg": [
+      "img/br_final_w_boca.png"
      ]
     }
    },
    "cambios": [
+    {
+     "t": 64.569,
+     "fondo": "img/br_final_c.jpg"
+    },
     {
      "t": 66.881,
      "fondo": "img/br_final_b.jpg"
@@ -611,6 +745,9 @@
       "img/br_final_w_boca.png"
      ],
      "img/br_final_b.jpg": [
+      "img/br_final_w_boca.png"
+     ],
+     "img/br_final_c.jpg": [
       "img/br_final_w_boca.png"
      ]
     }

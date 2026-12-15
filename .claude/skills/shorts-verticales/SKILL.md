@@ -380,3 +380,9 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   `image_references`): mismo trazo que las escenas de la nutri y sus EDICIONES conservan el encuadre al píxel (cambia solo
   lo pedido, 5-25 %), así que `preparar.py` y las capas de boca funcionan igual. Si Nano Banana vuelve a fallar con
   referencias, usar ese modelo en lugar de esperar. Coste: 41 imágenes para 70 s.
+- 2026-12-15 («Dejar el Ozempic»: «falta animación en algunas partes»): en la v1 la mitad de los planos tenían un solo
+  dibujo (la panadería, la notaría, la cama, la bechamel, el huevo, la gráfica, el plan, la canela…). TODO plano necesita
+  al menos un segundo dibujo, aunque dure 1,5 s: andar = mismo dibujo con la otra pierna delante alternando cada 0,35 s;
+  remover = la cuchara al otro lado del cazo cada 0,25 s; agitar un bote; y si no, un cambio en la palabra fuerte (el
+  humo crece en «huevo», el bocadillo se llena en «croquetas», suspira en «suspendido», levanta la vista en «nada»).
+  Antes de entregar, listar los planos sin `cambios` ni `alterna` y hacerles su dibujo.

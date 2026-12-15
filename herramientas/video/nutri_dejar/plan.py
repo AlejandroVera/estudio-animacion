@@ -53,17 +53,17 @@ ANA_PIE = lambda *d: ana(*d, capa='es_ana')
 F = lambda pal, desde: Tt(pal, desde) - c
 P = [
     # «Cada vez tengo más pacientes que vienen a consulta para dejar el Ozempic.»
-    esc('br_sala', 0, zoom=1.08, cy=0.5, cambios=[ch(H('ozempic'), 'br_sala_b')]),
+    esc('br_sala', 0, zoom=1.08, cy=0.5, cambios=[ch(H('consulta'), 'br_sala_c'), ch(H('ozempic'), 'br_sala_b')]),
     # «Con la inyección comían con la mitad de ganas.»
     esc('br_mesa', H('con'), zoom=1.15, cy=0.42, cambios=[ch(H('mitad'), 'br_mesa_b')]),
     # «Un año pasando por delante de la panadería»
-    esc('br_panaderia', H('un'), zoom=1.05, cy=0.5, rotulos=[R(H('año'), '1 AÑO', 300, 'negro', 140)]),
+    esc('br_panaderia', H('un'), zoom=1.05, cy=0.5, alterna=alt(['br_panaderia', 'br_panaderia_b'], 0.35), rotulos=[R(H('año'), '1 AÑO', 300, 'negro', 140)]),
     # «como quien pasa por delante de una notaría.»
-    esc('br_notaria', H('como'), zoom=1.05, cy=0.5),
+    esc('br_notaria', H('como'), zoom=1.05, cy=0.5, alterna=alt(['br_notaria', 'br_notaria_b'], 0.35)),
     # «Y a las pocas semanas de dejarla,»
-    esc('br_basura', F('y', T('notaría')), zoom=1.1, cy=0.5),
+    esc('br_basura', F('y', T('notaría')), zoom=1.1, cy=0.5, cambios=[ch(H('dejarla'), 'br_basura_b')]),
     # «vuelve el hambre.»
-    esc('br_nevera', H('vuelve'), zoom=1.12, cy=0.45, rotulos=[R(H('hambre'), 'HAMBRE', 1700, 'rojo', 170)]),
+    esc('br_nevera', H('vuelve'), zoom=1.12, cy=0.45, cambios=[ch(H('hambre'), 'br_nevera_b')], rotulos=[R(H('hambre'), 'HAMBRE', 1700, 'rojo', 170)]),
     # «No más que antes. La de siempre.»
     esc('es_ana_dedo', H('no'), ANA_PIE('es_ana_dedo', 'es_ana_si'), zoom=1.3, cy=0.36, cambios=[ch(F('la', T('antes')), 'es_ana_si')],
         rotulos=[R(H('no') + 0.08, 'HAMBRE', 1700, 'rojo', 170, H('la', 3) if False else F('la', T('antes')))]),
@@ -71,21 +71,21 @@ P = [
     esc('br_camion', H('pero'), zoom=1.1, cy=0.45, cambios=[ch(H('suena'), 'br_camion_b')],
         rotulos=[R(H('seis'), '6:00', 1680, 'rojo', 190)]),
     # «Una paciente me contó que se despertó a las tres pensando en croquetas. No en comérselas.»
-    esc('br_tres', F('una', T('mañana')), zoom=1.08, cy=0.42, rotulos=[R(H('tres'), '3:00', 1680, 'rojo', 190)]),
+    esc('br_tres', F('una', T('mañana')), zoom=1.08, cy=0.42, cambios=[ch(H('croquetas'), 'br_tres_b')], rotulos=[R(H('tres'), '3:00', 1680, 'rojo', 190)]),
     # «No en comérselas.»
     esc('es_ana_senala', F('no', T('croquetas')), ANA_PIE('es_ana_senala'), zoom=1.25, cy=0.38),
     # «En hacerlas.»
-    esc('br_bechamel_b', H('en', 2) if False else F('en', T('comérselas')), zoom=1.1, cy=0.45),
+    esc('br_bechamel_b', H('en', 2) if False else F('en', T('comérselas')), zoom=1.1, cy=0.45, alterna=alt(['br_bechamel_b', 'br_bechamel_d'], 0.4)),
     # «Con bechamel casera.»
-    esc('br_bechamel', F('con', T('hacerlas')), zoom=1.1, cy=0.45),
+    esc('br_bechamel', F('con', T('hacerlas')), zoom=1.1, cy=0.45, alterna=alt(['br_bechamel', 'br_bechamel_c'], 0.25)),
     # «Ella, que no sabe ni hervir un huevo.»
-    esc('br_huevo', H('ella'), zoom=1.1, cy=0.42),
+    esc('br_huevo', H('ella'), zoom=1.1, cy=0.42, cambios=[ch(H('huevo'), 'br_huevo_b')]),
     # «Y lo que nadie te cuenta es que»
     esc('es_ana_frente', F('y', T('huevo')), ANA_PIE('es_ana_frente'), zoom=1.3, cy=0.36),
     # «el cuerpo defiende su peso.»
-    esc('br_defiende', F('el', T('cuenta')), zoom=1.08, cy=0.48),
+    esc('br_defiende', F('el', T('cuenta')), zoom=1.08, cy=0.48, cambios=[ch(H('defiende'), 'br_defiende_b')]),
     # «Los ensayos dicen que en un año vuelven dos tercios de lo perdido.»
-    esc('br_grafica', H('los'), {'ANA': {'br_grafica': 'br_grafica_w'}}, zoom=1.1, cy=0.5,
+    esc('br_grafica', H('los'), {'ANA': {'br_grafica': 'br_grafica_w', 'br_grafica_b': 'br_grafica_w'}}, zoom=1.1, cy=0.5, cambios=[ch(H('vuelven'), 'br_grafica_b')],
         rotulos=[R(H('dos'), '2/3 VUELVEN', 1700, 'rojo', 150)]),
     # «No es falta de voluntad.»
     esc('es_ana_ceja', F('no', T('perdido')), ANA_PIE('es_ana_ceja'), zoom=1.3, cy=0.36),
@@ -93,7 +93,7 @@ P = [
     esc('br_pulso', F('es', T('voluntad')), zoom=1.1, cy=0.45, cambios=[ch(H('fuerza'), 'br_pulso_b')],
         rotulos=[R(H('fisiología'), 'FiSiOLOGÍA', 300, 'verde', 140)]),
     # «Así que me piden un plan. Que funcione como el Ozempic, pero sin pincharse.»
-    esc('br_plan', H('así'), zoom=1.05, cy=0.48,
+    esc('br_plan', H('así'), zoom=1.05, cy=0.48, cambios=[ch(H('ozempic', 1), 'br_plan_b')],
         rotulos=[R(H('ozempic', 1), 'COMO OZEMPiC', 1560, 'azul', 120), R(F('sin', T('ozempic', 1)), 'SiN PiNCHAZOS', 1720, 'rojo', 120)]),
     # «Y sin hambre. Y que se note en dos semanas.»
     esc('es_ana_piensa', F('y', T('pincharse')), ANA_PIE('es_ana_piensa', 'es_ana_ceja'), zoom=1.2, cy=0.4,
@@ -102,18 +102,18 @@ P = [
     # «Al día siguiente me escribe una.»
     esc('es_ana', H('al'), ANA_PIE('es_ana'), zoom=1.3, cy=0.36),
     # «Ana, he visto en TikTok que la canela es el Ozempic natural.»
-    esc('br_canela', H('ana'), {'PACIENTE': {'br_canela': 'br_canela_w'}}, zoom=1.05, cy=0.45),
+    esc('br_canela', H('ana'), {'PACIENTE': {'br_canela': 'br_canela_w', 'br_canela_b': 'br_canela_w'}}, zoom=1.05, cy=0.45, alterna=alt(['br_canela', 'br_canela_b'], 0.45)),
     # «Otra, que el vinagre de manzana antes de comer.»
     esc('br_vinagre', H('otra'), zoom=1.05, cy=0.45, cambios=[ch(H('comer'), 'br_vinagre_b')]),
     # «Y uno me trae un batido de una influencer que se llama el Ozempic de los pobres.»
-    esc('br_batido', F('y', T('comer')), zoom=1.3, cy=0.55, cambios=[ch(H('pobres'), 'br_batido_b')]),
+    esc('br_batido', F('y', T('comer')), zoom=1.3, cy=0.55, cambios=[ch(H('batido'), 'br_batido_c'), ch(H('pobres'), 'br_batido_b')]),
     # «A los tres meses vuelve la de las croquetas.»
-    esc('br_vuelve', F('a', T('pobres')), zoom=1.55, cx=0.32, cy=0.45, rotulos=[R(F('tres', T('pobres')), '3 MESES DESPUÉS', 300, 'negro', 100)]),
+    esc('br_vuelve', F('a', T('pobres')), zoom=1.55, cx=0.32, cy=0.45, cambios=[ch(F('vuelve', T('meses')), 'br_vuelve_c')], rotulos=[R(F('tres', T('pobres')), '3 MESES DESPUÉS', 300, 'negro', 100)]),
     # «Con unos kilos y cara de haber suspendido.»
-    esc('br_suspende', F('con', T('croquetas', 1)), zoom=1.0, cy=0.5),
+    esc('br_suspende', F('con', T('croquetas', 1)), zoom=1.0, cy=0.5, cambios=[ch(H('suspendido'), 'br_suspende_b')]),
     # «Y le digo que no ha suspendido nada, que su cuerpo ha hecho exactamente lo que se esperaba.»
-    esc('br_final', F('y', T('suspendido')), {'ANA': {'br_final': 'br_final_w', 'br_final_b': 'br_final_w'}}, zoom=1.12, cy=0.45,
-        cambios=[ch(H('esperaba'), 'br_final_b')]),
+    esc('br_final', F('y', T('suspendido')), {'ANA': {'br_final': 'br_final_w', 'br_final_b': 'br_final_w', 'br_final_c': 'br_final_w'}}, zoom=1.12, cy=0.45,
+        cambios=[ch(H('nada'), 'br_final_c'), ch(H('esperaba'), 'br_final_b')]),
 ]
 GOLPES = [(H('notaría'), 1.5, 0.45, 0.33), (H('seis'), 1.6, 0.5, 0.33), (H('hervir'), 1.5, 0.5, 0.3),
           (H('esperaba') + 0.7, 1.35, 0.32, 0.38)]
