@@ -386,3 +386,10 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   remover = la cuchara al otro lado del cazo cada 0,25 s; agitar un bote; y si no, un cambio en la palabra fuerte (el
   humo crece en «huevo», el bocadillo se llena en «croquetas», suspira en «suspendido», levanta la vista en «nada»).
   Antes de entregar, listar los planos sin `cambios` ni `alterna` y hacerles su dibujo.
+- 2026-12-15 («Compartir piso», chico rosa, 82 s, 60 imágenes con gpt_image_2_6): con la voz rápida del narrador casi todos los
+  rótulos caen al final de la frase y no se leen antes del corte. `rosa_piso/plan.py` lo resuelve solo: alarga el `t1` de cada
+  rótulo hasta que se vea entero ≥ 0,95 s y, si el corte llega antes, lo ARRASTRA al plano siguiente ya escrito (mismo `t0`,
+  `arrastre: True`, sin «pop»); si ese plano estrena rótulo enseguida, la copia va arriba (y 330) para no pisarse («780 €» con
+  «SIN INTERESES»). Higgsfield: `generate_image_batch` y `jobs_wait` admiten como mucho 12 trabajos por llamada. Una cabeza en
+  penumbra o a contraluz no pasa el filtro «magenta» de `preparar.py`: darle la caja de la boca a mano en `BOCAS`. Las citas
+  de varios compañeros en un mismo plano: una edición de boca por persona (`_wk1/2/3`) y `hablan` con cada uno.

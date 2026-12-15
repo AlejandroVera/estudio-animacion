@@ -1,0 +1,1454 @@
+{
+ "alineacion": "voz/pi.json",
+ "audio": "voz/pi.mp3",
+ "vel_letra": 0.025,
+ "sin_recolor": [
+  "es_",
+  "br_"
+ ],
+ "subtitulos": {
+  "y": 230,
+  "tam": 80,
+  "max": 4,
+  "contorno": 14,
+  "mayusculas": true,
+  "cola": 0.2,
+  "colores": {
+   "MADRE": [
+    255,
+    226,
+    40
+   ],
+   "COMPI1": [
+    120,
+    200,
+    255
+   ],
+   "COMPI2": [
+    140,
+    230,
+    140
+   ],
+   "COMPI3": [
+    255,
+    170,
+    90
+   ]
+  }
+ },
+ "duracion": 82.45,
+ "planos": [
+  {
+   "t0": 0,
+   "fondo": "img/es_pasillo.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_pasillo.jpg": [
+      "img/es_pasillo_boca.png"
+     ],
+     "img/es_pasillo_b.jpg": [
+      "img/es_pasillo_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 3.377,
+     "fondo": "img/es_pasillo_b.jpg"
+    },
+    {
+     "t": 4.562,
+     "fondo": "img/es_pasillo.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 0.288,
+     "texto": "31 AÑOS",
+     "x": 540,
+     "y": 1650,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 2.0989999999999998
+    },
+    {
+     "t0": 2.0989999999999998,
+     "texto": "4 DESCONOCIDOS",
+     "x": 540,
+     "y": 1650,
+     "color": "rojo",
+     "tam": 100,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 3.649
+    }
+   ]
+  },
+  {
+   "t0": 3.9579999999999997,
+   "fondo": "img/es_pasillo_b.jpg",
+   "zoom": 1.35,
+   "cx": 0.5,
+   "cy": 0.42,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_pasillo.jpg": [
+      "img/es_pasillo_boca.png"
+     ],
+     "img/es_pasillo_b.jpg": [
+      "img/es_pasillo_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 4.562,
+     "fondo": "img/es_pasillo.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 0.288,
+     "texto": "31 AÑOS",
+     "x": 540,
+     "y": 1650,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 2.0989999999999998
+    },
+    {
+     "t0": 2.0989999999999998,
+     "texto": "4 DESCONOCIDOS",
+     "x": 540,
+     "y": 1650,
+     "color": "rojo",
+     "tam": 100,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 3.649
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 5.131,
+   "fondo": "img/es_cena.jpg",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_cena.jpg": [
+      "img/es_cena_boca.png"
+     ],
+     "img/es_cena_b.jpg": [
+      "img/es_cena_boca.png"
+     ]
+    }
+   },
+   "alterna": {
+    "imgs": [
+     "img/es_cena.jpg",
+     "img/es_cena_b.jpg"
+    ],
+    "cada": 0.45,
+    "desde": 0,
+    "hasta": 999
+   }
+  },
+  {
+   "t0": 7.848,
+   "fondo": "img/br_anuncio.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.48,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_anuncio.jpg": [
+      "img/br_anuncio_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 9.706,
+     "fondo": "img/br_anuncio_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 9.706,
+     "texto": "EXTERIOR",
+     "x": 540,
+     "y": 1450,
+     "color": "verde",
+     "tam": 105,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 10.379,
+     "texto": "LUMINOSA",
+     "x": 540,
+     "y": 1580,
+     "color": "verde",
+     "tam": 105,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 11.586,
+     "texto": "TRANQUILO",
+     "x": 540,
+     "y": 1710,
+     "color": "verde",
+     "tam": 105,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 12.295,
+   "fondo": "img/br_patio.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_patio.jpg": [
+      "img/br_patio_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 13.897,
+     "fondo": "img/br_patio_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 13.897,
+     "texto": "EXTERIOR = PATIO",
+     "x": 540,
+     "y": 1680,
+     "color": "rojo",
+     "tam": 95,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 11.586,
+     "texto": "TRANQUILO",
+     "x": 540,
+     "y": 1710,
+     "color": "verde",
+     "tam": 105,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 13.261,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 14.455,
+   "fondo": "img/br_vecino.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.48,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_vecino.jpg": [
+      "img/br_vecino_boca.png"
+     ],
+     "img/br_vecino_b.jpg": [
+      "img/br_vecino_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 17.068,
+     "fondo": "img/br_vecino_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 13.897,
+     "texto": "EXTERIOR = PATIO",
+     "x": 540,
+     "y": 1680,
+     "color": "rojo",
+     "tam": 95,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 15.747,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 18.083,
+   "fondo": "img/br_dormidos.jpg",
+   "zoom": 1.03,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_dormidos.jpg": [
+      "img/br_dormidos_boca.png"
+     ],
+     "img/br_dormidos_b.jpg": [
+      "img/br_dormidos_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 21.155,
+     "fondo": "img/br_dormidos_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 20.192,
+     "texto": "22 AÑOS",
+     "x": 540,
+     "y": 1560,
+     "color": "negro",
+     "tam": 115,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 21.567
+    },
+    {
+     "t0": 21.84,
+     "texto": "13:00",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 22.317,
+   "fondo": "img/es_entrevista_b.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ]
+    },
+    "COMPI1": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ]
+    },
+    "COMPI2": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ]
+    },
+    "COMPI3": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 26.405,
+     "fondo": "img/es_entrevista_c.jpg"
+    },
+    {
+     "t": 27.35,
+     "fondo": "img/es_entrevista_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 23.779,
+     "texto": "ENTREVISTA",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 25.229
+    },
+    {
+     "t0": 21.84,
+     "texto": "13:00",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 23.415,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 30.144000000000002,
+   "fondo": "img/es_entrevista_b.jpg",
+   "zoom": 1.7,
+   "cx": 0.17,
+   "cy": 0.46,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ]
+    },
+    "COMPI1": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ]
+    },
+    "COMPI2": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ]
+    },
+    "COMPI3": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "rotulos": [
+    {
+     "t0": 23.779,
+     "texto": "ENTREVISTA",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 25.229
+    },
+    {
+     "t0": 21.84,
+     "texto": "13:00",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 23.415,
+     "arrastre": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 30.771,
+   "fondo": "img/es_entrevista_b.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ]
+    },
+    "COMPI1": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ]
+    },
+    "COMPI2": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ]
+    },
+    "COMPI3": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "rotulos": [
+    {
+     "t0": 23.779,
+     "texto": "ENTREVISTA",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 25.229
+    },
+    {
+     "t0": 21.84,
+     "texto": "13:00",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 23.415,
+     "arrastre": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 33.055,
+   "fondo": "img/es_entrevista_b.jpg",
+   "zoom": 1.7,
+   "cx": 0.17,
+   "cy": 0.46,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ]
+    },
+    "COMPI1": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ]
+    },
+    "COMPI2": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ]
+    },
+    "COMPI3": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "rotulos": [
+    {
+     "t0": 23.779,
+     "texto": "ENTREVISTA",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 25.229
+    },
+    {
+     "t0": 21.84,
+     "texto": "13:00",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 23.415,
+     "arrastre": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 33.717,
+   "fondo": "img/es_entrevista_b.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ]
+    },
+    "COMPI1": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ]
+    },
+    "COMPI2": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ]
+    },
+    "COMPI3": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "rotulos": [
+    {
+     "t0": 23.779,
+     "texto": "ENTREVISTA",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 25.229
+    },
+    {
+     "t0": 21.84,
+     "texto": "13:00",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 23.415,
+     "arrastre": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 34.147,
+   "fondo": "img/es_entrevista_b.jpg",
+   "zoom": 1.6,
+   "cx": 0.84,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_boca.png"
+     ]
+    },
+    "COMPI1": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w1_boca.png"
+     ]
+    },
+    "COMPI2": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w2_boca.png"
+     ]
+    },
+    "COMPI3": {
+     "img/es_entrevista_b.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ],
+     "img/es_entrevista_c.jpg": [
+      "img/es_entrevista_b_w3_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "rotulos": [
+    {
+     "t0": 23.779,
+     "texto": "ENTREVISTA",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 25.229
+    },
+    {
+     "t0": 21.84,
+     "texto": "13:00",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 23.415,
+     "arrastre": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 35.159,
+   "fondo": "img/br_banco.jpg",
+   "zoom": 1.03,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_banco.jpg": [
+      "img/br_banco_boca.png"
+     ],
+     "img/br_banco_b.jpg": [
+      "img/br_banco_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 37.248999999999995,
+     "fondo": "img/br_banco_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 36.019,
+     "texto": "PAGO A TIEMPO",
+     "x": 540,
+     "y": 1560,
+     "color": "verde",
+     "tam": 105,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 37.544000000000004
+    },
+    {
+     "t0": 37.946,
+     "texto": "SiN INTERESES",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 105,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 38.945,
+   "fondo": "img/br_cuarto.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_cuarto.jpg": [
+      "img/br_cuarto_boca.png"
+     ],
+     "img/br_cuarto_b.jpg": [
+      "img/br_cuarto_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 40.373,
+     "fondo": "img/br_cuarto_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 38.945,
+     "texto": "780 €",
+     "x": 540,
+     "y": 1550,
+     "color": "rojo",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 40.175999999999995,
+     "texto": "11 m²",
+     "x": 540,
+     "y": 1720,
+     "color": "negro",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 37.946,
+     "texto": "SiN INTERESES",
+     "x": 540,
+     "y": 330,
+     "color": "rojo",
+     "tam": 105,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 39.721000000000004,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 41.324999999999996,
+   "fondo": "img/br_armario.jpg",
+   "zoom": 1.03,
+   "cx": 0.5,
+   "cy": 0.48,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_armario.jpg": [
+      "img/br_armario_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 42.72,
+     "fondo": "img/br_armario_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 43.184,
+     "texto": "+1 m²",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 40.175999999999995,
+     "texto": "11 m²",
+     "x": 540,
+     "y": 1720,
+     "color": "negro",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 41.751,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 43.684,
+   "fondo": "img/es_nevera.jpg",
+   "zoom": 1.03,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_nevera.jpg": [
+      "img/es_nevera_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 47.086,
+     "fondo": "img/es_nevera_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 46.088,
+     "texto": "LA DE ABAJO",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 115,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 47.796
+    },
+    {
+     "t0": 43.184,
+     "texto": "+1 m²",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 44.759,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 47.796,
+   "fondo": "img/es_nevera_b.jpg",
+   "zoom": 1.5,
+   "cx": 0.65,
+   "cy": 0.62,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_nevera.jpg": [
+      "img/es_nevera_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "rotulos": [
+    {
+     "t0": 46.088,
+     "texto": "LA DE ABAJO",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 115,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 47.796
+    },
+    {
+     "t0": 43.184,
+     "texto": "+1 m²",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 44.759,
+     "arrastre": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 48.794999999999995,
+   "fondo": "img/br_yogur.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_yogur.jpg": [
+      "img/br_yogur_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 51.175999999999995,
+     "fondo": "img/br_yogur_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 52.522999999999996,
+   "fondo": "img/br_vacia.jpg",
+   "zoom": 1.03,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 54.184,
+     "fondo": "img/br_vacia_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 54.8,
+   "fondo": "img/br_vacia_b.jpg",
+   "zoom": 1.35,
+   "cx": 0.6,
+   "cy": 0.3,
+   "bocas": {},
+   "habla": false,
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 55.787,
+   "fondo": "img/br_grupo.jpg",
+   "zoom": 1.03,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_grupo.jpg": [
+      "img/br_grupo_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 58.341,
+     "fondo": "img/br_grupo_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 57.028999999999996,
+     "texto": "CASA MANDANGA",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 59.12,
+   "fondo": "img/br_excel.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "sin_subtitulos": false,
+   "rotulos": [
+    {
+     "t0": 60.931999999999995,
+     "texto": "6 COLORES",
+     "x": 540,
+     "y": 1440,
+     "color": "negro",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 61.71,
+     "texto": "4 PERSONAS",
+     "x": 540,
+     "y": 1580,
+     "color": "negro",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 62.72,
+     "texto": "1 BAÑO",
+     "x": 540,
+     "y": 1720,
+     "color": "rojo",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 63.312999999999995,
+   "fondo": "img/br_bano.jpg",
+   "zoom": 1.03,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/br_bano.jpg": [
+      "img/br_bano_boca.png"
+     ],
+     "img/br_bano_b.jpg": [
+      "img/br_bano_boca.png"
+     ]
+    }
+   },
+   "alterna": {
+    "imgs": [
+     "img/br_bano.jpg",
+     "img/br_bano_b.jpg"
+    ],
+    "cada": 0.3,
+    "desde": 0,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 64.172,
+     "texto": "LUNES",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 62.72,
+     "texto": "1 BAÑO",
+     "x": 540,
+     "y": 1720,
+     "color": "rojo",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 64.172,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 64.753,
+   "fondo": "img/br_novia.jpg",
+   "zoom": 1.03,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 66.529,
+     "fondo": "img/br_novia_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 66.529,
+     "texto": "NO ViVE AQUÍ",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 68.029
+    },
+    {
+     "t0": 64.172,
+     "texto": "LUNES",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 65.747,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 69.804,
+   "fondo": "img/br_excel_b.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 69.804,
+     "texto": "NO PAGA",
+     "x": 540,
+     "y": 1500,
+     "color": "rojo",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 71.952,
+     "texto": "EN VERDE",
+     "x": 540,
+     "y": 1680,
+     "color": "verde",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 72.487,
+   "fondo": "img/br_planta.jpg",
+   "zoom": 1.03,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 72.858,
+     "fondo": "img/br_planta_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 73.54,
+     "texto": "DE PLÁSTICO",
+     "x": 540,
+     "y": 1720,
+     "color": "rojo",
+     "tam": 115,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 71.952,
+     "texto": "EN VERDE",
+     "x": 540,
+     "y": 1680,
+     "color": "verde",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 73.54,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 74.229,
+   "fondo": "img/es_llamada.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_llamada.jpg": [
+      "img/es_llamada_boca.png"
+     ]
+    }
+   },
+   "rotulos": [
+    {
+     "t0": 73.54,
+     "texto": "DE PLÁSTICO",
+     "x": 540,
+     "y": 1720,
+     "color": "rojo",
+     "tam": 115,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 75.26500000000001,
+     "arrastre": true
+    }
+   ]
+  },
+  {
+   "t0": 75.761,
+   "fondo": "img/es_madre.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "MADRE": {
+     "img/es_madre.jpg": [
+      "img/es_madre_w_boca.png"
+     ],
+     "img/es_madre_b.jpg": [
+      "img/es_madre_w_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 76.771,
+     "fondo": "img/es_madre_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 78.456,
+   "fondo": "img/es_llamada_b.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_llamada_b.jpg": [
+      "img/es_llamada_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 79.408,
+   "fondo": "img/es_llamada_b.jpg",
+   "zoom": 1.55,
+   "cx": 0.53,
+   "cy": 0.4,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ROSA": {
+     "img/es_llamada_b.jpg": [
+      "img/es_llamada_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "golpe": true
+  }
+ ]
+}
