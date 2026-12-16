@@ -418,3 +418,8 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
 - «Come mal» (nutri_delgado, 2026-12-16): un golpe de zoom que cae < 0,8 s después de un corte (la pierna en «mueve la
   pierna») se cambia por empezar ese plano YA acercado. `plan.py` repite solo en el plano siguiente los rótulos que no
   llegan a verse 0,9 s enteros antes del corte (bloque «rótulos que no llegan a leerse»): copiarlo en los próximos.
+- «Come mal» v2 («le has hecho demasiado delgado»): «paciente delgado que quiere subir de peso» NO es un chico esquelético.
+  Pedir «an ordinary slim young man of healthy weight, just on the thin side… not skinny, not lanky, not bony». Para
+  arreglarlo sin perder las escenas: rehacer el maestro editándolo (solo el cuerpo), editar cada escena con ella + el
+  maestro nuevo como 2.ª referencia («change ONLY his BODY BUILD to match the second image») y rehacer después sus
+  gestos y bocas desde las escenas nuevas (los prompts anteriores se recuperan del registro de la sesión).
