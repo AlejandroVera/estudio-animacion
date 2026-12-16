@@ -415,3 +415,6 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   ampliados en CADA dibujo: la IA a veces pinta dos pupilas por ojo (se borra la sobrante por código, `PARCHES`).
   4) Si Alejandro dice que falta un trozo de locución, comparar con lo que QUIERE decir, no solo con el guion escrito
   («en tres» → «en tres meses»): `voz.py rehacer` de esa frase y volver a pasar `voces_citas.py`.
+- «Come mal» (nutri_delgado, 2026-12-16): un golpe de zoom que cae < 0,8 s después de un corte (la pierna en «mueve la
+  pierna») se cambia por empezar ese plano YA acercado. `plan.py` repite solo en el plano siguiente los rótulos que no
+  llegan a verse 0,9 s enteros antes del corte (bloque «rótulos que no llegan a leerse»): copiarlo en los próximos.
