@@ -429,3 +429,11 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   Pedirlo así en el maestro («EXACTLY the same simple cartoon style as the nutritionist…»), elegir el que no le pone gafas,
   y editar cada escena con el maestro de 2.ª referencia. Y por plano del paciente: 2-3 gestos en sus palabras (rascarse
   la nuca, encogerse en la báscula, jurar, morder con hilo de queso, silbar mirando al techo, leer la libreta…), no solo uno.
+- 2026-12-16 («Come mal» v4: «los efectos de sonido me resultan repetitivos, mete otras cosas y quita los que se repiten»):
+  el whoosh automático en CADA corte y el pop en CADA rótulo (76 efectos, 61 iguales) cansan. Ahora: aire solo en los
+  golpes de zoom, pop solo en 2-3 cifras grandes (una vez por texto) y un sonido LITERAL distinto por acción que se ve
+  (mordisco, alarma, bostezo, crujido de patatas, muelle de la pierna, pasos, platos, mancuerna, rasgón, aplauso, pitido
+  de báscula), sacados de Epidemic con Higgsfield `search_sound_effects` + `download_sound_effect` y recortados con
+  ffmpeg (`silenceremove` + `atrim` + fundido). ~30 efectos por minuto, casi ninguno repetido. Ritmo: pausas de la voz
+  0,14 s tras punto y 0,07 tras coma (antes 0,2/0,1). Mirar los brazos también en las figuras DE ESPALDAS (en el espejo le
+  faltaba uno) y que ningún rótulo tape cabezas, también las de un reflejo.

@@ -24,7 +24,7 @@
    "net": "NEAT"
   }
  },
- "duracion": 72.87,
+ "duracion": 70.63,
  "planos": [
   {
    "t0": 0,
@@ -64,13 +64,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 2.801,
+     "t": 2.741,
      "fondo": "img/br_bascula_c.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 2.721,
+     "t0": 2.661,
      "vel": 0.015,
      "texto": "60 KG",
      "x": 540,
@@ -84,7 +84,7 @@
    ]
   },
   {
-   "t0": 4.03,
+   "t0": 3.91,
    "fondo": "img/es_hombro.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -93,17 +93,17 @@
    "habla": false,
    "cambios": [
     {
-     "t": 4.785,
+     "t": 4.665,
      "fondo": "img/es_hombro_c.jpg"
     },
     {
-     "t": 5.706,
+     "t": 5.556,
      "fondo": "img/es_hombro_b.jpg"
     }
    ]
   },
   {
-   "t0": 6.881,
+   "t0": 6.671,
    "fondo": "img/es_ana_ceja.jpg",
    "zoom": 1.3,
    "cx": 0.5,
@@ -119,7 +119,7 @@
    }
   },
   {
-   "t0": 8.536999999999999,
+   "t0": 8.267,
    "fondo": "img/br_hamburguesas.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -132,12 +132,12 @@
      "img/br_hamburguesas_b.jpg"
     ],
     "cada": 0.4,
-    "desde": 9.588999999999999,
+    "desde": 9.279,
     "hasta": 999
    },
    "rotulos": [
     {
-     "t0": 8.644,
+     "t0": 8.373999999999999,
      "vel": 0.015,
      "texto": "ViERNES",
      "x": 540,
@@ -151,7 +151,7 @@
    ]
   },
   {
-   "t0": 11.091999999999999,
+   "t0": 10.722,
    "fondo": "img/br_pizza.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -164,18 +164,18 @@
      "img/br_pizza.jpg"
     ],
     "cada": 0.5,
-    "desde": 12.055,
-    "hasta": 14.26
+    "desde": 11.684999999999999,
+    "hasta": 13.773
    },
    "cambios": [
     {
-     "t": 14.26,
+     "t": 13.773,
      "fondo": "img/br_pizza_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 11.231,
+     "t0": 10.860999999999999,
      "vel": 0.015,
      "texto": "MARTES",
      "x": 540,
@@ -185,10 +185,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 13.142999999999999
+     "t1": 12.713
     },
     {
-     "t0": 13.062999999999999,
+     "t0": 12.633,
      "vel": 0.015,
      "texto": "ÉL SOLO",
      "x": 540,
@@ -202,17 +202,31 @@
    ]
   },
   {
-   "t0": 14.41,
-   "fondo": "img/br_pizza_b.jpg",
+   "t0": 13.573,
+   "fondo": "img/br_pizza.jpg",
    "zoom": 1.4,
    "cx": 0.45,
    "cy": 0.33,
    "bocas": {},
    "habla": false,
-   "cambios": [],
+   "alterna": {
+    "imgs": [
+     "img/br_pizza_c.jpg",
+     "img/br_pizza.jpg"
+    ],
+    "cada": 0.5,
+    "desde": 11.684999999999999,
+    "hasta": 13.773
+   },
+   "cambios": [
+    {
+     "t": 13.773,
+     "fondo": "img/br_pizza_b.jpg"
+    }
+   ],
    "rotulos": [
     {
-     "t0": 11.231,
+     "t0": 10.860999999999999,
      "vel": 0.015,
      "texto": "MARTES",
      "x": 540,
@@ -222,10 +236,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 13.142999999999999
+     "t1": 12.713
     },
     {
-     "t0": 13.062999999999999,
+     "t0": 12.633,
      "vel": 0.015,
      "texto": "ÉL SOLO",
      "x": 540,
@@ -240,7 +254,7 @@
    "golpe": true
   },
   {
-   "t0": 15.019,
+   "t0": 14.472,
    "fondo": "img/es_lado.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -259,13 +273,13 @@
    },
    "cambios": [
     {
-     "t": 15.94,
+     "t": 15.392999999999999,
      "fondo": "img/es_lado_b.jpg"
     }
    ]
   },
   {
-   "t0": 17.048000000000002,
+   "t0": 16.441000000000003,
    "fondo": "img/es_escucha_b.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -274,7 +288,7 @@
    "habla": false
   },
   {
-   "t0": 17.993000000000002,
+   "t0": 17.326,
    "fondo": "img/es_libreta.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -293,13 +307,13 @@
    },
    "cambios": [
     {
-     "t": 19.756,
+     "t": 19.089000000000002,
      "fondo": "img/es_libreta_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 19.676000000000002,
+     "t0": 19.009000000000004,
      "vel": 0.015,
      "texto": "7 DÍAS",
      "x": 540,
@@ -313,7 +327,7 @@
    ]
   },
   {
-   "t0": 20.764000000000003,
+   "t0": 20.039,
    "fondo": "img/br_hamburguesas.jpg",
    "zoom": 1.15,
    "cx": 0.5,
@@ -331,7 +345,7 @@
    },
    "rotulos": [
     {
-     "t0": 20.684000000000005,
+     "t0": 19.959000000000003,
      "vel": 0.015,
      "texto": "ViERNES",
      "x": 540,
@@ -343,7 +357,7 @@
      "caja": true
     },
     {
-     "t0": 20.764000000000003,
+     "t0": 20.039,
      "vel": 0.0005,
      "texto": "7 DÍAS",
      "x": 540,
@@ -353,13 +367,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 21.166,
+     "t1": 20.499000000000002,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 22.586000000000002,
+   "t0": 21.771,
    "fondo": "img/br_cama.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -368,13 +382,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 23.572000000000003,
+     "t": 22.757,
      "fondo": "img/br_cama_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 22.506000000000004,
+     "t0": 21.691000000000003,
      "vel": 0.015,
      "texto": "SÁBADO 15:00",
      "x": 540,
@@ -386,7 +400,7 @@
      "caja": true
     },
     {
-     "t0": 24.094000000000005,
+     "t0": 23.255000000000003,
      "vel": 0.015,
      "texto": "SiN DESAYUNO",
      "x": 540,
@@ -398,7 +412,7 @@
      "caja": true
     },
     {
-     "t0": 25.091000000000005,
+     "t0": 24.252000000000002,
      "vel": 0.015,
      "texto": "SiN COMiDA",
      "x": 540,
@@ -412,7 +426,7 @@
    ]
   },
   {
-   "t0": 26.171000000000003,
+   "t0": 25.272000000000002,
    "fondo": "img/br_sandwich.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -421,13 +435,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 27.500000000000004,
+     "t": 26.561000000000003,
      "fondo": "img/br_sandwich_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 26.091000000000005,
+     "t0": 25.192000000000004,
      "vel": 0.015,
      "texto": "DOMiNGO",
      "x": 540,
@@ -439,7 +453,7 @@
      "caja": true
     },
     {
-     "t0": 26.825000000000003,
+     "t0": 25.886000000000003,
      "vel": 0.015,
      "texto": "½ SÁNDWiCH",
      "x": 540,
@@ -451,7 +465,7 @@
      "caja": true
     },
     {
-     "t0": 26.171000000000003,
+     "t0": 25.272000000000002,
      "vel": 0.0005,
      "texto": "SiN COMiDA",
      "x": 540,
@@ -461,13 +475,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 26.641000000000002,
+     "t1": 25.802,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 28.003,
+   "t0": 27.004,
    "fondo": "img/br_patatas.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -485,7 +499,7 @@
    },
    "rotulos": [
     {
-     "t0": 27.923000000000002,
+     "t0": 26.924000000000003,
      "vel": 0.015,
      "texto": "LUNES",
      "x": 540,
@@ -497,7 +511,7 @@
      "caja": true
     },
     {
-     "t0": 28.003,
+     "t0": 27.004,
      "vel": 0.0005,
      "texto": "½ SÁNDWiCH",
      "x": 540,
@@ -507,13 +521,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 28.375,
+     "t1": 27.436,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 31.254,
+   "t0": 30.165000000000003,
    "fondo": "img/es_consulta.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -541,7 +555,7 @@
    }
   },
   {
-   "t0": 32.379,
+   "t0": 31.23,
    "fondo": "img/br_telefono.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -559,7 +573,7 @@
    }
   },
   {
-   "t0": 34.537,
+   "t0": 33.358,
    "fondo": "img/es_consulta.jpg",
    "zoom": 1.7,
    "cx": 0.27,
@@ -587,7 +601,7 @@
    }
   },
   {
-   "t0": 36.213,
+   "t0": 34.994,
    "fondo": "img/es_consulta.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -617,7 +631,7 @@
    "golpe": true
   },
   {
-   "t0": 38.341,
+   "t0": 37.032,
    "fondo": "img/br_andando.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -635,7 +649,7 @@
    },
    "rotulos": [
     {
-     "t0": 39.827,
+     "t0": 38.518,
      "vel": 0.015,
      "texto": "CiENTOS DE KCAL",
      "x": 540,
@@ -647,7 +661,7 @@
      "caja": true
     },
     {
-     "t0": 41.197,
+     "t0": 39.888,
      "vel": 0.015,
      "texto": "SiN GiMNASiO",
      "x": 540,
@@ -661,7 +675,7 @@
    ]
   },
   {
-   "t0": 42.736999999999995,
+   "t0": 41.367999999999995,
    "fondo": "img/es_ana_dedo.jpg",
    "zoom": 1.3,
    "cx": 0.5,
@@ -677,7 +691,7 @@
    },
    "rotulos": [
     {
-     "t0": 44.235,
+     "t0": 42.836,
      "vel": 0.015,
      "texto": "NEAT",
      "x": 540,
@@ -691,7 +705,7 @@
    ]
   },
   {
-   "t0": 44.952999999999996,
+   "t0": 43.494,
    "fondo": "img/es_escucha.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -710,13 +724,13 @@
    },
    "cambios": [
     {
-     "t": 45.614999999999995,
+     "t": 44.156,
      "fondo": "img/es_escucha_c.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 44.952999999999996,
+     "t0": 43.494,
      "vel": 0.0005,
      "texto": "NEAT",
      "x": 540,
@@ -726,13 +740,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 45.695,
+     "t1": 44.296,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 45.998,
+   "t0": 44.538999999999994,
    "fondo": "img/es_escucha_c.jpg",
    "zoom": 1.3,
    "cx": 0.45,
@@ -752,7 +766,7 @@
    "cambios": [],
    "rotulos": [
     {
-     "t0": 44.952999999999996,
+     "t0": 43.494,
      "vel": 0.0005,
      "texto": "NEAT",
      "x": 540,
@@ -762,14 +776,14 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 45.695,
+     "t1": 44.296,
      "sigue": true
     }
    ],
    "golpe": true
   },
   {
-   "t0": 47.162,
+   "t0": 45.643,
    "fondo": "img/es_ana_frente.jpg",
    "zoom": 1.3,
    "cx": 0.5,
@@ -788,13 +802,13 @@
    },
    "cambios": [
     {
-     "t": 48.29,
+     "t": 46.771,
      "fondo": "img/es_ana_senala.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 48.736,
+     "t0": 47.217,
      "vel": 0.015,
      "texto": "COME MAL",
      "x": 540,
@@ -808,7 +822,7 @@
    ]
   },
   {
-   "t0": 49.431999999999995,
+   "t0": 47.852999999999994,
    "fondo": "img/es_plan.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -827,13 +841,13 @@
    },
    "cambios": [
     {
-     "t": 50.891999999999996,
+     "t": 49.253,
      "fondo": "img/es_plan_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 50.812,
+     "t0": 49.173,
      "vel": 0.015,
      "texto": "5 COMiDAS AL DÍA",
      "x": 540,
@@ -845,7 +859,7 @@
      "caja": true
     },
     {
-     "t0": 49.431999999999995,
+     "t0": 47.852999999999994,
      "vel": 0.0005,
      "texto": "COME MAL",
      "x": 540,
@@ -855,13 +869,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 50.25599999999999,
+     "t1": 48.736999999999995,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 53.282,
+   "t0": 51.543,
    "fondo": "img/br_gimnasio.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -879,7 +893,7 @@
    },
    "rotulos": [
     {
-     "t0": 53.35,
+     "t0": 51.611,
      "vel": 0.015,
      "texto": "PESAS 3 DÍAS",
      "x": 540,
@@ -893,7 +907,7 @@
    ]
   },
   {
-   "t0": 55.214,
+   "t0": 53.415,
    "fondo": "img/es_ana_si.jpg",
    "zoom": 1.3,
    "cx": 0.5,
@@ -909,7 +923,7 @@
    },
    "rotulos": [
     {
-     "t0": 57.078,
+     "t0": 55.255,
      "vel": 0.015,
      "texto": "CONSTANCiA",
      "x": 540,
@@ -923,7 +937,39 @@
    ]
   },
   {
-   "t0": 58.201,
+   "t0": 55.335,
+   "fondo": "img/es_ana_si.jpg",
+   "zoom": 1.45,
+   "cx": 0.5,
+   "cy": 0.35,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_ana_si.jpg": [
+      "img/es_ana_boca.png"
+     ]
+    }
+   },
+   "rotulos": [
+    {
+     "t0": 55.255,
+     "vel": 0.015,
+     "texto": "CONSTANCiA",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 56.318,
    "fondo": "img/br_bascula.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -932,13 +978,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 60.768,
+     "t": 58.794999999999995,
      "fondo": "img/br_bascula_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 58.121,
+     "t0": 56.238,
      "vel": 0.015,
      "texto": "1er MES",
      "x": 540,
@@ -948,10 +994,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 60.768
+     "t1": 58.794999999999995
     },
     {
-     "t0": 60.688,
+     "t0": 58.714999999999996,
      "vel": 0.015,
      "texto": "+2 KG",
      "x": 540,
@@ -963,7 +1009,7 @@
      "caja": true
     },
     {
-     "t0": 58.201,
+     "t0": 56.318,
      "vel": 0.0005,
      "texto": "CONSTANCiA",
      "x": 540,
@@ -973,13 +1019,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 58.628,
+     "t1": 56.805,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 61.799,
+   "t0": 59.766,
    "fondo": "img/br_movil.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -995,7 +1041,7 @@
    },
    "rotulos": [
     {
-     "t0": 61.799,
+     "t0": 59.766,
      "vel": 0.0005,
      "texto": "+2 KG",
      "x": 540,
@@ -1005,13 +1051,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 62.163000000000004,
+     "t1": 60.19,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 63.431999999999995,
+   "t0": 61.375,
    "fondo": "img/br_camiseta.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -1020,17 +1066,17 @@
    "habla": false,
    "cambios": [
     {
-     "t": 65.724,
+     "t": 63.637,
      "fondo": "img/br_camiseta_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 63.352,
+     "t0": 61.295,
      "vel": 0.015,
      "texto": "3er MES",
      "x": 540,
-     "y": 300,
+     "y": 1660,
      "color": "negro",
      "tam": 140,
      "centro": true,
@@ -1040,7 +1086,7 @@
    ]
   },
   {
-   "t0": 66.52499999999999,
+   "t0": 64.378,
    "fondo": "img/es_final.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -1059,13 +1105,13 @@
    },
    "cambios": [
     {
-     "t": 68.226,
+     "t": 66.01899999999999,
      "fondo": "img/es_final_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 68.146,
+     "t0": 65.939,
      "vel": 0.015,
      "texto": "DE MÚSCULO",
      "x": 540,
@@ -1079,7 +1125,7 @@
    ]
   },
   {
-   "t0": 70.271,
+   "t0": 68.02499999999999,
    "fondo": "img/es_final_b.jpg",
    "zoom": 1.25,
    "cx": 0.5,
@@ -1099,7 +1145,7 @@
    "cambios": [],
    "rotulos": [
     {
-     "t0": 68.146,
+     "t0": 65.939,
      "vel": 0.015,
      "texto": "DE MÚSCULO",
      "x": 540,

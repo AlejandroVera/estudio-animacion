@@ -68,9 +68,9 @@ y = np.concatenate(partes)
 # Tras punto/dos puntos 0,2 s, tras coma 0,1 s, y entre palabras sin puntuación casi nada (0,06 s: con menos se comían el final de las palabras).
 def tope(t):
     if t[-1] in '.:?!…':
-        return 0.2
+        return 0.14
     if t[-1] in ',;':
-        return 0.1
+        return 0.07
     return 0.06
 F = int(0.012 * SR)
 cortes = []

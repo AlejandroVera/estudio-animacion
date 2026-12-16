@@ -117,3 +117,6 @@ v3 es_plan_k https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0Pur
 v3 es_final_k https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_161518_b864b758-18c4-4ddf-9585-9a8e699f8de6.png
 v3 es_escucha_k https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_161517_c4297f36-4f87-4577-bbf7-9d4a8c9d9bbb.png
 es_plan_k https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_161848_4677de6e-c1e5-41e4-a92b-364a7ccc6943.png
+esp_a https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_174049_6b61baba-645c-4c5d-8cb4-9b70653dd165.png
+esp_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_174049_3bd9bf18-2438-4b05-8137-ff2c20b911fa.png
+br_camiseta_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_174414_7c6635f0-7c4a-4dcc-ae79-b388a3948f99.png

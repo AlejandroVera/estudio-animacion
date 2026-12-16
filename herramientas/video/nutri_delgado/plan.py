@@ -117,7 +117,7 @@ P = [
     esc('br_movil', H('mandó') - 0.1, ana('br_movil'), zoom=1.05, cy=0.5),
     # «Tercer mes, las camisetas le aprietan en los brazos.»
     esc('br_camiseta', H('tercer'), zoom=1.05, cy=0.5, cambios=[ch(H('brazos'), 'br_camiseta_b')],
-        rotulos=[R(H('tercer'), '3er MES', 300, 'negro', 140)]),
+        rotulos=[R(H('tercer'), '3er MES', 1660, 'negro', 140)]),
     # «Está subiendo de peso. De músculo, que es lo que realmente importa.»
     esc('es_final', H('está'), {'ANA': {'es_final': 'es_final', 'es_final_b': 'es_final'}}, zoom=1.05, cy=0.5,
         cambios=[ch(H('músculo'), 'es_final_b')], rotulos=[R(H('músculo'), 'DE MÚSCULO', 1720, 'verde', 140)]),
@@ -133,8 +133,8 @@ for i, q in enumerate(P[:-1]):
         if falta > 0:
             n = dict(r, t0=sig['t0'], t1=sig['t0'] + falta + 0.25, vel=0.0005, sigue=True)
             sig.setdefault('rotulos', []).append(n)
-GOLPES = [(H('ahora'), 1.0, 0.5, 0.5), (H('orgullo') + 0.15, 1.4, 0.45, 0.33),
-          (H('metabolismo'), 1.3, 0.45, 0.38), (H('importa') + 0.5, 1.25, 0.5, 0.45)]
+GOLPES = [(H('ahora'), 1.0, 0.5, 0.5), (H('orgullo') - 0.2, 1.4, 0.45, 0.33),
+          (H('metabolismo'), 1.3, 0.45, 0.38), (H('constancia'), 1.45, 0.5, 0.35), (H('importa') + 0.5, 1.25, 0.5, 0.45)]
 nuevos = []
 for t, z, gx, gy in GOLPES:
     base = [p for p in P if p['t0'] <= t][-1]
@@ -150,22 +150,22 @@ for t, z, gx, gy in GOLPES:
 P = sorted(P + nuevos, key=lambda p: p['t0'])
 FIN = PAL[-1]['fin'] + 2.2
 EF = []
-prev = None
+# v4 («los efectos de sonido me resultan repetitivos»): nada de golpe de aire en cada corte ni pop en cada rótulo.
+# Aire solo en los golpes de zoom; pop solo en las tres cifras grandes; cada sonido, una vez y con lo que se ve.
+vistos = set()
 for i, p in enumerate(P):
-    if i and not p.get('golpe') and p['fondo'] != prev:
-        EF.append([p['t0'] - 0.1, 'whoosh' if i % 2 else 'whoosh2', -16])
     if p.get('golpe'):
-        EF.append([p['t0'] - 0.08, 'whoosh2', -18])
+        EF.append([p['t0'] - 0.08, 'whoosh' if i % 2 else 'whoosh2', -20])
     for r in p.get('rotulos', []):
-        if not p.get('golpe'):
-            EF.append([r['t0'], 'pop', -14])
-    prev = p['fondo']
-EF += [[T('kilos') - 0.05, 'pop', -16], [T('hamburguesas') - 0.05, 'sorber' if os.path.exists('efectos/sorber.mp3') else 'plof', -16],
-       [T('orgullo') - 0.05, 'ding', -16], [T('silencio') - 0.05, 'grillo', -16, 1.0], [T('apunte') - 0.05, 'boli', -14],
-       [T('tres') - 0.1, 'tictac', -18, 0.8], [T('patatas') - 0.05, 'papel', -16], [T('teléfono') - 0.05, 'telefono', -20, 0.8],
-       [T('pierna') - 0.05, 'tictac', -18, 1.2], [T('neat') - 0.05, 'magia', -16], [T('mal') - 0.05, 'trombon', -18, 1.2],
-       [T('constancia') - 0.05, 'ding', -16], [T('dos', 1) - 0.05, 'monedas', -16], [T('foto') - 0.05, 'clic', -12],
-       [T('brazos') - 0.05, 'roto', -14], [T('importa'), 'sting', -16]]
+        if not p.get('golpe') and r['texto'] in ('60 KG', 'NEAT', '+2 KG') and r['texto'] not in vistos:
+            vistos.add(r['texto']); EF.append([r['t0'], 'pop', -15])
+EF += [[T('kilos') - 0.05, 'pitido', -18], [T('hamburguesas') - 0.05, 'mordisco', -14], [T('pizza') + 0.4, 'mordisco', -17],
+       [T('orgullo') - 0.05, 'ding', -16], [T('silencio') - 0.05, 'silbido', -20], [T('apunte') - 0.05, 'boli', -14],
+       [T('tres') - 0.1, 'alarma', -20], [T('domingo') + 0.1, 'bostezo', -16], [T('patatas') - 0.05, 'patatas', -15],
+       [T('teléfono') - 0.05, 'telefono', -20, 0.8], [T('pierna') - 0.05, 'muelle', -19], [T('andando') - 0.05, 'pasos', -19],
+       [T('neat') - 0.05, 'magia', -16], [T('mal') - 0.05, 'trombon', -18, 1.2], [T('cinco') - 0.05, 'platos', -15],
+       [T('pesas') - 0.05, 'pesas', -14], [T('dos', 1) - 0.05, 'pitido', -18], [T('foto') - 0.05, 'clic', -12],
+       [T('brazos') - 0.05, 'rasgon', -11], [T('importa'), 'aplauso', -20]]
 json.dump({'nivel': -24, 'efectos': [[round(e[0], 2)] + e[1:] for e in sorted(EF)]}, open('efectos/efectos.json', 'w'))
 json.dump({'alineacion': 'voz/de.json', 'audio': 'voz/de.mp3', 'vel_letra': 0.03, 'sin_recolor': ['es_', 'br_'],
            'subtitulos': {'y': 230, 'tam': 80, 'max': 4, 'contorno': 14, 'mayusculas': True, 'cola': 0.2, 'colores': {'PACIENTE': [120, 200, 255]}, 'cambiar': {'net': 'NEAT'}},
