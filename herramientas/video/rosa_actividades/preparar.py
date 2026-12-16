@@ -11,12 +11,16 @@ BASES = {n: n for n in ['es_psico', 'br_trabajo', 'br_ceno', 'br_cama', 'es_bach
 VARIANTES = {n + '_b': n for n in ['es_psico', 'es_bachata', 'br_canas', 'br_insta', 'es_padel', 'es_ceramica', 'br_club', 'br_running',
                                    'br_yoga', 'br_metro', 'br_ceniceros', 'es_banco']}
 VARIANTES.pop('br_canas_b'); BASES['br_canas_b'] = 'br_canas_b'   # otro encuadre (el bar enfrente): plano propio
+VARIANTES.update({'es_psico_d': 'es_psico', 'es_psico_e': 'es_psico', 'es_psico_f': 'es_psico', 'es_bachata_d': 'es_bachata',
+                  'br_canas_c': 'br_canas', 'br_insta_c': 'br_insta', 'es_padel_c': 'es_padel', 'es_ceramica_e': 'es_ceramica',
+                  'br_club_c': 'br_club', 'br_paco_b': 'br_paco', 'es_banco_c': 'es_banco'})
 VARIANTES.update({'es_psico_c': 'es_psico', 'es_bachata_c': 'es_bachata', 'es_ceramica_c': 'es_ceramica', 'es_ceramica_d': 'es_ceramica'})
 HASTA_Y = {}
 UMBRAL = {'br_insta_b': 22}
 EROSION = {}
 DESDE_Y = {}
 DESDE_X = {}
+SOLO_DERECHA = {'es_banco_c': 0.45}   # de ese dibujo solo cuenta Paco (se colaba la boca abierta del chico)
 CHICO = ['es_psico', 'es_bachata', 'br_insta', 'es_padel', 'es_ceramica', 'br_club', 'es_banco']
 BOCAS = {n: (n, n + '_bk', None) for n in CHICO}
 BASES['es_banco'] = 'es_banco_cerrada'   # la boca de la IA salía abierta: cerrada por código
@@ -110,6 +114,8 @@ for nom, base in VARIANTES.items():
         m[:int(DESDE_Y[nom] * m.shape[0])] = False
     if nom in DESDE_X:
         m[:, int(DESDE_X[nom] * m.shape[1]):] = False
+    if nom in SOLO_DERECHA:
+        m[:, :int(SOLO_DERECHA[nom] * m.shape[1])] = False
     if nom in HASTA_Y:
         m[int(HASTA_Y[nom] * m.shape[0]):] = False
     al = np.asarray(Image.fromarray((m * 255).astype('uint8')).filter(ImageFilter.GaussianBlur(3))).astype(float)[..., None] / 255

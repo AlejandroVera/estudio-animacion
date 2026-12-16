@@ -40,3 +40,14 @@ es_banco_bk https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurF
 es_ceramica_c https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_082607_3a6aec79-7776-41c8-a201-49384358c5bb.png
 es_ceramica_d https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_082605_9e98951e-25aa-4665-a31b-705b3edf6894.png
 es_ceramica_c_wk https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_082751_6027bb90-6f66-4dfd-b1e0-94a3516aa292.png
+es_psico_d https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090628_40a289f4-fdc4-46b0-911a-c39301fb8011.png
+es_psico_e https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090632_e9d29e60-29d2-49fb-b9b3-74b6abd9c9e7.png
+es_psico_f https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090630_c4912cfb-e62b-4b2f-9c2a-bcd29cc12ab9.png
+es_bachata_d https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090631_89693d5e-befe-47b1-9ca8-df294b382c8b.png
+br_canas_c https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090630_43aee94f-1b0e-4b26-810d-cc38a4ee0b32.png
+br_insta_c https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090626_730096ec-b679-4648-bc3f-f577c5043f85.png
+es_padel_c https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090631_46ce53b0-dafd-4201-914c-ba7cc4147e17.png
+es_ceramica_e https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090625_42becfe3-44d0-4e17-9b32-69a3af162eef.png
+br_club_c https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090630_2e1147e6-52a8-4164-be9d-8d89dff3d463.png
+br_paco_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090632_eba724b0-2917-4c93-a6e4-21b1ae36d96a.png
+es_banco_c https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090629_bb09c12d-1ef3-430d-9970-902290bd7072.png

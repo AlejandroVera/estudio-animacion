@@ -1,5 +1,5 @@
 """Pone las frases de los otros personajes (las citas y el diez) con su propia voz sobre la locución del chico rosa.
-Parte de voz/ac_v1 (solo él) y escribe voz/re.mp3/json con «quien» en cada palabra. Tomas en voz/citas/."""
+Parte de voz/ac_v1b (solo él; la primera frase rehecha con empalme_inicio.py) y escribe voz/re.mp3/json con «quien» en cada palabra. Tomas en voz/citas/."""
 import json, os, sys
 import numpy as np
 sys.path.insert(0, '..')
@@ -14,8 +14,8 @@ CITAS = [('PROFESOR', 'Suelta la cadera.', 'suelta', 'cadera', 'impares'),
          ('VECINA', '¡Qué cenicero más mono!', 'qué', 'mono', 'fumo')]
 rehacer = {int(x) for x in (opcion('--rehacer') or '').split(',') if x}
 os.makedirs('voz/citas', exist_ok=True)
-x = leer('voz/ac_v1.mp3')
-pal = [dict(p, quien='ROSA') for p in json.load(open('voz/ac_v1.json'))['palabras'] if p['tipo'] == 'word']
+x = leer('voz/ac_v1b.mp3')
+pal = [dict(p, quien='ROSA') for p in json.load(open('voz/ac_v1b.json'))['palabras'] if p['tipo'] == 'word']
 lim = lambda s: s.strip('«»¡!¿?.,;:…"').lower()
 trozos = []
 for i, (quien, texto, w0, w1, desde) in enumerate(CITAS):

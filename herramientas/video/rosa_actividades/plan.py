@@ -58,37 +58,39 @@ def con(quien, capa_ella, *dibs):
 
 H = lambda pal, n=0: T(pal, n) - c
 Hd = lambda pal, desde: Tt(pal, desde) - c
-PSI = ['es_psico', 'es_psico_b', 'es_psico_c']
-BAC = ['es_bachata', 'es_bachata_b', 'es_bachata_c']
-CER = ['es_ceramica', 'es_ceramica_b', 'es_ceramica_c', 'es_ceramica_d']
+PSI = ['es_psico', 'es_psico_b', 'es_psico_c', 'es_psico_d', 'es_psico_e', 'es_psico_f']
+BAC = ['es_bachata', 'es_bachata_b', 'es_bachata_c', 'es_bachata_d']
+CER = ['es_ceramica', 'es_ceramica_b', 'es_ceramica_c', 'es_ceramica_d', 'es_ceramica_e']
 P = [
     # «Mi psicólogo me ha dicho que si quiero conocer gente nueva, tengo que apuntarme a actividades. Que la gente se conoce haciendo cosas.»
-    esc('es_psico', 0, yo(*PSI, capa='es_psico'), zoom=1.05, cy=0.45, cambios=[ch(H('yo'), 'es_psico_c')],
+    esc('es_psico', 0, yo(*PSI, capa='es_psico'), zoom=1.05, cy=0.45, alterna=alt(['es_psico', 'es_psico_e'], 0.55, hasta=Hd('que', T('actividades'))),
+        cambios=[ch(Hd('que', T('actividades')), 'es_psico_d'), ch(H('yo'), 'es_psico_c')],
         rotulos=[R(H('actividades'), 'ACTiViDADES', 1720, 'rojo', 120, H('yo'))]),
     # «Trabajo, ceno y me acuesto.»
     esc('br_trabajo', H('trabajo'), zoom=1.05, cy=0.45),
     esc('br_ceno', H('ceno'), zoom=1.05, cy=0.45),
     esc('br_cama', Hd('me', T('ceno')), zoom=1.0, cy=0.45),
     # «Pero dice que eso no cuenta.»
-    esc('es_psico_b', H('pero'), yo(*PSI, capa='es_psico'), zoom=1.05, cy=0.45, rotulos=[R(H('cuenta'), 'NO CUENTA', 1720, 'rojo', 120, H('así') + 0.9)]),
+    esc('es_psico_f', H('pero'), yo(*PSI, capa='es_psico'), zoom=1.05, cy=0.45, cambios=[ch(H('no'), 'es_psico_b')], rotulos=[R(H('cuenta'), 'NO CUENTA', 1720, 'rojo', 120, H('así') + 0.9)]),
     # bachata
-    esc('es_bachata', H('así'), {'ROSA': {x: 'es_bachata' for x in BAC}, 'PROFESOR': {'es_bachata': 'es_bachata_w'}}, zoom=1.03, cy=0.45,
+    esc('es_bachata', H('así'), {'ROSA': {x: 'es_bachata' for x in BAC}, 'PROFESOR': {'es_bachata': 'es_bachata_w', 'es_bachata_d': 'es_bachata_w'}}, zoom=1.03, cy=0.45,
+        alterna=alt(['es_bachata', 'es_bachata_d'], 0.45, hasta=Hd('no', T('cadera'))),
         cambios=[ch(Hd('no', T('cadera')), 'es_bachata_b'), ch(H('nunca'), 'es_bachata_c')],
         rotulos=[R(H('impares'), 'iMPARES', 1720, 'rojo', 130, Hd('me', T('impares')))]),
     # «Al terminar, todo el mundo se va de cañas.»
-    esc('br_canas', H('al'), zoom=1.03, cy=0.45),
+    esc('br_canas', H('al'), zoom=1.03, cy=0.45, cambios=[ch(H('todo'), 'br_canas_c')]),
     esc('br_canas_b', Hd('se', T('mundo')), zoom=1.03, cy=0.45),
     # «Me entero por las historias de Instagram.»
-    esc('br_insta', Hd('me', T('cañas')), yo('br_insta', capa='br_insta'), zoom=1.05, cy=0.45, cambios=[ch(H('instagram'), 'br_insta_b')]),
+    esc('br_insta', Hd('me', T('cañas')), yo('br_insta', 'br_insta_c', capa='br_insta'), alterna=alt(['br_insta', 'br_insta_c'], 0.5, hasta=H('instagram')), zoom=1.05, cy=0.45, cambios=[ch(H('instagram'), 'br_insta_b')]),
     # pádel
-    esc('es_padel', H('así', 1), yo('es_padel', capa='es_padel'), zoom=1.0, cy=0.5, cambios=[ch(Hd('que', T('derecha')), 'es_padel_b')],
+    esc('es_padel', H('así', 1), yo('es_padel', 'es_padel_c', capa='es_padel'), alterna=alt(['es_padel', 'es_padel_c'], 0.5, hasta=Hd('que', T('derecha'))), zoom=1.0, cy=0.5, cambios=[ch(Hd('que', T('derecha')), 'es_padel_b')],
         rotulos=[R(H('cuatro'), '4 EN UNA PiSTA', 1740, 'negro', 100, Hd('y', T('fuera'))), R(H('natural'), 'SU LADO NATURAL', 1740, 'rojo', 100, H('decido') + 0.9)]),
     # cerámica
     esc('es_ceramica', H('decido'), {'ROSA': {x: 'es_ceramica' for x in CER}, 'VECINA': {'es_ceramica_c': 'es_ceramica_w'}}, zoom=1.0, cy=0.5,
-        cambios=[ch(H('cenicero'), 'es_ceramica_b'), ch(Hd('la', T('fumo')), 'es_ceramica_c'), ch(H('primera', 1), 'es_ceramica_d')],
+        cambios=[ch(H('semanas'), 'es_ceramica_e'), ch(H('cenicero'), 'es_ceramica_b'), ch(Hd('la', T('fumo')), 'es_ceramica_c'), ch(H('primera', 1), 'es_ceramica_d')],
         rotulos=[R(H('ocho'), '8 SEMANAS', 1740, 'negro', 110, H('sale')), R(H('fumo'), 'NO FUMO', 1740, 'rojo', 120, Hd('la', T('fumo')))]),
     # «Club de lectura de un libro de 800 páginas que no he leído.»
-    esc('br_club', H('club'), yo('br_club', 'br_club_b', capa='br_club'), zoom=1.0, cy=0.5, cambios=[ch(H('leído'), 'br_club_b')],
+    esc('br_club', H('club'), yo('br_club', 'br_club_b', 'br_club_c', capa='br_club'), zoom=1.0, cy=0.5, alterna=alt(['br_club', 'br_club_c'], 0.6, hasta=H('leído')), cambios=[ch(H('leído'), 'br_club_b')],
         rotulos=[R(H('800'), '800 PÁGiNAS', 300, 'rojo', 110)]),
     # «Running los domingos a las siete. Voy el último…»
     esc('br_running', H('running'), zoom=1.03, cy=0.5, alterna=alt(['br_running', 'br_running_b'], 0.18),
@@ -102,7 +104,7 @@ P = [
     # «Y en todas está el mismo señor.»
     esc('br_yoga', Hd('y', T('gratis')), zoom=1.9, cx=0.64, cy=0.22),
     # «Paco.»
-    esc('br_paco', H('paco'), zoom=1.0, cy=0.5, rotulos=[R(H('paco'), 'PACO', 1740, 'rojo', 170)]),
+    esc('br_paco', H('paco'), zoom=1.0, cy=0.5, alterna=alt(['br_paco', 'br_paco_b'], 0.15), rotulos=[R(H('paco'), 'PACO', 1740, 'rojo', 170)]),
     # «En la bachata, en el pádel, en la cerámica.»
     esc('es_bachata', Hd('en', T('paco')), zoom=2.0, cx=0.88, cy=0.33),
     esc('es_padel', Hd('en', T('bachata', 1)), zoom=2.0, cx=0.61, cy=0.28),
@@ -110,8 +112,8 @@ P = [
     # «Paco también hace ceniceros.»
     esc('br_ceniceros', H('paco', 1), zoom=1.0, cy=0.5, cambios=[ch(H('ceniceros'), 'br_ceniceros_b')]),
     # «Un día le pregunto por qué se ha apuntado a tanto. Y me dice que se lo ha mandado su psicólogo.»
-    esc('es_banco', Hd('un', T('ceniceros')), yo('es_banco', capa='es_banco'), zoom=1.0, cy=0.5,
-        cambios=[ch(H('mandado'), 'es_banco_b')]),
+    esc('es_banco', Hd('un', T('ceniceros')), yo('es_banco', 'es_banco_c', capa='es_banco'), zoom=1.0, cy=0.5,
+        cambios=[ch(Hd('dice', T('tanto')), 'es_banco_c'), ch(H('mandado'), 'es_banco_b')]),
 ]
 
 # rótulos que no se llegan a leer (≥ 0,9 s enteros): se alarga su t1 y, si el corte llega antes, siguen en el plano siguiente

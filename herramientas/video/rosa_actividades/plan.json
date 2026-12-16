@@ -26,7 +26,7 @@
    ]
   }
  },
- "duracion": 75.45,
+ "duracion": 75.84,
  "planos": [
   {
    "t0": 0,
@@ -46,18 +46,40 @@
      ],
      "img/es_psico_c.jpg": [
       "img/es_psico_boca.png"
+     ],
+     "img/es_psico_d.jpg": [
+      "img/es_psico_boca.png"
+     ],
+     "img/es_psico_e.jpg": [
+      "img/es_psico_boca.png"
+     ],
+     "img/es_psico_f.jpg": [
+      "img/es_psico_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_psico.jpg",
+     "img/es_psico_e.jpg"
+    ],
+    "cada": 0.55,
+    "desde": 0,
+    "hasta": 4.872000000000001
+   },
    "cambios": [
     {
-     "t": 6.524,
+     "t": 4.872000000000001,
+     "fondo": "img/es_psico_d.jpg"
+    },
+    {
+     "t": 6.916,
      "fondo": "img/es_psico_c.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 3.551,
+     "t0": 3.5709999999999997,
      "texto": "ACTiViDADES",
      "x": 540,
      "y": 1720,
@@ -66,12 +88,12 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 6.524
+     "t1": 6.916
     }
    ]
   },
   {
-   "t0": 3.551,
+   "t0": 3.5709999999999997,
    "fondo": "img/es_psico.jpg",
    "zoom": 1.4,
    "cx": 0.22,
@@ -88,18 +110,40 @@
      ],
      "img/es_psico_c.jpg": [
       "img/es_psico_boca.png"
+     ],
+     "img/es_psico_d.jpg": [
+      "img/es_psico_boca.png"
+     ],
+     "img/es_psico_e.jpg": [
+      "img/es_psico_boca.png"
+     ],
+     "img/es_psico_f.jpg": [
+      "img/es_psico_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_psico.jpg",
+     "img/es_psico_e.jpg"
+    ],
+    "cada": 0.55,
+    "desde": 0,
+    "hasta": 4.872000000000001
+   },
    "cambios": [
     {
-     "t": 6.524,
+     "t": 4.872000000000001,
+     "fondo": "img/es_psico_d.jpg"
+    },
+    {
+     "t": 6.916,
      "fondo": "img/es_psico_c.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 3.551,
+     "t0": 3.5709999999999997,
      "texto": "ACTiViDADES",
      "x": 540,
      "y": 1720,
@@ -108,14 +152,14 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 6.524
+     "t1": 6.916
     }
    ],
    "golpe": true
   },
   {
-   "t0": 4.48,
-   "fondo": "img/es_psico.jpg",
+   "t0": 4.872000000000001,
+   "fondo": "img/es_psico_d.jpg",
    "zoom": 1.0,
    "cx": 0.5,
    "cy": 0.45,
@@ -131,18 +175,36 @@
      ],
      "img/es_psico_c.jpg": [
       "img/es_psico_boca.png"
+     ],
+     "img/es_psico_d.jpg": [
+      "img/es_psico_boca.png"
+     ],
+     "img/es_psico_e.jpg": [
+      "img/es_psico_boca.png"
+     ],
+     "img/es_psico_f.jpg": [
+      "img/es_psico_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_psico.jpg",
+     "img/es_psico_e.jpg"
+    ],
+    "cada": 0.55,
+    "desde": 0,
+    "hasta": 4.872000000000001
+   },
    "cambios": [
     {
-     "t": 6.524,
+     "t": 6.916,
      "fondo": "img/es_psico_c.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 3.551,
+     "t0": 3.5709999999999997,
      "texto": "ACTiViDADES",
      "x": 540,
      "y": 1720,
@@ -151,13 +213,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 6.524
+     "t1": 6.916
     }
    ],
    "golpe": true
   },
   {
-   "t0": 8.045,
+   "t0": 8.437,
    "fondo": "img/br_trabajo.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -166,7 +228,7 @@
    "habla": false
   },
   {
-   "t0": 8.834,
+   "t0": 9.225999999999999,
    "fondo": "img/br_ceno.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -175,7 +237,7 @@
    "habla": false
   },
   {
-   "t0": 9.495999999999999,
+   "t0": 9.888,
    "fondo": "img/br_cama.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -184,8 +246,8 @@
    "habla": false
   },
   {
-   "t0": 10.321,
-   "fondo": "img/es_psico_b.jpg",
+   "t0": 10.713,
+   "fondo": "img/es_psico_f.jpg",
    "zoom": 1.05,
    "cx": 0.5,
    "cy": 0.45,
@@ -201,12 +263,27 @@
      ],
      "img/es_psico_c.jpg": [
       "img/es_psico_boca.png"
+     ],
+     "img/es_psico_d.jpg": [
+      "img/es_psico_boca.png"
+     ],
+     "img/es_psico_e.jpg": [
+      "img/es_psico_boca.png"
+     ],
+     "img/es_psico_f.jpg": [
+      "img/es_psico_boca.png"
      ]
     }
    },
+   "cambios": [
+    {
+     "t": 11.468,
+     "fondo": "img/es_psico_b.jpg"
+    }
+   ],
    "rotulos": [
     {
-     "t0": 11.192,
+     "t0": 11.584,
      "texto": "NO CUENTA",
      "x": 540,
      "y": 1720,
@@ -215,12 +292,12 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 12.741999999999999
+     "t1": 13.134
     }
    ]
   },
   {
-   "t0": 11.841999999999999,
+   "t0": 12.234,
    "fondo": "img/es_bachata.jpg",
    "zoom": 1.03,
    "cx": 0.5,
@@ -237,27 +314,42 @@
      ],
      "img/es_bachata_c.jpg": [
       "img/es_bachata_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
+      "img/es_bachata_boca.png"
      ]
     },
     "PROFESOR": {
      "img/es_bachata.jpg": [
       "img/es_bachata_w_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
+      "img/es_bachata_w_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_bachata.jpg",
+     "img/es_bachata_d.jpg"
+    ],
+    "cada": 0.45,
+    "desde": 0,
+    "hasta": 20.624000000000002
+   },
    "cambios": [
     {
-     "t": 20.233,
+     "t": 20.624000000000002,
      "fondo": "img/es_bachata_b.jpg"
     },
     {
-     "t": 21.859,
+     "t": 22.25,
      "fondo": "img/es_bachata_c.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 17.567,
+     "t0": 17.959,
      "texto": "iMPARES",
      "x": 540,
      "y": 1720,
@@ -266,10 +358,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 18.942
+     "t1": 19.334
     },
     {
-     "t0": 11.192,
+     "t0": 11.584,
      "texto": "NO CUENTA",
      "x": 540,
      "y": 1720,
@@ -278,13 +370,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 12.866999999999999,
+     "t1": 13.258999999999999,
      "arrastre": true
     }
    ]
   },
   {
-   "t0": 17.567,
+   "t0": 17.959,
    "fondo": "img/es_bachata.jpg",
    "zoom": 1.45,
    "cx": 0.3,
@@ -301,27 +393,42 @@
      ],
      "img/es_bachata_c.jpg": [
       "img/es_bachata_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
+      "img/es_bachata_boca.png"
      ]
     },
     "PROFESOR": {
      "img/es_bachata.jpg": [
       "img/es_bachata_w_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
+      "img/es_bachata_w_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_bachata.jpg",
+     "img/es_bachata_d.jpg"
+    ],
+    "cada": 0.45,
+    "desde": 0,
+    "hasta": 20.624000000000002
+   },
    "cambios": [
     {
-     "t": 20.233,
+     "t": 20.624000000000002,
      "fondo": "img/es_bachata_b.jpg"
     },
     {
-     "t": 21.859,
+     "t": 22.25,
      "fondo": "img/es_bachata_c.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 17.567,
+     "t0": 17.959,
      "texto": "iMPARES",
      "x": 540,
      "y": 1720,
@@ -330,10 +437,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 18.942
+     "t1": 19.334
     },
     {
-     "t0": 11.192,
+     "t0": 11.584,
      "texto": "NO CUENTA",
      "x": 540,
      "y": 1720,
@@ -342,14 +449,14 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 12.866999999999999,
+     "t1": 13.258999999999999,
      "arrastre": true
     }
    ],
    "golpe": true
   },
   {
-   "t0": 18.322000000000003,
+   "t0": 18.714000000000002,
    "fondo": "img/es_bachata.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -366,27 +473,42 @@
      ],
      "img/es_bachata_c.jpg": [
       "img/es_bachata_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
+      "img/es_bachata_boca.png"
      ]
     },
     "PROFESOR": {
      "img/es_bachata.jpg": [
       "img/es_bachata_w_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
+      "img/es_bachata_w_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_bachata.jpg",
+     "img/es_bachata_d.jpg"
+    ],
+    "cada": 0.45,
+    "desde": 0,
+    "hasta": 20.624000000000002
+   },
    "cambios": [
     {
-     "t": 20.233,
+     "t": 20.624000000000002,
      "fondo": "img/es_bachata_b.jpg"
     },
     {
-     "t": 21.859,
+     "t": 22.25,
      "fondo": "img/es_bachata_c.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 17.567,
+     "t0": 17.959,
      "texto": "iMPARES",
      "x": 540,
      "y": 1720,
@@ -395,10 +517,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 18.942
+     "t1": 19.334
     },
     {
-     "t0": 11.192,
+     "t0": 11.584,
      "texto": "NO CUENTA",
      "x": 540,
      "y": 1720,
@@ -407,14 +529,14 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 12.866999999999999,
+     "t1": 13.258999999999999,
      "arrastre": true
     }
    ],
    "golpe": true
   },
   {
-   "t0": 21.127000000000002,
+   "t0": 21.518,
    "fondo": "img/es_bachata_b.jpg",
    "zoom": 1.6,
    "cx": 0.27,
@@ -431,23 +553,29 @@
      ],
      "img/es_bachata_c.jpg": [
       "img/es_bachata_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
+      "img/es_bachata_boca.png"
      ]
     },
     "PROFESOR": {
      "img/es_bachata.jpg": [
+      "img/es_bachata_w_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
       "img/es_bachata_w_boca.png"
      ]
     }
    },
    "cambios": [
     {
-     "t": 21.859,
+     "t": 22.25,
      "fondo": "img/es_bachata_c.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 17.567,
+     "t0": 17.959,
      "texto": "iMPARES",
      "x": 540,
      "y": 1720,
@@ -456,10 +584,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 18.942
+     "t1": 19.334
     },
     {
-     "t0": 11.192,
+     "t0": 11.584,
      "texto": "NO CUENTA",
      "x": 540,
      "y": 1720,
@@ -468,14 +596,14 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 12.866999999999999,
+     "t1": 13.258999999999999,
      "arrastre": true
     }
    ],
    "golpe": true
   },
   {
-   "t0": 21.859,
+   "t0": 22.25,
    "fondo": "img/es_bachata_c.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -492,10 +620,16 @@
      ],
      "img/es_bachata_c.jpg": [
       "img/es_bachata_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
+      "img/es_bachata_boca.png"
      ]
     },
     "PROFESOR": {
      "img/es_bachata.jpg": [
+      "img/es_bachata_w_boca.png"
+     ],
+     "img/es_bachata_d.jpg": [
       "img/es_bachata_w_boca.png"
      ]
     }
@@ -503,7 +637,7 @@
    "cambios": [],
    "rotulos": [
     {
-     "t0": 17.567,
+     "t0": 17.959,
      "texto": "iMPARES",
      "x": 540,
      "y": 1720,
@@ -512,10 +646,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 18.942
+     "t1": 19.334
     },
     {
-     "t0": 11.192,
+     "t0": 11.584,
      "texto": "NO CUENTA",
      "x": 540,
      "y": 1720,
@@ -524,23 +658,29 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 12.866999999999999,
+     "t1": 13.258999999999999,
      "arrastre": true
     }
    ],
    "golpe": true
   },
   {
-   "t0": 23.555,
+   "t0": 23.946,
    "fondo": "img/br_canas.jpg",
    "zoom": 1.03,
    "cx": 0.5,
    "cy": 0.45,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "cambios": [
+    {
+     "t": 24.584,
+     "fondo": "img/br_canas_c.jpg"
+    }
+   ]
   },
   {
-   "t0": 24.762,
+   "t0": 25.153000000000002,
    "fondo": "img/br_canas_b.jpg",
    "zoom": 1.03,
    "cx": 0.5,
@@ -549,7 +689,7 @@
    "habla": false
   },
   {
-   "t0": 25.773,
+   "t0": 26.164,
    "fondo": "img/br_insta.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -560,18 +700,30 @@
     "ROSA": {
      "img/br_insta.jpg": [
       "img/br_insta_boca.png"
+     ],
+     "img/br_insta_c.jpg": [
+      "img/br_insta_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/br_insta.jpg",
+     "img/br_insta_c.jpg"
+    ],
+    "cada": 0.5,
+    "desde": 0,
+    "hasta": 27.372
+   },
    "cambios": [
     {
-     "t": 26.981,
+     "t": 27.372,
      "fondo": "img/br_insta_b.jpg"
     }
    ]
   },
   {
-   "t0": 27.666,
+   "t0": 28.057000000000002,
    "fondo": "img/es_padel.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -582,18 +734,30 @@
     "ROSA": {
      "img/es_padel.jpg": [
       "img/es_padel_boca.png"
+     ],
+     "img/es_padel_c.jpg": [
+      "img/es_padel_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_padel.jpg",
+     "img/es_padel_c.jpg"
+    ],
+    "cada": 0.5,
+    "desde": 0,
+    "hasta": 37.498
+   },
    "cambios": [
     {
-     "t": 37.107,
+     "t": 37.498,
      "fondo": "img/es_padel_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 29.187,
+     "t0": 29.578000000000003,
      "texto": "4 EN UNA PiSTA",
      "x": 540,
      "y": 1740,
@@ -602,10 +766,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 31.835
+     "t1": 32.226
     },
     {
-     "t0": 37.721999999999994,
+     "t0": 38.113,
      "texto": "SU LADO NATURAL",
      "x": 540,
      "y": 1740,
@@ -614,12 +778,12 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 39.297
+     "t1": 39.688
     }
    ]
   },
   {
-   "t0": 31.265,
+   "t0": 31.656000000000002,
    "fondo": "img/es_padel.jpg",
    "zoom": 1.45,
    "cx": 0.25,
@@ -630,18 +794,30 @@
     "ROSA": {
      "img/es_padel.jpg": [
       "img/es_padel_boca.png"
+     ],
+     "img/es_padel_c.jpg": [
+      "img/es_padel_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_padel.jpg",
+     "img/es_padel_c.jpg"
+    ],
+    "cada": 0.5,
+    "desde": 0,
+    "hasta": 37.498
+   },
    "cambios": [
     {
-     "t": 37.107,
+     "t": 37.498,
      "fondo": "img/es_padel_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 29.187,
+     "t0": 29.578000000000003,
      "texto": "4 EN UNA PiSTA",
      "x": 540,
      "y": 1740,
@@ -650,10 +826,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 31.835
+     "t1": 32.226
     },
     {
-     "t0": 37.721999999999994,
+     "t0": 38.113,
      "texto": "SU LADO NATURAL",
      "x": 540,
      "y": 1740,
@@ -662,13 +838,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 39.297
+     "t1": 39.688
     }
    ],
    "golpe": true
   },
   {
-   "t0": 32.659,
+   "t0": 33.05,
    "fondo": "img/es_padel.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -679,18 +855,30 @@
     "ROSA": {
      "img/es_padel.jpg": [
       "img/es_padel_boca.png"
+     ],
+     "img/es_padel_c.jpg": [
+      "img/es_padel_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_padel.jpg",
+     "img/es_padel_c.jpg"
+    ],
+    "cada": 0.5,
+    "desde": 0,
+    "hasta": 37.498
+   },
    "cambios": [
     {
-     "t": 37.107,
+     "t": 37.498,
      "fondo": "img/es_padel_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 29.187,
+     "t0": 29.578000000000003,
      "texto": "4 EN UNA PiSTA",
      "x": 540,
      "y": 1740,
@@ -699,10 +887,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 31.835
+     "t1": 32.226
     },
     {
-     "t0": 37.721999999999994,
+     "t0": 38.113,
      "texto": "SU LADO NATURAL",
      "x": 540,
      "y": 1740,
@@ -711,13 +899,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 39.297
+     "t1": 39.688
     }
    ],
    "golpe": true
   },
   {
-   "t0": 34.494,
+   "t0": 34.885,
    "fondo": "img/es_padel.jpg",
    "zoom": 1.45,
    "cx": 0.47,
@@ -728,18 +916,30 @@
     "ROSA": {
      "img/es_padel.jpg": [
       "img/es_padel_boca.png"
+     ],
+     "img/es_padel_c.jpg": [
+      "img/es_padel_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_padel.jpg",
+     "img/es_padel_c.jpg"
+    ],
+    "cada": 0.5,
+    "desde": 0,
+    "hasta": 37.498
+   },
    "cambios": [
     {
-     "t": 37.107,
+     "t": 37.498,
      "fondo": "img/es_padel_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 29.187,
+     "t0": 29.578000000000003,
      "texto": "4 EN UNA PiSTA",
      "x": 540,
      "y": 1740,
@@ -748,10 +948,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 31.835
+     "t1": 32.226
     },
     {
-     "t0": 37.721999999999994,
+     "t0": 38.113,
      "texto": "SU LADO NATURAL",
      "x": 540,
      "y": 1740,
@@ -760,13 +960,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 39.297
+     "t1": 39.688
     }
    ],
    "golpe": true
   },
   {
-   "t0": 36.479,
+   "t0": 36.87,
    "fondo": "img/es_padel.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -777,18 +977,30 @@
     "ROSA": {
      "img/es_padel.jpg": [
       "img/es_padel_boca.png"
+     ],
+     "img/es_padel_c.jpg": [
+      "img/es_padel_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/es_padel.jpg",
+     "img/es_padel_c.jpg"
+    ],
+    "cada": 0.5,
+    "desde": 0,
+    "hasta": 37.498
+   },
    "cambios": [
     {
-     "t": 37.107,
+     "t": 37.498,
      "fondo": "img/es_padel_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 29.187,
+     "t0": 29.578000000000003,
      "texto": "4 EN UNA PiSTA",
      "x": 540,
      "y": 1740,
@@ -797,10 +1009,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 31.835
+     "t1": 32.226
     },
     {
-     "t0": 37.721999999999994,
+     "t0": 38.113,
      "texto": "SU LADO NATURAL",
      "x": 540,
      "y": 1740,
@@ -809,13 +1021,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 39.297
+     "t1": 39.688
     }
    ],
    "golpe": true
   },
   {
-   "t0": 38.396,
+   "t0": 38.787,
    "fondo": "img/es_ceramica.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -835,6 +1047,9 @@
      ],
      "img/es_ceramica_d.jpg": [
       "img/es_ceramica_boca.png"
+     ],
+     "img/es_ceramica_e.jpg": [
+      "img/es_ceramica_boca.png"
      ]
     },
     "VECINA": {
@@ -845,21 +1060,25 @@
    },
    "cambios": [
     {
-     "t": 42.599999999999994,
+     "t": 41.166999999999994,
+     "fondo": "img/es_ceramica_e.jpg"
+    },
+    {
+     "t": 42.991,
      "fondo": "img/es_ceramica_b.jpg"
     },
     {
-     "t": 44.064,
+     "t": 44.455,
      "fondo": "img/es_ceramica_c.jpg"
     },
     {
-     "t": 47.096,
+     "t": 47.486999999999995,
      "fondo": "img/es_ceramica_d.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 40.474999999999994,
+     "t0": 40.866,
      "texto": "8 SEMANAS",
      "x": 540,
      "y": 1740,
@@ -868,10 +1087,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 42.321
+     "t1": 42.711999999999996
     },
     {
-     "t0": 43.564,
+     "t0": 43.955,
      "texto": "NO FUMO",
      "x": 540,
      "y": 1740,
@@ -880,10 +1099,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 44.939
+     "t1": 45.33
     },
     {
-     "t0": 37.721999999999994,
+     "t0": 38.113,
      "texto": "SU LADO NATURAL",
      "x": 540,
      "y": 1740,
@@ -892,13 +1111,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 39.547,
+     "t1": 39.938,
      "arrastre": true
     }
    ]
   },
   {
-   "t0": 45.086999999999996,
+   "t0": 45.477999999999994,
    "fondo": "img/es_ceramica_c.jpg",
    "zoom": 1.4,
    "cx": 0.78,
@@ -918,6 +1137,9 @@
      ],
      "img/es_ceramica_d.jpg": [
       "img/es_ceramica_boca.png"
+     ],
+     "img/es_ceramica_e.jpg": [
+      "img/es_ceramica_boca.png"
      ]
     },
     "VECINA": {
@@ -928,13 +1150,13 @@
    },
    "cambios": [
     {
-     "t": 47.096,
+     "t": 47.486999999999995,
      "fondo": "img/es_ceramica_d.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 40.474999999999994,
+     "t0": 40.866,
      "texto": "8 SEMANAS",
      "x": 540,
      "y": 1740,
@@ -943,10 +1165,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 42.321
+     "t1": 42.711999999999996
     },
     {
-     "t0": 43.564,
+     "t0": 43.955,
      "texto": "NO FUMO",
      "x": 540,
      "y": 1740,
@@ -955,10 +1177,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 44.939
+     "t1": 45.33
     },
     {
-     "t0": 37.721999999999994,
+     "t0": 38.113,
      "texto": "SU LADO NATURAL",
      "x": 540,
      "y": 1740,
@@ -967,14 +1189,14 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 39.547,
+     "t1": 39.938,
      "arrastre": true
     }
    ],
    "golpe": true
   },
   {
-   "t0": 47.096,
+   "t0": 47.486999999999995,
    "fondo": "img/es_ceramica_d.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -994,6 +1216,9 @@
      ],
      "img/es_ceramica_d.jpg": [
       "img/es_ceramica_boca.png"
+     ],
+     "img/es_ceramica_e.jpg": [
+      "img/es_ceramica_boca.png"
      ]
     },
     "VECINA": {
@@ -1005,7 +1230,7 @@
    "cambios": [],
    "rotulos": [
     {
-     "t0": 40.474999999999994,
+     "t0": 40.866,
      "texto": "8 SEMANAS",
      "x": 540,
      "y": 1740,
@@ -1014,10 +1239,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 42.321
+     "t1": 42.711999999999996
     },
     {
-     "t0": 43.564,
+     "t0": 43.955,
      "texto": "NO FUMO",
      "x": 540,
      "y": 1740,
@@ -1026,10 +1251,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 44.939
+     "t1": 45.33
     },
     {
-     "t0": 37.721999999999994,
+     "t0": 38.113,
      "texto": "SU LADO NATURAL",
      "x": 540,
      "y": 1740,
@@ -1038,14 +1263,14 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 39.547,
+     "t1": 39.938,
      "arrastre": true
     }
    ],
    "golpe": true
   },
   {
-   "t0": 48.698,
+   "t0": 49.089,
    "fondo": "img/es_ceramica_d.jpg",
    "zoom": 1.6,
    "cx": 0.22,
@@ -1065,6 +1290,9 @@
      ],
      "img/es_ceramica_d.jpg": [
       "img/es_ceramica_boca.png"
+     ],
+     "img/es_ceramica_e.jpg": [
+      "img/es_ceramica_boca.png"
      ]
     },
     "VECINA": {
@@ -1076,7 +1304,7 @@
    "cambios": [],
    "rotulos": [
     {
-     "t0": 40.474999999999994,
+     "t0": 40.866,
      "texto": "8 SEMANAS",
      "x": 540,
      "y": 1740,
@@ -1085,10 +1313,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 42.321
+     "t1": 42.711999999999996
     },
     {
-     "t0": 43.564,
+     "t0": 43.955,
      "texto": "NO FUMO",
      "x": 540,
      "y": 1740,
@@ -1097,10 +1325,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 44.939
+     "t1": 45.33
     },
     {
-     "t0": 37.721999999999994,
+     "t0": 38.113,
      "texto": "SU LADO NATURAL",
      "x": 540,
      "y": 1740,
@@ -1109,14 +1337,14 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 39.547,
+     "t1": 39.938,
      "arrastre": true
     }
    ],
    "golpe": true
   },
   {
-   "t0": 49.488,
+   "t0": 49.879,
    "fondo": "img/br_club.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -1130,18 +1358,30 @@
      ],
      "img/br_club_b.jpg": [
       "img/br_club_boca.png"
+     ],
+     "img/br_club_c.jpg": [
+      "img/br_club_boca.png"
      ]
     }
    },
+   "alterna": {
+    "imgs": [
+     "img/br_club.jpg",
+     "img/br_club_c.jpg"
+    ],
+    "cada": 0.6,
+    "desde": 0,
+    "hasta": 52.155
+   },
    "cambios": [
     {
-     "t": 51.763999999999996,
+     "t": 52.155,
      "fondo": "img/br_club_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 50.719,
+     "t0": 51.11,
      "texto": "800 PÁGiNAS",
      "x": 540,
      "y": 300,
@@ -1154,7 +1394,7 @@
    ]
   },
   {
-   "t0": 52.321999999999996,
+   "t0": 52.713,
    "fondo": "img/br_running.jpg",
    "zoom": 1.03,
    "cx": 0.5,
@@ -1172,7 +1412,7 @@
    },
    "rotulos": [
     {
-     "t0": 52.833,
+     "t0": 53.224,
      "texto": "DOMiNGO 7:00",
      "x": 540,
      "y": 1740,
@@ -1181,10 +1421,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 54.333
+     "t1": 54.724
     },
     {
-     "t0": 54.388999999999996,
+     "t0": 54.78,
      "texto": "EL ÚLTiMO",
      "x": 540,
      "y": 1740,
@@ -1197,7 +1437,7 @@
    ]
   },
   {
-   "t0": 56.873999999999995,
+   "t0": 57.265,
    "fondo": "img/br_yoga.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -1210,12 +1450,12 @@
      "img/br_yoga_b.jpg"
     ],
     "cada": 0.4,
-    "desde": 58.266999999999996,
+    "desde": 58.658,
     "hasta": 999
    },
    "rotulos": [
     {
-     "t0": 58.266999999999996,
+     "t0": 58.658,
      "texto": "40 €",
      "x": 540,
      "y": 1740,
@@ -1228,7 +1468,7 @@
    ]
   },
   {
-   "t0": 60.985,
+   "t0": 61.376,
    "fondo": "img/br_metro.jpg",
    "zoom": 1.03,
    "cx": 0.5,
@@ -1237,13 +1477,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 62.134,
+     "t": 62.525,
      "fondo": "img/br_metro_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 62.134,
+     "t0": 62.525,
      "texto": "GRATiS",
      "x": 540,
      "y": 1740,
@@ -1256,7 +1496,7 @@
    ]
   },
   {
-   "t0": 62.82,
+   "t0": 63.211,
    "fondo": "img/br_yoga.jpg",
    "zoom": 1.9,
    "cx": 0.64,
@@ -1265,7 +1505,7 @@
    "habla": false,
    "rotulos": [
     {
-     "t0": 62.134,
+     "t0": 62.525,
      "texto": "GRATiS",
      "x": 540,
      "y": 1740,
@@ -1274,22 +1514,31 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 63.734,
+     "t1": 64.125,
      "arrastre": true
     }
    ]
   },
   {
-   "t0": 64.481,
+   "t0": 64.872,
    "fondo": "img/br_paco.jpg",
    "zoom": 1.0,
    "cx": 0.5,
    "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_paco.jpg",
+     "img/br_paco_b.jpg"
+    ],
+    "cada": 0.15,
+    "desde": 0,
+    "hasta": 999
+   },
    "rotulos": [
     {
-     "t0": 64.481,
+     "t0": 64.872,
      "texto": "PACO",
      "x": 540,
      "y": 1740,
@@ -1302,7 +1551,7 @@
    ]
   },
   {
-   "t0": 65.015,
+   "t0": 65.40599999999999,
    "fondo": "img/es_bachata.jpg",
    "zoom": 2.0,
    "cx": 0.88,
@@ -1311,7 +1560,7 @@
    "habla": false,
    "rotulos": [
     {
-     "t0": 64.481,
+     "t0": 64.872,
      "texto": "PACO",
      "x": 540,
      "y": 1740,
@@ -1320,13 +1569,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 66.03099999999999,
+     "t1": 66.422,
      "arrastre": true
     }
    ]
   },
   {
-   "t0": 65.79299999999999,
+   "t0": 66.184,
    "fondo": "img/es_padel.jpg",
    "zoom": 2.0,
    "cx": 0.61,
@@ -1335,7 +1584,7 @@
    "habla": false
   },
   {
-   "t0": 66.501,
+   "t0": 66.892,
    "fondo": "img/es_ceramica.jpg",
    "zoom": 1.9,
    "cx": 0.52,
@@ -1344,7 +1593,7 @@
    "habla": false
   },
   {
-   "t0": 67.489,
+   "t0": 67.88,
    "fondo": "img/br_ceniceros.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -1353,13 +1602,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 68.209,
+     "t": 68.6,
      "fondo": "img/br_ceniceros_b.jpg"
     }
    ]
   },
   {
-   "t0": 69.069,
+   "t0": 69.46,
    "fondo": "img/es_banco.jpg",
    "zoom": 1.0,
    "cx": 0.5,
@@ -1370,18 +1619,25 @@
     "ROSA": {
      "img/es_banco.jpg": [
       "img/es_banco_boca.png"
+     ],
+     "img/es_banco_c.jpg": [
+      "img/es_banco_boca.png"
      ]
     }
    },
    "cambios": [
     {
-     "t": 72.1,
+     "t": 71.853,
+     "fondo": "img/es_banco_c.jpg"
+    },
+    {
+     "t": 72.491,
      "fondo": "img/es_banco_b.jpg"
     }
    ]
   },
   {
-   "t0": 72.565,
+   "t0": 72.956,
    "fondo": "img/es_banco_b.jpg",
    "zoom": 1.45,
    "cx": 0.4,
@@ -1391,6 +1647,9 @@
    "hablan": {
     "ROSA": {
      "img/es_banco.jpg": [
+      "img/es_banco_boca.png"
+     ],
+     "img/es_banco_c.jpg": [
       "img/es_banco_boca.png"
      ]
     }

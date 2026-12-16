@@ -401,3 +401,10 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   plano saltó 50 s hacia delante. 4) Los rótulos sin `t1` siguen puestos en las copias de los golpes de zoom y tapan
   subtítulos de otro personaje: darles siempre `t1`. 5) Revelación de un personaje que se repite (Paco): cortes rápidos
   con zoom 1,9-2 sobre él en cada escena anterior, en la palabra que la nombra.
+- «Actividades» v2 («no dice bien "a actividades"; el psicólogo está muy quieto; falta animación»): 1) una «a» delante de
+  palabra que empieza por «a» se la come la voz: rehacer la frase con `<break time="0.12s" />` entre las dos, 3 tomas,
+  quedarse con la de más energía en la «a» y recortar el silencio que deja a 0,1 s (`rosa_actividades/empalme_inicio.py`).
+  2) Cada plano necesita movimiento de TODOS los que salen, no solo del narrador: el que escucha (psicólogo) con 3 gestos
+  (escribe asintiendo, explica con la palma, duda con el boli) y el fondo de las escenas con gente (parejas de baile en
+  otro paso, la pelota de pádel cruzando, páginas que pasan) alternando cada 0,45-0,6 s. Un dibujo de gesto de otra
+  persona puede arrastrar cambios del narrador (la boca abierta): limitar la máscara a su lado (`SOLO_DERECHA`).
