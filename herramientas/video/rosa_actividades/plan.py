@@ -63,8 +63,8 @@ BAC = ['es_bachata', 'es_bachata_b', 'es_bachata_c', 'es_bachata_d']
 CER = ['es_ceramica', 'es_ceramica_b', 'es_ceramica_c', 'es_ceramica_d', 'es_ceramica_e']
 P = [
     # «Mi psicólogo me ha dicho que si quiero conocer gente nueva, tengo que apuntarme a actividades. Que la gente se conoce haciendo cosas.»
-    esc('es_psico', 0, yo(*PSI, capa='es_psico'), zoom=1.05, cy=0.45, alterna=alt(['es_psico', 'es_psico_e'], 0.55, hasta=Hd('que', T('actividades'))),
-        cambios=[ch(Hd('que', T('actividades')), 'es_psico_d'), ch(H('yo'), 'es_psico_c')],
+    esc('es_psico', 0, yo(*PSI, capa='es_psico'), zoom=1.05, cy=0.45, 
+        cambios=[ch(H('tengo'), 'es_psico_e'), ch(Hd('que', T('actividades')), 'es_psico'), ch(H('yo'), 'es_psico_c')],
         rotulos=[R(H('actividades'), 'ACTiViDADES', 1720, 'rojo', 120, H('yo'))]),
     # «Trabajo, ceno y me acuesto.»
     esc('br_trabajo', H('trabajo'), zoom=1.05, cy=0.45),
@@ -81,7 +81,7 @@ P = [
     esc('br_canas', H('al'), zoom=1.03, cy=0.45, cambios=[ch(H('todo'), 'br_canas_c')]),
     esc('br_canas_b', Hd('se', T('mundo')), zoom=1.03, cy=0.45),
     # «Me entero por las historias de Instagram.»
-    esc('br_insta', Hd('me', T('cañas')), yo('br_insta', 'br_insta_c', capa='br_insta'), alterna=alt(['br_insta', 'br_insta_c'], 0.5, hasta=H('instagram')), zoom=1.05, cy=0.45, cambios=[ch(H('instagram'), 'br_insta_b')]),
+    esc('br_insta2', Hd('me', T('cañas')), zoom=1.05, cy=0.45, cambios=[ch(H('instagram'), 'br_insta2_b')]),
     # pádel
     esc('es_padel', H('así', 1), yo('es_padel', 'es_padel_c', capa='es_padel'), alterna=alt(['es_padel', 'es_padel_c'], 0.5, hasta=Hd('que', T('derecha'))), zoom=1.0, cy=0.5, cambios=[ch(Hd('que', T('derecha')), 'es_padel_b')],
         rotulos=[R(H('cuatro'), '4 EN UNA PiSTA', 1740, 'negro', 100, Hd('y', T('fuera'))), R(H('natural'), 'SU LADO NATURAL', 1740, 'rojo', 100, H('decido') + 0.9)]),
@@ -93,7 +93,7 @@ P = [
     esc('br_club', H('club'), yo('br_club', 'br_club_b', 'br_club_c', capa='br_club'), zoom=1.0, cy=0.5, alterna=alt(['br_club', 'br_club_c'], 0.6, hasta=H('leído')), cambios=[ch(H('leído'), 'br_club_b')],
         rotulos=[R(H('800'), '800 PÁGiNAS', 300, 'rojo', 110)]),
     # «Running los domingos a las siete. Voy el último…»
-    esc('br_running', H('running'), zoom=1.03, cy=0.5, alterna=alt(['br_running', 'br_running_b'], 0.18),
+    esc('br_running2', H('running'), zoom=1.03, cy=0.5, alterna=alt(['br_running2', 'br_running2_b'], 0.18),
         rotulos=[R(H('domingos'), 'DOMiNGO 7:00', 1740, 'negro', 110, H('voy')), R(H('último'), 'EL ÚLTiMO', 1740, 'rojo', 120)]),
     # «Y yoga de la risa. Cuarenta euros por reírme de nada con desconocidos.»
     esc('br_yoga', Hd('y', T('espaldas')), zoom=1.0, cy=0.5, alterna=alt(['br_yoga', 'br_yoga_b'], 0.4, desde=H('cuarenta')),

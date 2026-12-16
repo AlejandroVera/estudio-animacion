@@ -408,3 +408,10 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   (escribe asintiendo, explica con la palma, duda con el boli) y el fondo de las escenas con gente (parejas de baile en
   otro paso, la pelota de pádel cruzando, páginas que pasan) alternando cada 0,45-0,6 s. Un dibujo de gesto de otra
   persona puede arrastrar cambios del narrador (la boca abierta): limitar la máscara a su lado (`SOLO_DERECHA`).
+- «Actividades» v3: 1) el que ESCUCHA, sutil: 1-2 cambios suaves por frase (escribe, vuelve a mirar), nunca alternando
+  cada medio segundo («se mueve demasiado»). 2) Mirar hacia DÓNDE mira cada cosa: el móvil con la pantalla hacia el
+  público y la espalda hacia su cara no tiene sentido (redibujar: «screen facing him, we see the back of the phone, its
+  light on his face»); «voy el último» = todos corren en la MISMA dirección, él detrás (de espaldas, tres cuartos). 3) Ojos
+  ampliados en CADA dibujo: la IA a veces pinta dos pupilas por ojo (se borra la sobrante por código, `PARCHES`).
+  4) Si Alejandro dice que falta un trozo de locución, comparar con lo que QUIERE decir, no solo con el guion escrito
+  («en tres» → «en tres meses»): `voz.py rehacer` de esa frase y volver a pasar `voces_citas.py`.

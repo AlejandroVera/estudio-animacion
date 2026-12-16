@@ -51,3 +51,7 @@ es_ceramica_e https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0Pu
 br_club_c https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090630_2e1147e6-52a8-4164-be9d-8d89dff3d463.png
 br_paco_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090632_eba724b0-2917-4c93-a6e4-21b1ae36d96a.png
 es_banco_c https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_090629_bb09c12d-1ef3-430d-9970-902290bd7072.png
+br_insta2 https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_092710_e764acb4-bc61-47bd-a011-dbf44fd4a02a.png
+br_running2 https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_092719_56b8b1e5-0d22-4b8c-9629-5a0614b8184c.png
+br_insta2_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_092756_862435c2-42bc-42ab-a2cf-4871e97f18a6.png
+br_running2_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_092811_672718e0-af4f-49f0-b6d3-baa513fed98d.png

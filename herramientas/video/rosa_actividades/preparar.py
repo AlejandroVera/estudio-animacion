@@ -14,6 +14,8 @@ VARIANTES.pop('br_canas_b'); BASES['br_canas_b'] = 'br_canas_b'   # otro encuadr
 VARIANTES.update({'es_psico_d': 'es_psico', 'es_psico_e': 'es_psico', 'es_psico_f': 'es_psico', 'es_bachata_d': 'es_bachata',
                   'br_canas_c': 'br_canas', 'br_insta_c': 'br_insta', 'es_padel_c': 'es_padel', 'es_ceramica_e': 'es_ceramica',
                   'br_club_c': 'br_club', 'br_paco_b': 'br_paco', 'es_banco_c': 'es_banco'})
+BASES.update({'br_insta2': 'br_insta2', 'br_running2': 'br_running2'})   # v3: móvil mirando a su cara; corre en la misma dirección que el grupo
+VARIANTES.update({'br_insta2_b': 'br_insta2', 'br_running2_b': 'br_running2'})
 VARIANTES.update({'es_psico_c': 'es_psico', 'es_bachata_c': 'es_bachata', 'es_ceramica_c': 'es_ceramica', 'es_ceramica_d': 'es_ceramica'})
 HASTA_Y = {}
 UMBRAL = {'br_insta_b': 22}
@@ -164,3 +166,13 @@ for nom, madre in EN_GESTO.items():
     a = np.asarray(Image.open(f'img/{nom}.jpg')).copy(); m = np.asarray(Image.open(f'img/{madre}.jpg'))
     a[-100:] = m[-100:]
     Image.fromarray(a).save(f'img/{nom}.jpg', quality=92)
+
+# --- parches a mano: en el yoga la IA dibujó dos pupilas en cada ojo (se borra la de la izquierda con el blanco del ojo)
+from PIL import ImageDraw
+PARCHES = {n: [(643, 1485, 15), (830, 1452, 15), (640, 1500, 18), (820, 1461, 12)] for n in ['br_yoga', 'br_yoga_b']}
+for n, ps in PARCHES.items():
+    im = Image.open(f'img/{n}.jpg').convert('RGB'); a = np.asarray(im); dr = ImageDraw.Draw(im)
+    for x, y, r in ps:
+        z = a[y - 30:y + 30, x - 30:x + 30].reshape(-1, 3); z = z[z.sum(1) > 600]
+        dr.ellipse((x - r, y - r, x + r, y + r), fill=tuple(int(v) for v in np.median(z, 0)))
+    im.save(f'img/{n}.jpg', quality=92)
