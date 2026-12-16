@@ -120,3 +120,6 @@ es_plan_k https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/
 esp_a https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_174049_6b61baba-645c-4c5d-8cb4-9b70653dd165.png
 esp_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_174049_3bd9bf18-2438-4b05-8137-ff2c20b911fa.png
 br_camiseta_b https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_174414_7c6635f0-7c4a-4dcc-ae79-b388a3948f99.png
+portada_pizarra https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_183100_d53997f1-a31c-468f-807b-3cf734f67851.png
+portada_queso https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_183113_9de05ebc-911e-47c8-8dca-9fb25036a518.png
+portada_comida https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261216_183119_3e5f324a-257d-4877-9abd-b21d45548500.png
