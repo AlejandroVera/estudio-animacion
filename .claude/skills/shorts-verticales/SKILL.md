@@ -393,3 +393,11 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   «SIN INTERESES»). Higgsfield: `generate_image_batch` y `jobs_wait` admiten como mucho 12 trabajos por llamada. Una cabeza en
   penumbra o a contraluz no pasa el filtro «magenta» de `preparar.py`: darle la caja de la boca a mano en `BOCAS`. Las citas
   de varios compañeros en un mismo plano: una edición de boca por persona (`_wk1/2/3`) y `hablan` con cada uno.
+- «Actividades» (chico rosa, 2026-12-16): 1) si un dibujo base sale con la boca del chico ya ABIERTA (y su edición «boca
+  abierta» también), no se gasta otra imagen: se cierra la boca por código (óvalo del color de la cabeza + una línea corta,
+  `crudo/es_banco_cerrada.png`) y el original abierto hace de capa de boca. 2) Una «variante» que la IA devuelve con OTRO
+  encuadre (las cañas: el bar enfrente) no se mezcla con la base (salen fantasmas): va como plano propio. 3) En el plan,
+  anclar con `T(palabra, n)`/`Hd` cada palabra que se repite («eso no cuenta» / «eso en el metro»): con la primera el
+  plano saltó 50 s hacia delante. 4) Los rótulos sin `t1` siguen puestos en las copias de los golpes de zoom y tapan
+  subtítulos de otro personaje: darles siempre `t1`. 5) Revelación de un personaje que se repite (Paco): cortes rápidos
+  con zoom 1,9-2 sobre él en cada escena anterior, en la palabra que la nombra.
