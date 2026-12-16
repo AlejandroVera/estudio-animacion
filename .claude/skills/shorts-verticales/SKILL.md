@@ -423,3 +423,9 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   arreglarlo sin perder las escenas: rehacer el maestro editándolo (solo el cuerpo), editar cada escena con ella + el
   maestro nuevo como 2.ª referencia («change ONLY his BODY BUILD to match the second image») y rehacer después sus
   gestos y bocas desde las escenas nuevas (los prompts anteriores se recuperan del registro de la sesión).
+- «Come mal» v3 («el chico tiene una estética distinta a la del personaje principal y se anima poco»): los pacientes y
+  demás gente de la nutri se dibujan con EL MISMO DISEÑO QUE ANA: cara redonda sencilla, ojos grandes redondos con
+  pupila de punto (sin gafas), nariz mínima, trazo fino de lápiz y colores planos sin sombreado, cabeza algo grande.
+  Pedirlo así en el maestro («EXACTLY the same simple cartoon style as the nutritionist…»), elegir el que no le pone gafas,
+  y editar cada escena con el maestro de 2.ª referencia. Y por plano del paciente: 2-3 gestos en sus palabras (rascarse
+  la nuca, encogerse en la báscula, jurar, morder con hilo de queso, silbar mirando al techo, leer la libreta…), no solo uno.

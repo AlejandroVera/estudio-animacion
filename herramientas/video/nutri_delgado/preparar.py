@@ -9,7 +9,9 @@ BASES = {n: n for n in ['es_consulta', 'es_hombro', 'es_lado', 'es_escucha', 'es
                          'br_hamburguesas', 'br_pizza', 'br_cama', 'br_sandwich', 'br_patatas', 'br_telefono', 'br_andando',
                          'br_gimnasio', 'br_movil', 'br_camiseta']}
 VARIANTES = {k: k[:-2] for k in ['es_escucha_b', 'es_hombro_b', 'br_pizza_b', 'br_hamburguesas_b', 'br_cama_b', 'br_patatas_b',
-                                  'br_telefono_b', 'br_andando_b', 'br_gimnasio_b', 'br_camiseta_b', 'br_bascula_b', 'es_final_b']}
+             'br_telefono_b', 'br_andando_b', 'br_gimnasio_b', 'br_camiseta_b', 'br_bascula_b', 'es_final_b',
+             'es_consulta_c', 'br_bascula_c', 'es_hombro_c', 'br_pizza_c', 'es_lado_b', 'es_escucha_c', 'es_libreta_b',
+             'br_sandwich_b', 'es_plan_b']}
 VARIANTES['es_consulta_pierna'] = 'es_consulta'
 CRUDO = {}
 ANA = {}

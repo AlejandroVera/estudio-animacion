@@ -52,27 +52,28 @@ H = lambda pal, n=0: T(pal, n) - c
 ANA_PIE = lambda *d: ana(*d, capa='es_ana')
 F = lambda pal, desde: Tt(pal, desde) - c
 CON = ['es_consulta', 'es_consulta_pierna']
+CONC = CON + ['es_consulta_c']
 P = [
     # «Me viene un paciente a consulta.»
-    esc('es_consulta', 0, ana(*CON, capa='es_consulta'), zoom=1.05, cy=0.5),
+    esc('es_consulta', 0, ana(*CONC, capa='es_consulta'), zoom=1.05, cy=0.5, cambios=[ch(H('consulta'), 'es_consulta_c')]),
     # «Quiere subir de peso. Sesenta kilos.»
-    esc('br_bascula', H('quiere'), zoom=1.05, cy=0.5, rotulos=[R(H('sesenta'), '60 KG', 300, 'rojo', 190)]),
+    esc('br_bascula', H('quiere'), zoom=1.05, cy=0.5, cambios=[ch(H('sesenta'), 'br_bascula_c')], rotulos=[R(H('sesenta'), '60 KG', 300, 'rojo', 190)]),
     # «Y me dice que no lo entiende, que él come muchísimo.»
-    esc('es_hombro', H('y'), zoom=1.05, cy=0.45, cambios=[ch(H('come'), 'es_hombro_b')]),
+    esc('es_hombro', H('y'), zoom=1.05, cy=0.45, cambios=[ch(H('entiende'), 'es_hombro_c'), ch(H('come'), 'es_hombro_b')]),
     # «Le pregunto qué es muchísimo.»
     esc('es_ana_ceja', H('le'), ANA_PIE('es_ana_ceja'), zoom=1.3, cy=0.36),
     # «El viernes, dos hamburguesas a medianoche.»
     esc('br_hamburguesas', H('el'), zoom=1.05, cy=0.5, alterna=alt(['br_hamburguesas', 'br_hamburguesas_b'], 0.4, desde=H('hamburguesas')),
         rotulos=[R(H('viernes'), 'ViERNES', 1720, 'negro', 140)]),
     # «El martes, una pizza familiar. Él solo. Con orgullo.»
-    esc('br_pizza', F('el', T('medianoche')), zoom=1.05, cy=0.5, cambios=[ch(H('orgullo'), 'br_pizza_b')],
+    esc('br_pizza', F('el', T('medianoche')), zoom=1.05, cy=0.5, alterna=alt(['br_pizza_c', 'br_pizza'], 0.5, desde=H('pizza'), hasta=H('orgullo')), cambios=[ch(H('orgullo'), 'br_pizza_b')],
         rotulos=[R(H('martes'), 'MARTES', 300, 'negro', 140, F('él', T('familiar'))), R(F('él', T('familiar')), 'ÉL SOLO', 300, 'rojo', 140)]),
     # «Vale. ¿Y el resto de la semana?»
-    esc('es_lado', H('vale'), ana('es_lado'), zoom=1.05, cy=0.5),
+    esc('es_lado', H('vale'), ana('es_lado', 'es_lado_b'), zoom=1.05, cy=0.5, cambios=[ch(H('resto'), 'es_lado_b')]),
     # «Silencio.»
     esc('es_escucha_b', H('silencio'), zoom=1.0, cy=0.5),
     # «Así que le pido que lo apunte todo. Siete días.»
-    esc('es_libreta', H('así'), ana('es_libreta'), zoom=1.05, cy=0.5, rotulos=[R(H('siete'), '7 DÍAS', 1720, 'rojo', 150)]),
+    esc('es_libreta', H('así'), ana('es_libreta', 'es_libreta_b'), zoom=1.05, cy=0.5, cambios=[ch(H('siete'), 'es_libreta_b')], rotulos=[R(H('siete'), '7 DÍAS', 1720, 'rojo', 150)]),
     # «Viernes, las hamburguesas.»
     esc('br_hamburguesas', H('viernes', 1), zoom=1.15, cy=0.42, alterna=alt(['br_hamburguesas', 'br_hamburguesas_b'], 0.35),
         rotulos=[R(H('viernes', 1), 'ViERNES', 1720, 'negro', 140)]),
@@ -81,7 +82,7 @@ P = [
         rotulos=[R(H('sábado'), 'SÁBADO 15:00', 300, 'negro', 120), R(H('sin'), 'SiN DESAYUNO', 1580, 'rojo', 110),
                  R(H('sin', 1), 'SiN COMiDA', 1730, 'rojo', 110)]),
     # «Domingo, medio sándwich.»
-    esc('br_sandwich', H('domingo'), zoom=1.05, cy=0.5, rotulos=[R(H('domingo'), 'DOMiNGO', 300, 'negro', 140), R(H('medio'), '½ SÁNDWiCH', 1720, 'rojo', 120)]),
+    esc('br_sandwich', H('domingo'), zoom=1.05, cy=0.5, cambios=[ch(H('sándwich') + 0.3, 'br_sandwich_b')], rotulos=[R(H('domingo'), 'DOMiNGO', 300, 'negro', 140), R(H('medio'), '½ SÁNDWiCH', 1720, 'rojo', 120)]),
     # «Lunes, unas patatas de bolsa porque no le dio tiempo.»
     esc('br_patatas', H('lunes'), zoom=1.05, cy=0.5, alterna=alt(['br_patatas', 'br_patatas_b'], 0.2),
         rotulos=[R(H('lunes'), 'LUNES', 300, 'negro', 140)]),
@@ -98,12 +99,12 @@ P = [
     esc('es_ana_dedo', F('en', T('gimnasio')), ANA_PIE('es_ana_dedo'), zoom=1.3, cy=0.36,
         rotulos=[R(H('neat'), 'NEAT', 1700, 'rojo', 220)]),
     # «Él lo llama "tener buen metabolismo".»
-    esc('es_escucha', F('él', T('neat')), {'PACIENTE': {'es_escucha': 'es_escucha_w'}}, zoom=1.0, cy=0.5),
+    esc('es_escucha', F('él', T('neat')), {'PACIENTE': {'es_escucha': 'es_escucha_w', 'es_escucha_c': 'es_escucha_w'}}, zoom=1.0, cy=0.5, cambios=[ch(H('tener'), 'es_escucha_c')]),
     # «No es que coma mucho. Es que come mal.»
     esc('es_ana_frente', F('no', T('metabolismo')), ANA_PIE('es_ana_frente', 'es_ana_senala'), zoom=1.3, cy=0.36,
         cambios=[ch(F('es', T('mucho')), 'es_ana_senala')], rotulos=[R(H('mal'), 'COME MAL', 1700, 'rojo', 160)]),
     # «Así que le pongo un plan. Cinco comidas al día, todos los días.»
-    esc('es_plan', F('así', T('mal')), ana('es_plan'), zoom=1.05, cy=0.5, rotulos=[R(H('cinco'), '5 COMiDAS AL DÍA', 1730, 'rojo', 110)]),
+    esc('es_plan', F('así', T('mal')), ana('es_plan', 'es_plan_b'), zoom=1.05, cy=0.5, cambios=[ch(H('cinco'), 'es_plan_b')], rotulos=[R(H('cinco'), '5 COMiDAS AL DÍA', 1730, 'rojo', 110)]),
     # «Y pesas tres días a la semana.»
     esc('br_gimnasio', F('y', T('cinco')), zoom=1.05, cy=0.5, alterna=alt(['br_gimnasio', 'br_gimnasio_b'], 0.45),
         rotulos=[R(H('pesas'), 'PESAS 3 DÍAS', 300, 'negro', 130)]),
