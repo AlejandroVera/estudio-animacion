@@ -57,3 +57,6 @@ es_modesto_k https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0Pur
 es_cinco_k https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261217_100358_cf2fcc7d-d17c-4a3a-b530-9b693a4956f6.png
 es_final_k https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261217_100407_14cc7237-034f-4beb-ad8d-d6ea104264fd.png
 es_movil_k https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261217_100407_0d352c5e-f348-4150-aa46-dd31e33cde27.png
+portada_polvo https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261217_111957_7cf7ddb4-0fd4-4b47-9a42-47a7e07a524a.png
+portada_pizarra https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261217_111954_2420692d-1a52-44ab-9c1c-d4f73e325611.png
+portada_mesa https://d8j0ntlcm91z4.cloudfront.net/user_3Lk5sYG3dk7BKN0IVCI3Z0PurFG/hf_20261217_111958_8d3905a4-8da7-454c-9f70-e59567147f9a.png
