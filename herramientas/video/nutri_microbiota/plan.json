@@ -1,0 +1,986 @@
+{
+ "alineacion": "voz/de.json",
+ "audio": "voz/de.mp3",
+ "vel_letra": 0.03,
+ "sin_recolor": [
+  "es_",
+  "br_"
+ ],
+ "subtitulos": {
+  "y": 230,
+  "tam": 80,
+  "max": 4,
+  "contorno": 14,
+  "mayusculas": true,
+  "cola": 0.2,
+  "colores": {
+   "PACIENTE": [
+    200,
+    160,
+    255
+   ]
+  },
+  "cambiar": {}
+ },
+ "duracion": 65.09,
+ "planos": [
+  {
+   "t0": 0,
+   "fondo": "img/es_bolso.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_bolso.jpg": [
+      "img/es_bolso_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 2.278,
+     "fondo": "img/es_bolso_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 2.922,
+   "fondo": "img/br_bote.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_bote.jpg",
+     "img/br_bote_b.jpg"
+    ],
+    "cada": 0.4,
+    "desde": 0,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 3.7929999999999997,
+     "vel": 0.015,
+     "texto": "75 iNGREDiENTES",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 5.2490000000000006,
+     "vel": 0.015,
+     "texto": "89 €/MES",
+     "x": 540,
+     "y": 1660,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 7.123,
+   "fondo": "img/es_pp_paciente.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "PACIENTE": {
+     "img/es_pp_paciente.jpg": [
+      "img/es_pp_paciente_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 8.285,
+     "fondo": "img/es_pp_paciente_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 9.039,
+   "fondo": "img/es_huele.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 10.096,
+     "fondo": "img/es_huele_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 11.027,
+   "fondo": "img/br_golf.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 11.792,
+     "fondo": "img/br_golf_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 12.852,
+   "fondo": "img/es_explica.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_explica.jpg": [
+      "img/es_explica_boca.png"
+     ],
+     "img/es_explica_b.jpg": [
+      "img/es_explica_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 17.156000000000002,
+     "fondo": "img/es_explica_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 15.838999999999999,
+     "vel": 0.015,
+     "texto": "SiN GASTAR PASTA",
+     "x": 540,
+     "y": 1680,
+     "color": "rojo",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 16.336000000000002,
+   "fondo": "img/es_explica.jpg",
+   "zoom": 1.35,
+   "cx": 0.62,
+   "cy": 0.3,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_explica.jpg": [
+      "img/es_explica_boca.png"
+     ],
+     "img/es_explica_b.jpg": [
+      "img/es_explica_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 17.156000000000002,
+     "fondo": "img/es_explica_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 15.838999999999999,
+     "vel": 0.015,
+     "texto": "SiN GASTAR PASTA",
+     "x": 540,
+     "y": 1680,
+     "color": "rojo",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 17.823,
+   "fondo": "img/es_uno.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_uno.jpg": [
+      "img/es_uno_boca.png"
+     ],
+     "img/es_uno_b.jpg": [
+      "img/es_uno_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 18.752000000000002,
+     "fondo": "img/es_uno_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 18.672000000000004,
+     "vel": 0.015,
+     "texto": "1. LEGUMBRES",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 19.593,
+   "fondo": "img/br_garbanzos.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 20.075000000000003,
+     "fondo": "img/br_garbanzos_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 21.149000000000004,
+     "vel": 0.015,
+     "texto": "0,80 €",
+     "x": 540,
+     "y": 300,
+     "color": "rojo",
+     "tam": 180,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 19.593,
+     "vel": 0.0005,
+     "texto": "1. LEGUMBRES",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 20.252000000000002,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 22.562,
+   "fondo": "img/br_bacterias.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_bacterias.jpg",
+     "img/br_bacterias_b.jpg"
+    ],
+    "cada": 0.35,
+    "desde": 0,
+    "hasta": 999
+   }
+  },
+  {
+   "t0": 25.637,
+   "fondo": "img/br_tapa.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 26.782,
+     "fondo": "img/br_tapa_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 28.098000000000003,
+   "fondo": "img/es_dos.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_dos.jpg": [
+      "img/es_dos_boca.png"
+     ],
+     "img/es_dos_b.jpg": [
+      "img/es_dos_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 29.431,
+     "fondo": "img/es_dos_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 28.968000000000004,
+     "vel": 0.015,
+     "texto": "2. VERDURAS DiSTiNTAS",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 74,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 30.327,
+   "fondo": "img/br_bacterias_var.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_bacterias_var.jpg",
+     "img/br_bacterias_var_b.jpg"
+    ],
+    "cada": 0.3,
+    "desde": 0,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 33.394999999999996,
+     "vel": 0.015,
+     "texto": "MÁS VARiEDAD",
+     "x": 540,
+     "y": 300,
+     "color": "verde",
+     "tam": 112,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 30.327,
+     "vel": 0.0005,
+     "texto": "2. VERDURAS DiSTiNTAS",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 74,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 30.683000000000003,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 34.25,
+   "fondo": "img/es_tres.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_tres.jpg": [
+      "img/es_tres_boca.png"
+     ],
+     "img/es_tres_b.jpg": [
+      "img/es_tres_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 35.93,
+     "fondo": "img/es_tres_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 34.836999999999996,
+     "vel": 0.015,
+     "texto": "3. YOGUR O KÉFiR",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 115,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 34.25,
+     "vel": 0.0005,
+     "texto": "MÁS VARiEDAD",
+     "x": 540,
+     "y": 300,
+     "color": "verde",
+     "tam": 112,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 34.974999999999994,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 36.585,
+   "fondo": "img/br_stanford.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 40.041,
+     "fondo": "img/br_stanford_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 36.747,
+     "vel": 0.015,
+     "texto": "STANFORD",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 38.028,
+     "vel": 0.015,
+     "texto": "10 SEMANAS",
+     "x": 540,
+     "y": 450,
+     "color": "rojo",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 41.681999999999995,
+   "fondo": "img/es_vaca.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_vaca.jpg": [
+      "img/es_vaca_boca.png"
+     ],
+     "img/es_vaca_b.jpg": [
+      "img/es_vaca_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 42.852,
+     "fondo": "img/es_vaca_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 41.832,
+     "vel": 0.015,
+     "texto": "SiN POLVOS",
+     "x": 540,
+     "y": 1600,
+     "color": "rojo",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 42.772,
+     "vel": 0.015,
+     "texto": "SiN VACA",
+     "x": 540,
+     "y": 1740,
+     "color": "rojo",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 43.922999999999995,
+   "fondo": "img/es_cuatro.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_cuatro.jpg": [
+      "img/es_cuatro_boca.png"
+     ],
+     "img/es_cuatro_b.jpg": [
+      "img/es_cuatro_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 45.958,
+     "fondo": "img/es_cuatro_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 45.133,
+     "vel": 0.015,
+     "texto": "4. iNTEGRAL",
+     "x": 540,
+     "y": 300,
+     "color": "verde",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 43.922999999999995,
+     "vel": 0.0005,
+     "texto": "SiN VACA",
+     "x": 540,
+     "y": 1740,
+     "color": "rojo",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 44.291999999999994,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 46.666999999999994,
+   "fondo": "img/es_modesto.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_modesto.jpg": [
+      "img/es_modesto_boca.png"
+     ],
+     "img/es_modesto_b.jpg": [
+      "img/es_modesto_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 48.0,
+     "fondo": "img/es_modesto_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 48.502,
+     "vel": 0.015,
+     "texto": "MiSMO PRECiO",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 48.208999999999996,
+   "fondo": "img/es_modesto_b.jpg",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.3,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_modesto.jpg": [
+      "img/es_modesto_boca.png"
+     ],
+     "img/es_modesto_b.jpg": [
+      "img/es_modesto_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "rotulos": [
+    {
+     "t0": 48.502,
+     "vel": 0.015,
+     "texto": "MiSMO PRECiO",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 49.236,
+   "fondo": "img/es_cinco.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_cinco.jpg": [
+      "img/es_cinco_boca.png"
+     ],
+     "img/es_cinco_b.jpg": [
+      "img/es_cinco_boca.png"
+     ]
+    }
+   },
+   "alterna": {
+    "imgs": [
+     "img/es_cinco.jpg",
+     "img/es_cinco_b.jpg"
+    ],
+    "cada": 0.3,
+    "desde": 0,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 49.876,
+     "vel": 0.015,
+     "texto": "5. MOVERSE",
+     "x": 540,
+     "y": 300,
+     "color": "verde",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 49.236,
+     "vel": 0.0005,
+     "texto": "MiSMO PRECiO",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 50.082,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 51.726,
+   "fondo": "img/es_sale.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 52.254,
+     "fondo": "img/es_sale_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 52.896,
+   "fondo": "img/es_movil.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_movil.jpg": [
+      "img/es_movil_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 53.498999999999995,
+     "fondo": "img/es_movil_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 54.208,
+   "fondo": "img/br_super.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 56.265,
+     "fondo": "img/br_super_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 55.534,
+     "vel": 0.015,
+     "texto": "PREMiUM",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 56.185,
+     "vel": 0.015,
+     "texto": "+COLÁGENO +CÚRCUMA",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 72,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 55.913999999999994,
+   "fondo": "img/br_super.jpg",
+   "zoom": 1.3,
+   "cx": 0.45,
+   "cy": 0.3,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 56.265,
+     "fondo": "img/br_super_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 55.534,
+     "vel": 0.015,
+     "texto": "PREMiUM",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 56.185,
+     "vel": 0.015,
+     "texto": "+COLÁGENO +CÚRCUMA",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 72,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 57.719,
+   "fondo": "img/br_precios.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 57.639,
+     "vel": 0.015,
+     "texto": "14 €/L",
+     "x": 310,
+     "y": 1500,
+     "color": "rojo",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 59.772,
+     "vel": 0.015,
+     "texto": "1,50 €",
+     "x": 780,
+     "y": 1500,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 60.781,
+   "fondo": "img/es_final.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_final.jpg": [
+      "img/es_final_boca.png"
+     ],
+     "img/es_final_b.jpg": [
+      "img/es_final_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 62.147999999999996,
+     "fondo": "img/es_final_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 60.781,
+     "vel": 0.0005,
+     "texto": "1,50 €",
+     "x": 780,
+     "y": 1500,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 61.262,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 62.547999999999995,
+   "fondo": "img/es_final_b.jpg",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.33,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_final.jpg": [
+      "img/es_final_boca.png"
+     ],
+     "img/es_final_b.jpg": [
+      "img/es_final_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "rotulos": [
+    {
+     "t0": 60.781,
+     "vel": 0.0005,
+     "texto": "1,50 €",
+     "x": 780,
+     "y": 1500,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 61.262,
+     "sigue": true
+    }
+   ],
+   "golpe": true
+  }
+ ]
+}

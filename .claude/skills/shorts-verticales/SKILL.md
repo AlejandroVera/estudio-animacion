@@ -437,3 +437,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   ffmpeg (`silenceremove` + `atrim` + fundido). ~30 efectos por minuto, casi ninguno repetido. Ritmo: pausas de la voz
   0,14 s tras punto y 0,07 tras coma (antes 0,2/0,1). Mirar los brazos también en las figuras DE ESPALDAS (en el espejo le
   faltaba uno) y que ningún rótulo tape cabezas, también las de un reflejo.
+- 2026-12-17 («Microbiota», nutri): en el plan, una palabra que sale dos veces en el guion («cinco» en «setenta y cinco» y en
+  «Cinco. Moverse») coloca el plano en la primera: mirar el listado de tiempos de `plan.py` y usar `H(palabra, n)`. Rótulos
+  largos (más de ~14 letras) con `tam` ≤ 75 o se salen por los lados. Las ediciones de Higgsfield siguen dando gafas a la
+  paciente aunque se pida quitarlas: si el pelo y la ropa ya la distinguen de Ana, se acepta. Coste: ~57 imágenes por 63 s.
