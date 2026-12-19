@@ -445,3 +445,6 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   mesa delante y la familia en otra detrás. Una cena familiar = UNA SOLA mesa larga vista desde la cabecera, Ana en el
   extremo cerca de cámara y la familia a los dos lados de la MISMA mesa («There is only ONE table in the whole picture»).
   Revisar en el maestro que no haya dos mesas antes de hacer escenas, gestos y bocas.
+  Y que Ana se siente CON ellos, no en la cabecera de espaldas a la familia («está de espaldas a todos, no tiene sentido»):
+  mesa larga vista de frente, Ana en el centro del lado del fondo entre su madre y su tía, todos mirando a cámara o
+  entre ellos; los planos cercanos de Ana son esa misma mesa más cerca, con la madre y la tía a los lados.

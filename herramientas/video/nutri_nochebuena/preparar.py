@@ -10,6 +10,8 @@ BASES = {n: n for n in ['es_cena', 'br_gamba', 'es_sello', 'es_contesta', 'es_ll
                          'br_silencio', 'es_apaga', 'es_turron', 'es_mirada', 'es_tia', 'es_final']}
 VARIANTES = {n + '_b': n for n in BASES}
 VARIANTES['br_polvoron_c'] = 'br_polvoron'
+VARIANTES.pop('es_tia_b')      # sin uso (era de la cena anterior)
+VARIANTES.pop('es_turron_b')   # sin uso (era de la cena anterior)
 VARIANTES.pop('br_jamon_b')        # el de perfil es otro dibujo entero: va como base
 BASES['br_jamon_b'] = 'br_jamon_b'
 CRUDO = {}

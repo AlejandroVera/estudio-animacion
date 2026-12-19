@@ -47,9 +47,9 @@
   {
    "t0": 0,
    "fondo": "img/es_cena.jpg",
-   "zoom": 1.05,
+   "zoom": 1.45,
    "cx": 0.5,
-   "cy": 0.5,
+   "cy": 0.48,
    "bocas": {},
    "habla": true,
    "hablan": {
@@ -249,8 +249,8 @@
    "t0": 16.454,
    "fondo": "img/br_gamba_b.jpg",
    "zoom": 1.3,
-   "cx": 0.45,
-   "cy": 0.42,
+   "cx": 0.6,
+   "cy": 0.4,
    "bocas": {},
    "habla": false,
    "rotulos": [
@@ -887,7 +887,7 @@
    "fondo": "img/es_turron.jpg",
    "zoom": 1.35,
    "cx": 0.5,
-   "cy": 0.25,
+   "cy": 0.33,
    "bocas": {},
    "habla": false,
    "cambios": [],
@@ -896,9 +896,9 @@
   {
    "t0": 61.019,
    "fondo": "img/es_mirada.jpg",
-   "zoom": 1.05,
+   "zoom": 1.55,
    "cx": 0.5,
-   "cy": 0.5,
+   "cy": 0.47,
    "bocas": {},
    "habla": false,
    "cambios": [

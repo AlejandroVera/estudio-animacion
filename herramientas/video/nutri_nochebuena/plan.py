@@ -53,7 +53,7 @@ ANA_PIE = lambda *d: ana(*d, capa='es_ana')
 F = lambda pal, desde: Tt(pal, desde) - c
 P = [
     # «En la última Nochebuena me siento a cenar y me vibra el móvil.»
-    esc('es_cena', 0, ana('es_cena', 'es_cena_b', capa='es_cena'), zoom=1.05, cambios=[ch(H('vibra'), 'es_cena_b')]),
+    esc('es_cena', 0, ana('es_cena', 'es_cena_b', capa='es_cena'), zoom=1.45, cy=0.48, cambios=[ch(H('vibra'), 'es_cena_b')]),
     # «Una foto de una gamba. Sin hola ni feliz Navidad. La gamba y debajo: ¿Puedo?»
     esc('br_gamba', H('una'), zoom=1.05, rotulos=[R(H('sin'), 'SiN HOLA', 1700, 'rojo', 130)]),
     # «Resulta que ahora los nutricionistas autorizamos gambas.»
@@ -108,7 +108,7 @@ P = [
     # «Cojo un trozo de turrón, abro la boca y se calla la mesa.»
     esc('es_turron', H('cojo'), zoom=1.05),
     # «Mi madre, mi tía, mis primos, todos mirándome.»
-    esc('es_mirada', F('mi', 61.0), zoom=1.05, cambios=[ch(H('todos'), 'es_mirada_b')]),
+    esc('es_mirada', F('mi', 61.0), zoom=1.55, cy=0.47, cambios=[ch(H('todos'), 'es_mirada_b')]),
     # «Y dice mi tía: ¿Pero tú eso lo puedes comer?»
     esc('es_tia', F('y', 64.0), {'TIA': {'es_tia': 'es_tia'}}, zoom=1.05),
     # remate: Ana con el turrón, mirando a cámara
@@ -125,7 +125,7 @@ for i, q in enumerate(P[:-1]):
         if falta > 0:
             n = dict(r, t0=sig['t0'], t1=sig['t0'] + falta + 0.25, vel=0.0005, sigue=True)
             sig.setdefault('rotulos', []).append(n)
-GOLPES = [(F('la', 6.0), 1.45, 0.5, 0.42), (H('misma'), 1.35, 0.5, 0.5), (H('comed'), 1.3, 0.5, 0.36), (H('calla'), 1.35, 0.5, 0.25), (H('pero'), 1.3, 0.45, 0.42)]
+GOLPES = [(F('la', 6.0), 1.45, 0.5, 0.42), (H('misma'), 1.35, 0.5, 0.5), (H('comed'), 1.3, 0.5, 0.36), (H('calla'), 1.35, 0.5, 0.33), (H('pero'), 1.3, 0.6, 0.4)]
 nuevos = []
 for t, z, gx, gy in GOLPES:
     base = [p for p in P if p['t0'] <= t][-1]
