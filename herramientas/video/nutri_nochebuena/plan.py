@@ -55,14 +55,14 @@ P = [
     # «En la última Nochebuena me siento a cenar y me vibra el móvil.»
     esc('es_cena', 0, ana('es_cena', 'es_cena_b', capa='es_cena'), zoom=1.45, cy=0.48, cambios=[ch(H('vibra'), 'es_cena_b')]),
     # «Una foto de una gamba. Sin hola ni feliz Navidad. La gamba y debajo: ¿Puedo?»
-    esc('br_gamba', H('una'), zoom=1.05, rotulos=[R(H('sin'), 'SiN HOLA', 1700, 'rojo', 130)]),
+    esc('br_gamba', H('una'), zoom=1.05, cambios=[ch(H('puedo'), 'br_gamba_p')], rotulos=[R(H('sin'), 'SiN HOLA', 1700, 'rojo', 130)]),
     # «Resulta que ahora los nutricionistas autorizamos gambas.»
     esc('es_sello', H('resulta'), ana('es_sello', 'es_sello_b', capa='es_sello'), zoom=1.05, cambios=[ch(H('autorizamos'), 'es_sello_b')],
         rotulos=[R(H('gambas', 0) + 0.15, 'GAMBA AUTORiZADA', 300, 'verde', 92)]),
     # «Le digo que sí, que cene tranquila.»
     esc('es_contesta', H('le'), ana('es_contesta', 'es_contesta_b', capa='es_contesta'), zoom=1.05, cambios=[ch(H('tranquila'), 'es_contesta_b')]),
     # «Y me manda otra. ¿Y esta? Es la misma gamba, pero desde el otro lado.»
-    esc('br_gamba_b', F('y', 13.0), zoom=1.05, rotulos=[R(H('misma'), 'LA MiSMA', 300, 'negro', 140)]),
+    esc('br_gamba_b', F('y', 13.0), zoom=1.05, cambios=[ch(H('esta'), 'br_gamba_b_p')], rotulos=[R(H('misma'), 'LA MiSMA', 300, 'negro', 140)]),
     # «A las nueve y media ya tengo a seis pacientes retransmitiéndome la cena.»
     esc('es_lluvia', F('a', 17.5), ana('es_lluvia', capa='es_lluvia'), zoom=1.05, cambios=[ch(H('retransmitiéndome'), 'es_lluvia_b')],
         rotulos=[R(H('nueve'), '21:30', 300, 'negro', 150), R(H('seis'), '6 PACiENTES', 1700, 'rojo', 120)]),
@@ -125,7 +125,7 @@ for i, q in enumerate(P[:-1]):
         if falta > 0:
             n = dict(r, t0=sig['t0'], t1=sig['t0'] + falta + 0.25, vel=0.0005, sigue=True)
             sig.setdefault('rotulos', []).append(n)
-GOLPES = [(F('la', 6.0), 1.45, 0.5, 0.42), (H('misma'), 1.35, 0.5, 0.5), (H('comed'), 1.3, 0.5, 0.36), (H('calla'), 1.35, 0.5, 0.33), (H('pero'), 1.3, 0.6, 0.4)]
+GOLPES = [(F('la', 6.0), 1.45, 0.5, 0.42), (H('misma'), 1.35, 0.5, 0.5), (H('comed'), 1.3, 0.5, 0.36), (H('calla'), 1.35, 0.5, 0.33), (H('pero'), 1.3, 0.45, 0.42)]
 nuevos = []
 for t, z, gx, gy in GOLPES:
     base = [p for p in P if p['t0'] <= t][-1]

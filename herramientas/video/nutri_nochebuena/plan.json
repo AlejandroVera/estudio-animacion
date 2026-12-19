@@ -77,6 +77,12 @@
    "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "cambios": [
+    {
+     "t": 7.486000000000001,
+     "fondo": "img/br_gamba_p.jpg"
+    }
+   ],
    "rotulos": [
     {
      "t0": 4.263,
@@ -100,6 +106,12 @@
    "cy": 0.42,
    "bocas": {},
    "habla": false,
+   "cambios": [
+    {
+     "t": 7.486000000000001,
+     "fondo": "img/br_gamba_p.jpg"
+    }
+   ],
    "rotulos": [
     {
      "t0": 4.263,
@@ -114,7 +126,6 @@
      "caja": true
     }
    ],
-   "cambios": [],
    "golpe": true
   },
   {
@@ -205,6 +216,12 @@
    "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "cambios": [
+    {
+     "t": 14.559,
+     "fondo": "img/br_gamba_b_p.jpg"
+    }
+   ],
    "rotulos": [
     {
      "t0": 15.695,
@@ -222,12 +239,13 @@
   },
   {
    "t0": 15.775,
-   "fondo": "img/br_gamba_b.jpg",
+   "fondo": "img/br_gamba_b_p.jpg",
    "zoom": 1.35,
    "cx": 0.5,
    "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "cambios": [],
    "rotulos": [
     {
      "t0": 15.695,
@@ -242,17 +260,17 @@
      "caja": true
     }
    ],
-   "cambios": [],
    "golpe": true
   },
   {
    "t0": 16.454,
-   "fondo": "img/br_gamba_b.jpg",
+   "fondo": "img/br_gamba_b_p.jpg",
    "zoom": 1.3,
-   "cx": 0.6,
-   "cy": 0.4,
+   "cx": 0.45,
+   "cy": 0.42,
    "bocas": {},
    "habla": false,
+   "cambios": [],
    "rotulos": [
     {
      "t0": 15.695,
@@ -267,7 +285,6 @@
      "caja": true
     }
    ],
-   "cambios": [],
    "golpe": true
   },
   {
