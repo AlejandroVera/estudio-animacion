@@ -441,3 +441,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   «Cinco. Moverse») coloca el plano en la primera: mirar el listado de tiempos de `plan.py` y usar `H(palabra, n)`. Rótulos
   largos (más de ~14 letras) con `tam` ≤ 75 o se salen por los lados. Las ediciones de Higgsfield siguen dando gafas a la
   paciente aunque se pida quitarlas: si el pelo y la ropa ya la distinguen de Ana, se acepta. Coste: ~57 imágenes por 63 s.
+- 2026-12-19 («Nochebuena», nutri: «en una cena familiar solo hay una mesa»): el maestro de la cena salía con Ana en una
+  mesa delante y la familia en otra detrás. Una cena familiar = UNA SOLA mesa larga vista desde la cabecera, Ana en el
+  extremo cerca de cámara y la familia a los dos lados de la MISMA mesa («There is only ONE table in the whole picture»).
+  Revisar en el maestro que no haya dos mesas antes de hacer escenas, gestos y bocas.
