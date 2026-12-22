@@ -205,3 +205,6 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   pedir «nobody overlaps anybody» y el saludo con la mano bien alta; 3) la segunda imagen donde alguien SE VA no se pega
   como variante (copiando solo lo que cambia quedaba su sombra flotando): se usa la imagen entera; 4) los relojes tienen
   que marcar la hora que dice el chiste (20 h a la semana = sale a la una, no a las dos).
+- «El final es algo abrupto»: no cortar a un gag EN MEDIO de la frase del remate. La frase entera en el plano fijo, ~0,5 s de
+  silencio, el gag (2-3 s), vuelta al plano fijo con la mirada a cámara ~3 s y un fundido a negro de 0,7 s (imagen y
+  sonido, con ffmpeg `fade`/`afade` sobre el vídeo con efectos).

@@ -69,18 +69,19 @@ P = [
                       G(L[9] - c, L[10] - c, E, 'e_juntas'),                        # «Por lo que pone el contrato.»
                       G(L[9] - c, L[10] - c, R, 'r_barbilla'),
                       G(L[10] - c, L[11] - c, R, 'r_dedo'),                         # «¿Y si viene una inspección?»
-                      G(L[11] - c, Tt('trabajas', L[11]) - c, E, 'e_hombros')]),   # «Ese día…»
-    esc('br_inspeccion', Tt('trabajas', L[11]) - c, cambios=[ch(FN[11] + 0.7, 'br_inspeccion_b')]),   # «…trabajas veinte»: se va a las dos
-    charla(FN[11] + 1.6, [G(FN[11] + 1.6, 99, R, 'r_camara')]),                     # él mira a cámara, serio
+                      G(L[11] - c, Tt('trabajas', L[11]) - c, E, 'e_hombros'),   # «Ese día…»
+                      G(Tt('trabajas', L[11]) - c, FN[11] + 0.6, E, 'e_presenta')]),   # «…trabajas veinte», tan tranquila
+    esc('br_inspeccion', FN[11] + 0.6, cambios=[ch(FN[11] + 2.3, 'br_inspeccion_b')]),   # él se va saludando; luego el inspector marca el visto bueno
+    charla(FN[11] + 3.6, [G(FN[11] + 3.6, 99, R, 'r_camara')]),                     # vuelta a la sala: él mira a cámara, serio
 ]
-FIN = FN[-1] + 3.6
+FIN = FN[-1] + 6.8
 EF = [[L[3] - 0.12, 'whoosh', -16], [L[3], 'tictac', -14, 1.0],
       [FN[3] + 0.15, 'teclado', -12, 1.15],
       [L[5] - 0.12, 'whoosh2', -18], [L[6] - 0.12, 'whoosh', -18], [L[7] - 0.12, 'whoosh2', -18],
       [Tt('el', L[7]) - 0.12, 'whoosh', -16], [Tt('final', L[7]) - 0.05, 'suspiro', -20, 0.8],
       [L[8] - 0.12, 'whoosh2', -18],
-      [Tt('trabajas', L[11]) - 0.12, 'whoosh', -16], [FN[11] + 0.7, 'boli', -12, 1.0],
-      [FN[11] + 1.5, 'whoosh2', -18], [FN[11] + 1.8, 'sting', -14]]
+      [FN[11] + 0.48, 'whoosh', -16], [FN[11] + 2.3, 'boli', -12, 1.0],
+      [FN[11] + 3.48, 'whoosh2', -18], [FN[11] + 4.0, 'sting', -14]]
 json.dump({'nivel': -24, 'efectos': [[round(e[0], 2)] + e[1:] for e in sorted(EF)]}, open('efectos/efectos.json', 'w'))
 json.dump({'alineacion': 'voz/co.json', 'audio': 'voz/co.mp3', 'vel_letra': 0.03, 'sin_recolor': ['es_', 'br_'],
            'subtitulos': {'y': 250, 'tam': 88, 'max': 3, 'contorno': 14, 'mayusculas': True, 'cola': 0.15,
