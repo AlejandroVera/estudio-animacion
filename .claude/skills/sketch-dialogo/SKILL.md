@@ -205,6 +205,8 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   pedir «nobody overlaps anybody» y el saludo con la mano bien alta; 3) la segunda imagen donde alguien SE VA no se pega
   como variante (copiando solo lo que cambia quedaba su sombra flotando): se usa la imagen entera; 4) los relojes tienen
   que marcar la hora que dice el chiste (20 h a la semana = sale a la una, no a las dos).
-- «El final es algo abrupto»: no cortar a un gag EN MEDIO de la frase del remate. La frase entera en el plano fijo, ~0,5 s de
-  silencio, el gag (2-3 s), vuelta al plano fijo con la mirada a cámara ~3 s y un fundido a negro de 0,7 s (imagen y
-  sonido, con ffmpeg `fade`/`afade` sobre el vídeo con efectos).
+- «El final es algo abrupto» y luego «el clip final sigue entrando raro»: 1) no cortar a un gag EN MEDIO de la frase del
+  remate; 2) NO volver del gag al plano fijo si el gag es la MISMA sala con otro encuadre (parece un salto de imagen) o
+  si en el gag él se ha ido (vuelve a estar sentado). Lo que funcionó: la frase entera en el plano fijo, él mira a cámara
+  SIN cortar (capa `r_camara`, ~1,6 s), y el gag como cierre (2 dibujos) con fundido a negro de 0,7 s (imagen y sonido,
+  ffmpeg `fade`/`afade` sobre el vídeo con efectos).

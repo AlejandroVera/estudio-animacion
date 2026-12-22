@@ -26,7 +26,7 @@
    ]
   }
  },
- "duracion": 32.12,
+ "duracion": 31.32,
  "planos": [
   {
    "t0": 0,
@@ -326,14 +326,20 @@
     },
     {
      "t0": 23.994000000000003,
-     "t1": 25.92,
+     "t1": 27.52,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_presenta.png"
+    },
+    {
+     "t0": 25.67,
+     "t1": 27.52,
+     "quien": "ROSA",
+     "img": "img/cv_r_camara.png"
     }
    ]
   },
   {
-   "t0": 25.92,
+   "t0": 27.52,
    "fondo": "img/br_inspeccion.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -342,47 +348,8 @@
    "habla": false,
    "cambios": [
     {
-     "t": 27.62,
+     "t": 29.22,
      "fondo": "img/br_inspeccion_b.jpg"
-    }
-   ]
-  },
-  {
-   "t0": 28.92,
-   "fondo": "img/es_charla.jpg",
-   "zoom": 1.15,
-   "cx": 0.5,
-   "cy": 0.56,
-   "hablan": {
-    "ROSA": {
-     "img/es_charla.jpg": [
-      "img/cv_rboca.png"
-     ]
-    },
-    "ENTREVISTADORA": {
-     "img/es_charla.jpg": [
-      "img/cv_eboca.png"
-     ]
-    }
-   },
-   "vivas": {
-    "ENTREVISTADORA": {
-     "habla": [],
-     "escucha": [],
-     "parpadeo": "img/cv_e_parp.png"
-    },
-    "ROSA": {
-     "habla": [],
-     "escucha": [],
-     "parpadeo": "img/cv_r_parp.png"
-    }
-   },
-   "gestos": [
-    {
-     "t0": 28.92,
-     "t1": 99,
-     "quien": "ROSA",
-     "img": "img/cv_r_camara.png"
     }
    ]
   }
