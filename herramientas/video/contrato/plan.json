@@ -26,7 +26,7 @@
    ]
   }
  },
- "duracion": 28.15,
+ "duracion": 28.92,
  "planos": [
   {
    "t0": 0,
@@ -242,14 +242,14 @@
    "gestos": [
     {
      "t0": 14.704,
-     "t1": 15.702,
+     "t1": 15.749,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_dedo.png"
     }
    ]
   },
   {
-   "t0": 15.702,
+   "t0": 15.749,
    "fondo": "img/br_sobre.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -258,13 +258,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 16.596,
+     "t": 16.643,
      "fondo": "img/br_sobre_b.jpg"
     }
    ]
   },
   {
-   "t0": 17.48,
+   "t0": 18.254,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.15,
    "cx": 0.5,
@@ -295,39 +295,39 @@
    },
    "gestos": [
     {
-     "t0": 17.48,
-     "t1": 19.033,
+     "t0": 18.254,
+     "t1": 19.808000000000003,
      "quien": "ROSA",
      "img": "img/cv_r_barbilla.png"
     },
     {
-     "t0": 19.033,
-     "t1": 21.063000000000002,
+     "t0": 19.808000000000003,
+     "t1": 21.838,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_juntas.png"
     },
     {
-     "t0": 19.033,
-     "t1": 21.063000000000002,
+     "t0": 19.808000000000003,
+     "t1": 21.838,
      "quien": "ROSA",
      "img": "img/cv_r_barbilla.png"
     },
     {
-     "t0": 21.063000000000002,
-     "t1": 22.663,
+     "t0": 21.838,
+     "t1": 23.437,
      "quien": "ROSA",
      "img": "img/cv_r_dedo.png"
     },
     {
-     "t0": 22.663,
-     "t1": 23.220000000000002,
+     "t0": 23.437,
+     "t1": 23.994000000000003,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_hombros.png"
     }
    ]
   },
   {
-   "t0": 23.220000000000002,
+   "t0": 23.994000000000003,
    "fondo": "img/br_inspeccion.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -336,13 +336,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 25.246,
+     "t": 26.02,
      "fondo": "img/br_inspeccion_b.jpg"
     }
    ]
   },
   {
-   "t0": 26.146,
+   "t0": 26.92,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.15,
    "cx": 0.5,
@@ -373,7 +373,7 @@
    },
    "gestos": [
     {
-     "t0": 26.146,
+     "t0": 26.92,
      "t1": 99,
      "quien": "ROSA",
      "img": "img/cv_r_camara.png"
