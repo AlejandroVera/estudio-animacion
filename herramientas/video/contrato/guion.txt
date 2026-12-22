@@ -1,0 +1,14 @@
+# voz ENTREVISTADORA h2cd3gvcqTp3m65Dysk7
+# voz ROSA t9LRTh3y1ioN00e9wsNh
+ROSA: ¿Y el contrato cómo sería?
+ENTREVISTADORA: A media jornada. Veinte horas semanales.
+ROSA: Ah, vale. ¿Y el horario?
+ENTREVISTADORA: De nueve a seis.
+ROSA: Eso son cuarenta.
+ENTREVISTADORA: Sí, pero en el contrato pone veinte. Es más flexible para todos.
+ROSA: ¿Y cobro cuarenta?
+ENTREVISTADORA: Veinte en nómina. El resto, en mano, a final de mes.
+ROSA: ¿Y cotizo por cuarenta?
+ENTREVISTADORA: Por lo que pone el contrato.
+ROSA: ¿Y si viene una inspección?
+ENTREVISTADORA: Ese día trabajas veinte.
