@@ -56,7 +56,7 @@ P = [
                G(L[2] - c, Tt('y', L[2]) - c, R, 'r_asiente'),                      # «Ah, vale.»
                G(Tt('y', L[2]) - c, L[3] - c, R, 'r_dedo')]),                       # «¿Y el horario?»
     esc('br_reloj', L[3] - c, cambios=[ch(T('seis') - c, 'br_reloj_b')]),          # «De nueve a seis»: el reloj gira
-    esc('es_cuentas', FN[3] + 0.15, cambios=[ch(L[4] - c, 'es_cuentas_b2')],          # (echa cuentas) y levanta la vista
+    esc('es_cuentas', FN[3] + 0.15, cambios=[ch(L[4] - c, 'es_cuentas_b2')], alterna=alt('es_cuentas', 'es_cuentas_t', 0.13, L[4] - c),          # (echa cuentas) y levanta la vista
         hablan={R: {'es_cuentas_b2': 'es_cuentas_b2'}}),                               # «Eso son cuarenta.»
     charla(L[5] - c, [G(L[5] - c, Tt('en', L[5]) - c, E, 'e_palma'),               # «Sí, pero…»
                       G(Tt('en', L[5]) - c, Tt('es', L[5]) - c, E, 'e_carpeta'),    # «en el contrato pone veinte»
@@ -75,7 +75,7 @@ P = [
 ]
 FIN = FN[-1] + 3.6
 EF = [[L[3] - 0.12, 'whoosh', -16], [L[3], 'tictac', -14, 1.0],
-      [FN[3] + 0.2, 'teclado', -12, 0.9],
+      [FN[3] + 0.15, 'teclado', -12, 1.15],
       [L[5] - 0.12, 'whoosh2', -18], [L[6] - 0.12, 'whoosh', -18], [L[7] - 0.12, 'whoosh2', -18],
       [Tt('el', L[7]) - 0.12, 'whoosh', -16], [Tt('final', L[7]) - 0.05, 'suspiro', -20, 0.8],
       [L[8] - 0.12, 'whoosh2', -18],

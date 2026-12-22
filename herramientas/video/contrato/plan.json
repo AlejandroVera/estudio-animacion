@@ -126,7 +126,15 @@
      "t": 8.381,
      "fondo": "img/es_cuentas_b2.jpg"
     }
-   ]
+   ],
+   "alterna": {
+    "imgs": [
+     "img/es_cuentas.jpg",
+     "img/es_cuentas_t.jpg"
+    ],
+    "cada": 0.13,
+    "hasta": 8.381
+   }
   },
   {
    "t0": 9.600999999999999,

@@ -11,3 +11,4 @@ es_cuentas_b2 bxmGYAS5Y2
 br_inspeccion2 XmnS7PgBfo
 es_cuentas_b2k Cqd629DEEy
 br_inspeccion2_b UP5dIoLwny
+es_cuentas_t dtzgAY7XSL
