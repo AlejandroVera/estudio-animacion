@@ -56,8 +56,8 @@ P = [
                G(L[2] - c, Tt('y', L[2]) - c, R, 'r_asiente'),                      # «Ah, vale.»
                G(Tt('y', L[2]) - c, L[3] - c, R, 'r_dedo')]),                       # «¿Y el horario?»
     esc('br_reloj', L[3] - c, cambios=[ch(T('seis') - c, 'br_reloj_b')]),          # «De nueve a seis»: el reloj gira
-    esc('es_cuentas', FN[3] + 0.15, cambios=[ch(L[4] - c, 'es_cuentas_b')],          # (echa cuentas) y levanta la vista
-        hablan={R: {'es_cuentas_b': 'es_cuentas_b'}}),                               # «Eso son cuarenta.»
+    esc('es_cuentas', FN[3] + 0.15, cambios=[ch(L[4] - c, 'es_cuentas_b2')],          # (echa cuentas) y levanta la vista
+        hablan={R: {'es_cuentas_b2': 'es_cuentas_b2'}}),                               # «Eso son cuarenta.»
     charla(L[5] - c, [G(L[5] - c, Tt('en', L[5]) - c, E, 'e_palma'),               # «Sí, pero…»
                       G(Tt('en', L[5]) - c, Tt('es', L[5]) - c, E, 'e_carpeta'),    # «en el contrato pone veinte»
                       G(Tt('es', L[5]) - c, L[6] - c, E, 'e_abre'),                 # «es más flexible para todos»

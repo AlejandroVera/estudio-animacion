@@ -5,9 +5,9 @@ import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
 
-BASES = {n: n for n in ['br_reloj', 'es_cuentas', 'br_sobre', 'br_inspeccion']}
-VARIANTES = {'br_reloj_b': 'br_reloj', 'es_cuentas_b': 'es_cuentas', 'br_sobre_b': 'br_sobre', 'br_inspeccion_b': 'br_inspeccion'}
-BOCAS = {'es_cuentas_b': ('es_cuentas_bk', (0.35, 0.62, 0.40, 0.56))}
+BASES = {'br_reloj': 'br_reloj', 'es_cuentas': 'es_cuentas', 'br_sobre': 'br_sobre', 'br_inspeccion': 'br_inspeccion2', 'br_inspeccion_b': 'br_inspeccion2_b'}
+VARIANTES = {'br_reloj_b': 'br_reloj', 'es_cuentas_b2': 'es_cuentas', 'br_sobre_b': 'br_sobre'}  # br_inspeccion_b entera: él ya no está (copiando solo lo que cambia quedaba su sombra)
+BOCAS = {'es_cuentas_b2': ('es_cuentas_b2k', (0.35, 0.62, 0.40, 0.56))}
 
 
 def carga(n, tam=None):

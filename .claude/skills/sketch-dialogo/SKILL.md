@@ -196,3 +196,12 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
 - Al pedir una variante de un gag con el chico dentro, insistir en «EXACTLY one magenta character»: la roca
   salió con dos chicos rosas.
 - Una frase que se dice «en voz baja» se iguala 4 dB por debajo (`igualar.py`).
+
+## Lecciones de «Media jornada» (`herramientas/video/contrato/`, 2026-12-22, hecho en Magnific: Higgsfield sin créditos)
+- Reutiliza el plano fijo, las capas de gesto y el primer plano de «La entrevista»: solo se dibujan los gags (9 imágenes).
+- «Tiene fallos, revísalo entero»: 1) al pedir «deja de teclear y apoya la mano» la IA dibujó un brazo que salía del
+  hombro contrario y cruzaba el cuerpo: para una reacción, cambiar SOLO los ojos y dejar las manos como estaban;
+  2) en un gag con tres personas, la mano con la que él decía adiós quedaba encima de la entrevistadora y parecía suya:
+  pedir «nobody overlaps anybody» y el saludo con la mano bien alta; 3) la segunda imagen donde alguien SE VA no se pega
+  como variante (copiando solo lo que cambia quedaba su sombra flotando): se usa la imagen entera; 4) los relojes tienen
+  que marcar la hora que dice el chiste (20 h a la semana = sale a la una, no a las dos).

@@ -116,15 +116,15 @@
    "habla": true,
    "hablan": {
     "ROSA": {
-     "img/es_cuentas_b.jpg": [
-      "img/es_cuentas_b_boca.png"
+     "img/es_cuentas_b2.jpg": [
+      "img/es_cuentas_b2_boca.png"
      ]
     }
    },
    "cambios": [
     {
      "t": 8.381,
-     "fondo": "img/es_cuentas_b.jpg"
+     "fondo": "img/es_cuentas_b2.jpg"
     }
    ]
   },

@@ -7,3 +7,7 @@ es_cuentas_b O6rBmVRynm
 br_sobre_b JN1XtpoOq4
 br_inspeccion_b p8AjSLiehw
 es_cuentas_bk SybDou0Ub8
+es_cuentas_b2 bxmGYAS5Y2
+br_inspeccion2 XmnS7PgBfo
+es_cuentas_b2k Cqd629DEEy
+br_inspeccion2_b UP5dIoLwny
