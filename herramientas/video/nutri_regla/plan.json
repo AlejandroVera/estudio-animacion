@@ -600,6 +600,15 @@
    "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/anat_prisa.jpg",
+     "img/anat_prisa2.jpg"
+    ],
+    "cada": 0.2,
+    "desde": 0,
+    "hasta": 999
+   },
    "rotulos": [
     {
      "t0": 42.772999999999996,
@@ -611,16 +620,17 @@
      "tam": 120,
      "centro": true,
      "fijo": true,
-     "caja": true
+     "caja": true,
+     "t1": 43.41799999999999
     }
    ]
   },
   {
    "t0": 43.437999999999995,
-   "fondo": "img/anat_prisa.jpg",
-   "zoom": 1.3,
-   "cx": 0.5,
-   "cy": 0.42,
+   "fondo": "img/anat_mal.jpg",
+   "zoom": 1.6,
+   "cx": 0.52,
+   "cy": 0.24,
    "bocas": {},
    "habla": false,
    "seguido": true,
@@ -636,20 +646,6 @@
      "centro": true,
      "fijo": true,
      "caja": true
-    },
-    {
-     "t0": 43.437999999999995,
-     "vel": 0.0005,
-     "texto": "CON PRiSA",
-     "x": 540,
-     "y": 300,
-     "color": "negro",
-     "tam": 120,
-     "centro": true,
-     "fijo": true,
-     "caja": true,
-     "t1": 44.30799999999999,
-     "sigue": true
     }
    ]
   },
@@ -661,6 +657,15 @@
    "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/anat_colon.jpg",
+     "img/anat_colon2.jpg"
+    ],
+    "cada": 0.45,
+    "desde": 0,
+    "hasta": 999
+   },
    "rotulos": [
     {
      "t0": 46.596,
@@ -692,13 +697,25 @@
   },
   {
    "t0": 47.561,
-   "fondo": "img/anat_prisa.jpg",
-   "zoom": 1.2,
+   "fondo": "img/anat_tiempo.jpg",
+   "zoom": 1.05,
    "cx": 0.5,
-   "cy": 0.55,
+   "cy": 0.5,
    "bocas": {},
    "habla": false,
    "rotulos": [
+    {
+     "t0": 48.028999999999996,
+     "vel": 0.015,
+     "texto": "NO LE DA TiEMPO",
+     "x": 540,
+     "y": 300,
+     "color": "rojo",
+     "tam": 100,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
     {
      "t0": 47.561,
      "vel": 0.0005,
@@ -731,6 +748,22 @@
     {
      "t": 50.281,
      "fondo": "img/br_ida3_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 48.83,
+     "vel": 0.0005,
+     "texto": "NO LE DA TiEMPO",
+     "x": 540,
+     "y": 300,
+     "color": "rojo",
+     "tam": 100,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 49.653999999999996,
+     "sigue": true
     }
    ]
   },
@@ -768,12 +801,21 @@
      ],
      "img/es_juez_len.jpg": [
       "img/es_juez_boca.png"
+     ],
+     "img/es_juez_golpe.jpg": [
+      "img/es_juez_boca.png"
+     ],
+     "img/es_juez_pan_golpe.jpg": [
+      "img/es_juez_boca.png"
+     ],
+     "img/es_juez_len_golpe.jpg": [
+      "img/es_juez_boca.png"
      ]
     }
    },
    "cambios": [
     {
-     "t": 54.60999999999999,
+     "t": 54.17999999999999,
      "fondo": "img/es_juez_golpe.jpg"
     },
     {
@@ -781,8 +823,16 @@
      "fondo": "img/es_juez_pan.jpg"
     },
     {
+     "t": 56.089999999999996,
+     "fondo": "img/es_juez_pan_golpe.jpg"
+    },
+    {
      "t": 56.844,
      "fondo": "img/es_juez_len.jpg"
+    },
+    {
+     "t": 57.772,
+     "fondo": "img/es_juez_len_golpe.jpg"
     }
    ],
    "rotulos": [

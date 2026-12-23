@@ -461,3 +461,8 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   «Se escuchan voces de fondo»: no eran palabras de la voz (transcrito entero) sino efectos con gente o respiraciones
   (aplauso de público, suspiro de otra persona, cubiertos de restaurante con murmullo). En la nutri, nada de efectos con
   voces humanas.
+- «La regla» v4 («los clips del intestino son muy estáticos, no pasa nada; cuando dice inocente tiene que tocar el mazo
+  siempre»): en una explicación anatómica cada frase necesita su VARIACIÓN que cuente lo que pasa: el contenido bajando
+  (dos dibujos alternando 0,2 s), el órgano con carita agobiada en «mal», el agua saliendo por la pared (alternando 0,45 s),
+  un despertador en «no le da tiempo». No alternar un dibujo con cara/objeto con otro sin él (parpadea). Y un gag que se
+  repite (el juicio) repite su golpe en CADA ocasión: un dibujo de mazo abajo por acusado, en la palabra, con su sonido.

@@ -8,7 +8,7 @@ from scipy import ndimage as ndi
 BASES = {n: n for n in ['br_ida3', 'br_corre', 'br_plato', 'anat_base', 'es_libreta', 'br_rueda', 'br_banio', 'es_pp', 'br_calendario',
                          'es_lentejas', 'es_carrera', 'anat_colon', 'es_juez', 'br_carcel', 'es_dieta', 'es_ninguna', 'es_final']}
 VARIANTES = {n + '_b': n for n in BASES if n not in ('br_ida3', 'anat_base', 'anat_colon', 'es_juez', 'br_rueda')}
-VARIANTES.update({'br_ida3_c': 'br_ida3', 'br_ida3_b': 'br_ida3', 'br_corre_p': 'br_corre', 'br_corre_c': 'br_corre', 'br_rueda_1': 'br_rueda', 'br_rueda_2': 'br_rueda', 'br_rueda_3': 'br_rueda', 'es_juez_pan': 'es_juez',
+VARIANTES.update({'anat_prisa2': 'anat_colon', 'anat_mal': 'anat_colon', 'anat_tiempo': 'anat_colon', 'anat_colon2': 'anat_colon', 'es_juez_pan_golpe': 'es_juez', 'es_juez_len_golpe': 'es_juez', 'br_ida3_c': 'br_ida3', 'br_ida3_b': 'br_ida3', 'br_corre_p': 'br_corre', 'br_corre_c': 'br_corre', 'br_rueda_1': 'br_rueda', 'br_rueda_2': 'br_rueda', 'br_rueda_3': 'br_rueda', 'es_juez_pan': 'es_juez',
                   'es_juez_len': 'es_juez', 'es_juez_golpe': 'es_juez', 'anat_aprieta': 'anat_base', 'anat_prosta': 'anat_base',
                   'anat_salpica': 'anat_base', 'anat_cae': 'anat_base', 'anat_intaprieta': 'anat_base', 'anat_prisa': 'anat_colon'})
 CRUDO = {}
@@ -17,7 +17,7 @@ HASTA_Y = {}
 DENTRO = {}
 DESDE_Y = {}
 DESDE_X = {}
-ENTERA = {'br_ida3_c', 'anat_aprieta', 'anat_prosta', 'anat_salpica', 'anat_cae', 'anat_intaprieta', 'anat_prisa'}   # dibujos de anatomía: entera, alineada
+ENTERA = {'anat_prisa2', 'anat_mal', 'anat_tiempo', 'anat_colon2', 'br_ida3_c', 'anat_aprieta', 'anat_prosta', 'anat_salpica', 'anat_cae', 'anat_intaprieta', 'anat_prisa'}   # dibujos de anatomía: entera, alineada
 # boca: capa -> (dibujo con la boca abierta, caja donde buscarla o None = el cambio más grande del dibujo)
 BOCAS = {'es_pp': ('es_pp_k', None), 'es_juez': ('es_juez_boca', None), 'es_carrera': ('es_carrera_boca', None),
          'es_ninguna': ('es_ninguna_boca', None), 'es_libreta': ('es_libreta_boca', (0.6, 0.92, 0.33, 0.52)),

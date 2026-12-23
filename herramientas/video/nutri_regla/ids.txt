@@ -55,3 +55,9 @@ br_ida4 79kkKdQJAL
 br_ida3_p 6AgggJHiJO
 br_ida3_c rgCCC5kxtc
 br_ida3_b u5BBBEXQLD
+anat_prisa2 6AgwyB6iJO
+anat_mal LwQqkc2swO
+anat_colon2 LwQqkMnswO
+anat_tiempo yixsUvwPW9
+es_juez_pan_golpe KLvCFMokqp
+es_juez_len_golpe 8acVe30IrU

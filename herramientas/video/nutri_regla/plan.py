@@ -94,21 +94,25 @@ P = [
     esc('anat_salpica', F('y', 36.4), zoom=1.35, cx=0.68, cy=0.5, rotulos=[R(H('intestino'), 'iNTESTiNO', 1700, 'negro', 120)]),
     # «Le cae encima y también aprieta.»
     esc('anat_cae', F('le', 39.4), zoom=1.05, alterna=alt(['anat_cae', 'anat_intaprieta'], 0.28, desde=H('aprieta'))),
-    # «Y el intestino, con prisa, trabaja como todos. Mal.»
-    esc('anat_prisa', F('y', 41.4), zoom=1.05, rotulos=[R(H('prisa'), 'CON PRiSA', 300, 'negro', 120)]),
-    esc('anat_prisa', H('trabaja'), zoom=1.3, cy=0.42, seguido=True, rotulos=[R(H('mal'), 'MAL', 1700, 'rojo', 200)]),
-    # «Lo suyo es ir sacando el agua poco a poco.»
-    esc('anat_colon', H('lo', 1), zoom=1.05, rotulos=[R(H('poco'), 'POCO A POCO', 1700, 'verde', 120)]),
-    # «Pero no le da tiempo.»
-    esc('anat_prisa', H('pero'), zoom=1.2, cy=0.55),
+    # «Y el intestino, con prisa, trabaja como todos. Mal.»: el contenido baja a toda prisa (dos dibujos alternando)
+    esc('anat_prisa', F('y', 41.4), zoom=1.05, alterna=alt(['anat_prisa', 'anat_prisa2'], 0.2), rotulos=[R(H('prisa'), 'CON PRiSA', 300, 'negro', 120, t1=H('trabaja') - 0.02)]),
+    # «trabaja como todos. Mal.»: el intestino, agobiado y sudando
+    esc('anat_mal', H('trabaja'), zoom=1.6, cx=0.52, cy=0.24, seguido=True,
+        rotulos=[R(H('mal'), 'MAL', 1700, 'rojo', 200)]),
+    # «Lo suyo es ir sacando el agua poco a poco.»: las gotitas salen por la pared (dos dibujos alternando despacio)
+    esc('anat_colon', H('lo', 1), zoom=1.05, alterna=alt(['anat_colon', 'anat_colon2'], 0.45), rotulos=[R(H('poco'), 'POCO A POCO', 1700, 'verde', 120)]),
+    # «Pero no le da tiempo.»: suena el despertador, el agua se queda dentro
+    esc('anat_tiempo', H('pero'), zoom=1.05,
+        rotulos=[R(H('tiempo'), 'NO LE DA TiEMPO', 300, 'rojo', 100)]),
     # «Así que sale antes y sale blando.»
     esc('br_ida3', H('así'), zoom=1.05, cambios=[ch(H('antes'), 'br_ida3_c'), ch(H('blando'), 'br_ida3_b')]),
     # «Se queda callada.»
     # «Me dice: ¿Entonces la leche?»
     esc('es_pp', F('se', 50.5), pac('es_pp'), zoom=1.12),
     # «Inocente. ¿Y el pan? Inocente. ¿Y las lentejas?»
-    esc('es_juez', H('inocente'), ana('es_juez', 'es_juez_pan', 'es_juez_len', capa='es_juez'), zoom=1.05,
-        cambios=[ch(H('inocente') + 0.55, 'es_juez_golpe'), ch(F('y', 54.4), 'es_juez_pan'), ch(F('y', 56.4), 'es_juez_len')],
+    esc('es_juez', H('inocente'), ana('es_juez', 'es_juez_pan', 'es_juez_len', 'es_juez_golpe', 'es_juez_pan_golpe', 'es_juez_len_golpe', capa='es_juez'), zoom=1.05,
+        cambios=[ch(H('inocente') + 0.12, 'es_juez_golpe'), ch(F('y', 54.4), 'es_juez_pan'), ch(H('inocente', 1) + 0.12, 'es_juez_pan_golpe'),
+                 ch(F('y', 56.4), 'es_juez_len'), ch(H('lentejas', 2) + 0.45, 'es_juez_len_golpe')],
         rotulos=[R(H('inocente'), 'iNOCENTE', 1560, 'verde', 120, t1=F('y', 54.4), x=330), R(H('inocente', 1), 'iNOCENTE', 1560, 'verde', 120, t1=F('y', 56.4), x=330)]),
     # «Tres meses de condena, las pobres.»
     esc('br_carcel', H('tres', 1), zoom=1.05, cambios=[ch(H('pobres'), 'br_carcel_b')], rotulos=[R(H('condena'), '3 MESES', 1700, 'rojo', 140)]),
@@ -157,7 +161,7 @@ EF += [[0.05, 'pasos', -18], [H('baño'), 'portazo', -18], [H('útero'), 'tripas
        [H('baño', 1) - 0.1, 'cisterna', -18], [H('veintiocho'), 'lapiz', -16],
        [H('apretar'), 'muelle', -18], [H('prostaglandinas'), 'magia', -18],
        [H('salpica'), 'plof', -14], [H('aprieta'), 'tripas', -18], [H('prisa'), 'zoom', -18], [H('mal'), 'error', -16],
-       [H('agua'), 'agua', -20], [H('blando'), 'portazo', -16], [H('callada'), 'grillos', -20], [H('inocente') + 0.55, 'mazo', -12],
+       [H('agua'), 'agua', -20], [H('blando'), 'portazo', -16], [H('callada'), 'grillos', -20], [H('inocente') + 0.12, 'mazo', -12], [H('inocente', 1) + 0.12, 'mazo', -12], [H('lentejas', 2) + 0.45, 'mazo', -12], [H('tiempo'), 'alarma', -20],
        [H('condena'), 'cadenas', -16], [H('mando') + 0.15, 'boli', -16], [H('nada', 1) + 0.3, 'trombon', -18, 1.2]]
 json.dump({'nivel': -24, 'efectos': [[round(e[0], 2)] + e[1:] for e in sorted(EF)]}, open('efectos/efectos.json', 'w'))
 json.dump({'alineacion': 'voz/re.json', 'audio': 'voz/re.mp3', 'vel_letra': 0.03, 'sin_recolor': ['es_', 'br_'],
