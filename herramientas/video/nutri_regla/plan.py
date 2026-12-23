@@ -53,10 +53,9 @@ ANA_PIE = lambda *d: ana(*d, capa='es_ana')
 D = T('esta') - 4.89   # los «desde» se escribieron con la voz antes de rehacer el gancho
 F = lambda pal, desde: Tt(pal, desde + D) - c
 P = [
-    # «¿Por qué con la regla vas tanto más al baño?»
-    esc('br_corre', 0, zoom=1.05, alterna=alt(['br_corre', 'br_corre_p'], 0.17, hasta=H('regla')),
-        cambios=[ch(H('regla'), 'br_corre_c'), ch(H('vas'), 'br_corre_p'), ch(H('tanto'), 'br_corre'), ch(H('más'), 'br_corre_p'), ch(H('baño'), 'br_corre_b')]),
-    # «No es lo que has comido.»
+    # «Si con la regla vas mucho más al baño,»
+    esc('br_ida3', 0, zoom=1.05, cambios=[ch(H('regla'), 'br_ida3_c'), ch(H('mucho'), 'br_ida3'), ch(H('baño'), 'br_ida3_b')]),
+    # «no es por lo que has comido.»
     esc('br_plato', H('no'), zoom=1.05, alterna=alt(['br_plato', 'br_plato_b'], 0.35)),
     # «Es tu útero.»
     esc('anat_base', H('es', 1), zoom=1.05, alterna=alt(['anat_base', 'anat_aprieta'], 0.3, desde=H('útero')),
@@ -103,8 +102,7 @@ P = [
     # «Pero no le da tiempo.»
     esc('anat_prisa', H('pero'), zoom=1.2, cy=0.55),
     # «Así que sale antes y sale blando.»
-    esc('br_corre', H('así'), zoom=1.05, alterna=alt(['br_corre', 'br_corre_p'], 0.17, hasta=H('antes')),
-        cambios=[ch(H('antes'), 'br_corre_c'), ch(H('blando'), 'br_corre_b')]),
+    esc('br_ida3', H('así'), zoom=1.05, cambios=[ch(H('antes'), 'br_ida3_c'), ch(H('blando'), 'br_ida3_b')]),
     # «Se queda callada.»
     # «Me dice: ¿Entonces la leche?»
     esc('es_pp', F('se', 50.5), pac('es_pp'), zoom=1.12),
@@ -156,11 +154,11 @@ for i, p in enumerate(P):
         EF.append([p['t0'] - 0.08, 'whoosh' if i % 2 else 'whoosh2', -20])
 EF += [[0.05, 'pasos', -18], [H('baño'), 'portazo', -18], [H('útero'), 'tripas', -16], [H('libreta'), 'papel', -18],
        [H('tres'), 'flash', -16], [H('leche'), 'pop', -16], [H('pan'), 'whoosh2', -18], [H('lentejas'), 'tarro', -16],
-       [H('baño', 1) - 0.1, 'cisterna', -18], [H('arroz') + 0.45, 'suspiro', -18], [H('veintiocho'), 'lapiz', -16],
-       [H('apretar'), 'muelle', -18], [H('prostaglandinas'), 'magia', -18], [H('carrera'), 'aplauso', -22],
+       [H('baño', 1) - 0.1, 'cisterna', -18], [H('veintiocho'), 'lapiz', -16],
+       [H('apretar'), 'muelle', -18], [H('prostaglandinas'), 'magia', -18],
        [H('salpica'), 'plof', -14], [H('aprieta'), 'tripas', -18], [H('prisa'), 'zoom', -18], [H('mal'), 'error', -16],
        [H('agua'), 'agua', -20], [H('blando'), 'portazo', -16], [H('callada'), 'grillos', -20], [H('inocente') + 0.55, 'mazo', -12],
-       [H('condena'), 'cadenas', -16], [H('mando') + 0.15, 'boli', -16], [H('todo'), 'cubiertos', -18], [H('nada', 1) + 0.3, 'trombon', -18, 1.2]]
+       [H('condena'), 'cadenas', -16], [H('mando') + 0.15, 'boli', -16], [H('nada', 1) + 0.3, 'trombon', -18, 1.2]]
 json.dump({'nivel': -24, 'efectos': [[round(e[0], 2)] + e[1:] for e in sorted(EF)]}, open('efectos/efectos.json', 'w'))
 json.dump({'alineacion': 'voz/re.json', 'audio': 'voz/re.mp3', 'vel_letra': 0.03, 'sin_recolor': ['es_', 'br_'],
            'subtitulos': {'y': 230, 'tam': 80, 'max': 4, 'contorno': 14, 'mayusculas': True, 'cola': 0.2, 'colores': {'PACIENTE': [200, 160, 255]}, 'cambiar': {}},

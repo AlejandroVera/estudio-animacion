@@ -455,3 +455,9 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   Si los planos usan anclas en segundos (`F(pal, desde)`), sumarles el desfase del gancho nuevo. Y «le falta animación»
   en el primer plano: una carrera necesita dos pasos alternando cada 0,17 s (mismo cuerpo, solo cambian las piernas) y
   un gesto en la palabra clave (cara de retortijón en «regla»).
+  Segunda vuelta («la primera frase sigue mal locutada, igual hay que cambiar la frase»): Sofía (multilingual v2) baja el
+  tono al final de las preguntas casi siempre (8 tomas, entre -8 y +0,6). Si el gancho es una pregunta y no suena bien,
+  REESCRIBIRLO como afirmación («Si con la regla vas mucho más al baño, no es por lo que has comido. Es tu útero.»).
+  «Se escuchan voces de fondo»: no eran palabras de la voz (transcrito entero) sino efectos con gente o respiraciones
+  (aplauso de público, suspiro de otra persona, cubiertos de restaurante con murmullo). En la nutri, nada de efectos con
+  voces humanas.
