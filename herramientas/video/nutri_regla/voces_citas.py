@@ -77,8 +77,11 @@ def tope(t):
     return 0.06
 F = int(0.012 * SR)
 cortes = []
+INTRO = json.load(open('voz/re_v2.json')).get('intro_fin', 0)   # el gancho, con sus pausas, no se recorta
 for p, q in zip(nuevas, nuevas[1:]):
     lim = tope(p['texto'])
+    if q['inicio'] < INTRO:
+        continue
     if q['inicio'] - p['fin'] > lim + 0.02:
         a0 = p['fin'] + lim / 2
         cortes.append((a0, q['inicio'] - lim / 2))

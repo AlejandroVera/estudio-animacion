@@ -448,3 +448,10 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   Y que Ana se siente CON ellos, no en la cabecera de espaldas a la familia («está de espaldas a todos, no tiene sentido»):
   mesa larga vista de frente, Ana en el centro del lado del fondo entre su madre y su tía, todos mirando a cámara o
   entre ellos; los planos cercanos de Ana son esa misma mesa más cerca, con la madre y la tía a los lados.
+- «La regla y el baño» (nutri, «la locución está mal al comienzo»): la pregunta del gancho («¿Por qué con la regla vas tanto
+  más al baño?») salía acelerada y cayendo de tono (-7 semitonos con `tono.py`), sin sonar a pregunta. El gancho se rehace
+  aparte SIN atempo, con comas que marquen la frase («¿Por qué, con la regla, vas…?») y <break> entre frases, 4 tomas, y se
+  elige la que más sube al final (`nutri_regla/empalme_intro.py`); `voces_citas.py` no recorta pausas antes de `intro_fin`.
+  Si los planos usan anclas en segundos (`F(pal, desde)`), sumarles el desfase del gancho nuevo. Y «le falta animación»
+  en el primer plano: una carrera necesita dos pasos alternando cada 0,17 s (mismo cuerpo, solo cambian las piernas) y
+  un gesto en la palabra clave (cara de retortijón en «regla»).

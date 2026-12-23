@@ -50,10 +50,12 @@ def pac(*dibs, capa=None):
 
 H = lambda pal, n=0: T(pal, n) - c
 ANA_PIE = lambda *d: ana(*d, capa='es_ana')
-F = lambda pal, desde: Tt(pal, desde) - c
+D = T('esta') - 4.89   # los «desde» se escribieron con la voz antes de rehacer el gancho
+F = lambda pal, desde: Tt(pal, desde + D) - c
 P = [
     # «¿Por qué con la regla vas tanto más al baño?»
-    esc('br_corre', 0, zoom=1.05, cambios=[ch(H('baño'), 'br_corre_b')]),
+    esc('br_corre', 0, zoom=1.05, alterna=alt(['br_corre', 'br_corre_p'], 0.17, hasta=H('regla')),
+        cambios=[ch(H('regla'), 'br_corre_c'), ch(H('vas'), 'br_corre_p'), ch(H('tanto'), 'br_corre'), ch(H('más'), 'br_corre_p'), ch(H('baño'), 'br_corre_b')]),
     # «No es lo que has comido.»
     esc('br_plato', H('no'), zoom=1.05, alterna=alt(['br_plato', 'br_plato_b'], 0.35)),
     # «Es tu útero.»
@@ -101,7 +103,8 @@ P = [
     # «Pero no le da tiempo.»
     esc('anat_prisa', H('pero'), zoom=1.2, cy=0.55),
     # «Así que sale antes y sale blando.»
-    esc('br_corre', H('así'), zoom=1.05, cambios=[ch(H('blando'), 'br_corre_b')]),
+    esc('br_corre', H('así'), zoom=1.05, alterna=alt(['br_corre', 'br_corre_p'], 0.17, hasta=H('antes')),
+        cambios=[ch(H('antes'), 'br_corre_c'), ch(H('blando'), 'br_corre_b')]),
     # «Se queda callada.»
     # «Me dice: ¿Entonces la leche?»
     esc('es_pp', F('se', 50.5), pac('es_pp'), zoom=1.12),

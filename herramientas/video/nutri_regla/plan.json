@@ -22,7 +22,7 @@
   },
   "cambiar": {}
  },
- "duracion": 68.01,
+ "duracion": 69.53,
  "planos": [
   {
    "t0": 0,
@@ -32,15 +32,40 @@
    "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_corre.jpg",
+     "img/br_corre_p.jpg"
+    ],
+    "cada": 0.17,
+    "desde": 0,
+    "hasta": 0.857
+   },
    "cambios": [
     {
-     "t": 1.9939999999999998,
+     "t": 0.857,
+     "fondo": "img/br_corre_c.jpg"
+    },
+    {
+     "t": 1.3559999999999999,
+     "fondo": "img/br_corre_p.jpg"
+    },
+    {
+     "t": 1.577,
+     "fondo": "img/br_corre.jpg"
+    },
+    {
+     "t": 1.8439999999999999,
+     "fondo": "img/br_corre_p.jpg"
+    },
+    {
+     "t": 2.134,
      "fondo": "img/br_corre_b.jpg"
     }
    ]
   },
   {
-   "t0": 2.605,
+   "t0": 3.086,
    "fondo": "img/br_plato.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -58,7 +83,7 @@
    }
   },
   {
-   "t0": 3.788,
+   "t0": 4.654000000000001,
    "fondo": "img/anat_base.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -71,12 +96,12 @@
      "img/anat_aprieta.jpg"
     ],
     "cada": 0.3,
-    "desde": 4.117,
+    "desde": 5.0600000000000005,
     "hasta": 999
    },
    "rotulos": [
     {
-     "t0": 4.037,
+     "t0": 4.98,
      "vel": 0.015,
      "texto": "ÚTERO",
      "x": 540,
@@ -86,12 +111,12 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 5.091000000000001
+     "t1": 6.614000000000001
     }
    ]
   },
   {
-   "t0": 5.111000000000001,
+   "t0": 6.634,
    "fondo": "img/es_libreta.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -107,13 +132,13 @@
    },
    "cambios": [
     {
-     "t": 6.5680000000000005,
+     "t": 8.091,
      "fondo": "img/es_libreta_b.jpg"
     }
    ]
   },
   {
-   "t0": 7.321000000000001,
+   "t0": 8.844,
    "fondo": "img/br_rueda.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -122,7 +147,7 @@
    "habla": false,
    "rotulos": [
     {
-     "t0": 8.636999999999999,
+     "t0": 10.16,
      "vel": 0.015,
      "texto": "SOSPECHOSOS",
      "x": 540,
@@ -136,7 +161,7 @@
    ]
   },
   {
-   "t0": 9.766,
+   "t0": 11.289,
    "fondo": "img/br_rueda.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -146,21 +171,21 @@
    "seguido": true,
    "cambios": [
     {
-     "t": 10.654,
+     "t": 12.177,
      "fondo": "img/br_rueda_1.jpg"
     },
     {
-     "t": 12.392999999999999,
+     "t": 13.916,
      "fondo": "img/br_rueda_2.jpg"
     },
     {
-     "t": 13.959999999999999,
+     "t": 15.482999999999999,
      "fondo": "img/br_rueda_3.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 9.860999999999999,
+     "t0": 11.383999999999999,
      "vel": 0.015,
      "texto": "OCTUBRE",
      "x": 540,
@@ -170,10 +195,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 11.517
+     "t1": 13.04
     },
     {
-     "t0": 11.437,
+     "t0": 12.959999999999999,
      "vel": 0.015,
      "texto": "NOViEMBRE",
      "x": 540,
@@ -183,10 +208,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 13.123999999999999
+     "t1": 14.647
     },
     {
-     "t0": 13.043999999999999,
+     "t0": 14.567,
      "vel": 0.015,
      "texto": "DiCiEMBRE",
      "x": 540,
@@ -198,7 +223,7 @@
      "caja": true
     },
     {
-     "t0": 9.766,
+     "t0": 11.289,
      "vel": 0.0005,
      "texto": "SOSPECHOSOS",
      "x": 540,
@@ -208,13 +233,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 10.201999999999998,
+     "t1": 11.725,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 14.866999999999999,
+   "t0": 16.39,
    "fondo": "img/br_banio.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -223,13 +248,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 16.296000000000003,
+     "t": 17.819000000000003,
      "fondo": "img/br_banio_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 15.645999999999999,
+     "t0": 17.169000000000004,
      "vel": 0.015,
      "texto": "2 DÍAS AL MES",
      "x": 540,
@@ -243,7 +268,7 @@
    ]
   },
   {
-   "t0": 17.367,
+   "t0": 18.89,
    "fondo": "img/es_pp.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -259,13 +284,13 @@
    },
    "cambios": [
     {
-     "t": 19.834,
+     "t": 21.357,
      "fondo": "img/es_pp_b.jpg"
     }
    ]
   },
   {
-   "t0": 20.243000000000002,
+   "t0": 21.766000000000002,
    "fondo": "img/br_calendario.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -274,13 +299,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 21.632,
+     "t": 23.155,
      "fondo": "img/br_calendario_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 21.552000000000003,
+     "t0": 23.075000000000003,
      "vel": 0.015,
      "texto": "CADA 28 DÍAS",
      "x": 540,
@@ -294,7 +319,7 @@
    ]
   },
   {
-   "t0": 22.736,
+   "t0": 24.259,
    "fondo": "img/es_lentejas.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -313,13 +338,13 @@
    },
    "cambios": [
     {
-     "t": 24.175,
+     "t": 25.698,
      "fondo": "img/es_lentejas_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 22.736,
+     "t0": 24.259,
      "vel": 0.0005,
      "texto": "CADA 28 DÍAS",
      "x": 540,
@@ -329,13 +354,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 23.132,
+     "t1": 24.655,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 24.175,
+   "t0": 25.698,
    "fondo": "img/es_lentejas_b.jpg",
    "zoom": 1.35,
    "cx": 0.62,
@@ -355,7 +380,7 @@
    "cambios": [],
    "rotulos": [
     {
-     "t0": 22.736,
+     "t0": 24.259,
      "vel": 0.0005,
      "texto": "CADA 28 DÍAS",
      "x": 540,
@@ -365,14 +390,14 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 23.132,
+     "t1": 24.655,
      "sigue": true
     }
    ],
    "golpe": true
   },
   {
-   "t0": 25.016000000000002,
+   "t0": 26.539,
    "fondo": "img/es_ninguna_b.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -388,7 +413,7 @@
    }
   },
   {
-   "t0": 26.004,
+   "t0": 27.527,
    "fondo": "img/anat_base.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -401,12 +426,12 @@
      "img/anat_aprieta.jpg"
     ],
     "cada": 0.3,
-    "desde": 27.8,
+    "desde": 29.323,
     "hasta": 999
    },
    "rotulos": [
     {
-     "t0": 27.720000000000002,
+     "t0": 29.243000000000002,
      "vel": 0.015,
      "texto": "APRiETA",
      "x": 540,
@@ -420,7 +445,7 @@
    ]
   },
   {
-   "t0": 28.422,
+   "t0": 29.945,
    "fondo": "img/anat_aprieta.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -429,13 +454,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 29.206,
+     "t": 30.729000000000003,
      "fondo": "img/anat_prosta.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 30.654000000000003,
+     "t0": 32.177,
      "vel": 0.015,
      "texto": "PROSTAGLANDiNAS",
      "x": 540,
@@ -447,7 +472,7 @@
      "caja": true
     },
     {
-     "t0": 28.422,
+     "t0": 29.945,
      "vel": 0.0005,
      "texto": "APRiETA",
      "x": 540,
@@ -457,13 +482,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 29.225,
+     "t1": 30.748,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 31.892000000000003,
+   "t0": 33.415,
    "fondo": "img/es_carrera.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -479,13 +504,13 @@
    },
    "cambios": [
     {
-     "t": 33.653,
+     "t": 35.175999999999995,
      "fondo": "img/es_carrera_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 31.892000000000003,
+     "t0": 33.415,
      "vel": 0.0005,
      "texto": "PROSTAGLANDiNAS",
      "x": 540,
@@ -495,13 +520,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 32.279,
+     "t1": 33.802,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 34.135,
+   "t0": 35.658,
    "fondo": "img/anat_prosta.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -510,13 +535,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 35.672999999999995,
+     "t": 37.196,
      "fondo": "img/anat_salpica.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 35.183,
+     "t0": 36.705999999999996,
      "vel": 0.015,
      "texto": "DE MÁS",
      "x": 540,
@@ -530,7 +555,7 @@
    ]
   },
   {
-   "t0": 36.403999999999996,
+   "t0": 37.927,
    "fondo": "img/anat_salpica.jpg",
    "zoom": 1.35,
    "cx": 0.68,
@@ -539,7 +564,7 @@
    "habla": false,
    "rotulos": [
     {
-     "t0": 37.496,
+     "t0": 39.019,
      "vel": 0.015,
      "texto": "iNTESTiNO",
      "x": 540,
@@ -551,7 +576,7 @@
      "caja": true
     },
     {
-     "t0": 36.403999999999996,
+     "t0": 37.927,
      "vel": 0.0005,
      "texto": "DE MÁS",
      "x": 540,
@@ -561,13 +586,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 36.673,
+     "t1": 38.196,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 39.406,
+   "t0": 40.928999999999995,
    "fondo": "img/anat_cae.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -580,12 +605,12 @@
      "img/anat_intaprieta.jpg"
     ],
     "cada": 0.28,
-    "desde": 40.637,
+    "desde": 42.16,
     "hasta": 999
    }
   },
   {
-   "t0": 41.358,
+   "t0": 42.881,
    "fondo": "img/anat_prisa.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -594,7 +619,7 @@
    "habla": false,
    "rotulos": [
     {
-     "t0": 42.318,
+     "t0": 43.841,
      "vel": 0.015,
      "texto": "CON PRiSA",
      "x": 540,
@@ -608,7 +633,7 @@
    ]
   },
   {
-   "t0": 42.983,
+   "t0": 44.506,
    "fondo": "img/anat_prisa.jpg",
    "zoom": 1.3,
    "cx": 0.5,
@@ -618,7 +643,7 @@
    "seguido": true,
    "rotulos": [
     {
-     "t0": 44.226,
+     "t0": 45.749,
      "vel": 0.015,
      "texto": "MAL",
      "x": 540,
@@ -630,7 +655,7 @@
      "caja": true
     },
     {
-     "t0": 42.983,
+     "t0": 44.506,
      "vel": 0.0005,
      "texto": "CON PRiSA",
      "x": 540,
@@ -640,13 +665,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 43.852999999999994,
+     "t1": 45.376,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 44.873999999999995,
+   "t0": 46.397,
    "fondo": "img/anat_colon.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -655,7 +680,7 @@
    "habla": false,
    "rotulos": [
     {
-     "t0": 46.141,
+     "t0": 47.664,
      "vel": 0.015,
      "texto": "POCO A POCO",
      "x": 540,
@@ -667,7 +692,7 @@
      "caja": true
     },
     {
-     "t0": 44.873999999999995,
+     "t0": 46.397,
      "vel": 0.0005,
      "texto": "MAL",
      "x": 540,
@@ -677,13 +702,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 45.671,
+     "t1": 47.194,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 47.105999999999995,
+   "t0": 48.629,
    "fondo": "img/anat_prisa.jpg",
    "zoom": 1.2,
    "cx": 0.5,
@@ -692,7 +717,7 @@
    "habla": false,
    "rotulos": [
     {
-     "t0": 47.105999999999995,
+     "t0": 48.629,
      "vel": 0.0005,
      "texto": "POCO A POCO",
      "x": 540,
@@ -702,28 +727,41 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 47.705999999999996,
+     "t1": 49.229,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 48.375,
+   "t0": 49.897999999999996,
    "fondo": "img/br_corre.jpg",
    "zoom": 1.05,
    "cx": 0.5,
    "cy": 0.5,
    "bocas": {},
    "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_corre.jpg",
+     "img/br_corre_p.jpg"
+    ],
+    "cada": 0.17,
+    "desde": 0,
+    "hasta": 50.512
+   },
    "cambios": [
     {
-     "t": 49.826,
+     "t": 50.512,
+     "fondo": "img/br_corre_c.jpg"
+    },
+    {
+     "t": 51.349,
      "fondo": "img/br_corre_b.jpg"
     }
    ]
   },
   {
-   "t0": 50.503,
+   "t0": 52.025999999999996,
    "fondo": "img/es_pp.jpg",
    "zoom": 1.12,
    "cx": 0.5,
@@ -739,7 +777,7 @@
    }
   },
   {
-   "t0": 53.605,
+   "t0": 55.128,
    "fondo": "img/es_juez.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -761,21 +799,21 @@
    },
    "cambios": [
     {
-     "t": 54.154999999999994,
+     "t": 55.678,
      "fondo": "img/es_juez_golpe.jpg"
     },
     {
-     "t": 54.446,
+     "t": 55.969,
      "fondo": "img/es_juez_pan.jpg"
     },
     {
-     "t": 56.388999999999996,
+     "t": 57.912,
      "fondo": "img/es_juez_len.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 53.525,
+     "t0": 55.048,
      "vel": 0.015,
      "texto": "iNOCENTE",
      "x": 330,
@@ -785,10 +823,10 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 54.446
+     "t1": 55.969
     },
     {
-     "t0": 55.435,
+     "t0": 56.958,
      "vel": 0.015,
      "texto": "iNOCENTE",
      "x": 330,
@@ -798,12 +836,12 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 56.388999999999996
+     "t1": 57.912
     }
    ]
   },
   {
-   "t0": 57.994,
+   "t0": 59.516999999999996,
    "fondo": "img/br_carcel.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -812,13 +850,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 59.367,
+     "t": 60.89,
      "fondo": "img/br_carcel_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 58.495,
+     "t0": 60.018,
      "vel": 0.015,
      "texto": "3 MESES",
      "x": 540,
@@ -832,7 +870,7 @@
    ]
   },
   {
-   "t0": 59.989,
+   "t0": 61.512,
    "fondo": "img/es_dieta.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -848,13 +886,13 @@
    },
    "cambios": [
     {
-     "t": 61.102999999999994,
+     "t": 62.626,
      "fondo": "img/es_dieta_b.jpg"
     }
    ]
   },
   {
-   "t0": 61.629999999999995,
+   "t0": 63.153,
    "fondo": "img/es_ninguna.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -870,7 +908,7 @@
    }
   },
   {
-   "t0": 62.372,
+   "t0": 63.894999999999996,
    "fondo": "img/br_plato_b.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -888,7 +926,7 @@
    },
    "rotulos": [
     {
-     "t0": 63.114,
+     "t0": 64.637,
      "vel": 0.015,
      "texto": "DE TODO",
      "x": 540,
@@ -902,7 +940,7 @@
    ]
   },
   {
-   "t0": 63.705999999999996,
+   "t0": 65.229,
    "fondo": "img/es_final.jpg",
    "zoom": 1.05,
    "cx": 0.5,
@@ -918,13 +956,13 @@
    },
    "cambios": [
     {
-     "t": 65.512,
+     "t": 67.035,
      "fondo": "img/es_final_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 63.705999999999996,
+     "t0": 65.229,
      "vel": 0.0005,
      "texto": "DE TODO",
      "x": 540,
@@ -934,13 +972,13 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 64.619,
+     "t1": 66.14200000000001,
      "sigue": true
     }
    ]
   },
   {
-   "t0": 64.713,
+   "t0": 66.236,
    "fondo": "img/es_final.jpg",
    "zoom": 1.22,
    "cx": 0.42,
@@ -956,13 +994,13 @@
    },
    "cambios": [
     {
-     "t": 65.512,
+     "t": 67.035,
      "fondo": "img/es_final_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 63.705999999999996,
+     "t0": 65.229,
      "vel": 0.0005,
      "texto": "DE TODO",
      "x": 540,
@@ -972,7 +1010,7 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 64.619,
+     "t1": 66.14200000000001,
      "sigue": true
     }
    ],

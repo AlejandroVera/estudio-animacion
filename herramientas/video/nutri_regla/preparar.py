@@ -8,7 +8,7 @@ from scipy import ndimage as ndi
 BASES = {n: n for n in ['br_corre', 'br_plato', 'anat_base', 'es_libreta', 'br_rueda', 'br_banio', 'es_pp', 'br_calendario',
                          'es_lentejas', 'es_carrera', 'anat_colon', 'es_juez', 'br_carcel', 'es_dieta', 'es_ninguna', 'es_final']}
 VARIANTES = {n + '_b': n for n in BASES if n not in ('anat_base', 'anat_colon', 'es_juez', 'br_rueda')}
-VARIANTES.update({'br_rueda_1': 'br_rueda', 'br_rueda_2': 'br_rueda', 'br_rueda_3': 'br_rueda', 'es_juez_pan': 'es_juez',
+VARIANTES.update({'br_corre_p': 'br_corre', 'br_corre_c': 'br_corre', 'br_rueda_1': 'br_rueda', 'br_rueda_2': 'br_rueda', 'br_rueda_3': 'br_rueda', 'es_juez_pan': 'es_juez',
                   'es_juez_len': 'es_juez', 'es_juez_golpe': 'es_juez', 'anat_aprieta': 'anat_base', 'anat_prosta': 'anat_base',
                   'anat_salpica': 'anat_base', 'anat_cae': 'anat_base', 'anat_intaprieta': 'anat_base', 'anat_prisa': 'anat_colon'})
 CRUDO = {}
