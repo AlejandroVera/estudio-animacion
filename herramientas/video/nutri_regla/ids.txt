@@ -61,3 +61,6 @@ anat_colon2 LwQqkMnswO
 anat_tiempo yixsUvwPW9
 es_juez_pan_golpe KLvCFMokqp
 es_juez_len_golpe 8acVe30IrU
+portada_a bxmfQvW5Y2
+portada_b xSEHKqhjfW
+portada_c MBZzcc0DCm
