@@ -210,3 +210,13 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   si en el gag él se ha ido (vuelve a estar sentado). Lo que funcionó: la frase entera en el plano fijo, él mira a cámara
   SIN cortar (capa `r_camara`, ~1,6 s), y el gag como cierre (2 dibujos) con fundido a negro de 0,7 s (imagen y sonido,
   ffmpeg `fade`/`afade` sobre el vídeo con efectos).
+- «Colaboradores» (fisio, 2026-12-26: «dice raro "colaboradores", alguna locución de ella se corta, revisa todo»): 1) la «s»
+  final es floja y `dialogo.py` cortaba a 0,12 s de la última palabra («colaboradore-»): ahora `--cola 0.25` (usar siempre).
+  2) ElevenLabs entrega a veces la frase con el audio cortado en plena vocal («la recepción…», «las sesiones»): medir la
+  energía del final de CADA frase (último 40 ms / pico < 0,1) y transcribir cada una; las afirmaciones cortas («Doce euros.»)
+  pueden salir como pregunta (la transcripción pone «¿…?»). `fisio/tomas.py 1,3,5 4` hace 4 tomas de cada frase y las mide
+  (cola, tono, texto) para elegir. Antes de entregar: `voz.py comprobar` del vídeo final debe dar el texto EXACTO, sin «-».
+- Mismo plano fijo en OTRO sitio sin rehacer gestos: editar el plano fijo cambiando SOLO la decoración («keep the two people…
+  pixel for pixel… nothing new behind them below shoulder height»), alinearlo y pegar la decoración nueva sobre el plano
+  viejo (los personajes quedan al píxel): todas las capas `cv_*` sirven tal cual. Borrar a mano los restos del sitio viejo
+  que queden entre las cabezas (ventana).

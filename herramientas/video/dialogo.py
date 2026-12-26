@@ -26,6 +26,7 @@ PREGUNTAS = int(opcion('--preguntas', '0'))  # tomas por cada pregunta: se queda
 TEMPO = {k: float(v) for k, v in (x.split('=') for x in (opcion('--tempo', '') or '').split(',') if x)}
 # pausa extra tras una frase (para que respire un gag), p. ej. --pausa 11=0.6
 PAUSA = {int(k): float(v) for k, v in (x.split('=') for x in (opcion('--pausa', '') or '').split(',') if x)}
+COLA = float(opcion('--cola', '0.12'))  # margen tras la última palabra (la «s» final es floja y se cortaba: «colaboradore-»)
 rehacer = opcion('--rehacer')
 rehacer = {int(x) for x in rehacer.split(',')} if rehacer else set()
 
@@ -115,7 +116,7 @@ for i, (quien, texto) in enumerate(frases):
     k = min(len(env) - 1, int(pal[-1]['fin'] * 100))
     while k < len(env) - 1 and env[k:k + 8].max() > umbral:
         k += 1
-    b = min(len(x) / SR, max(pal[-1]['fin'] + 0.12, k / 100 + 0.06))
+    b = min(len(x) / SR, max(pal[-1]['fin'] + COLA, k / 100 + 0.06))
     seg = x[int(a * SR):int(b * SR)].copy()
     F = int(0.015 * SR)
     seg[:F] *= np.linspace(0, 1, F); seg[-F:] *= np.linspace(1, 0, F)
