@@ -26,7 +26,7 @@
    ]
   }
  },
- "duracion": 47.99,
+ "duracion": 47.65,
  "planos": [
   {
    "t0": 0,
@@ -67,20 +67,20 @@
     },
     {
      "t0": 2.1799999999999997,
-     "t1": 4.084,
+     "t1": 3.654,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_presenta.png"
     },
     {
-     "t0": 4.084,
-     "t1": 5.14,
+     "t0": 3.654,
+     "t1": 4.8,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_comillas.png"
     }
    ]
   },
   {
-   "t0": 5.14,
+   "t0": 4.8,
    "fondo": "img/es_pp_b.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -96,7 +96,7 @@
    }
   },
   {
-   "t0": 6.326,
+   "t0": 5.986,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.15,
    "cx": 0.5,
@@ -127,21 +127,21 @@
    },
    "gestos": [
     {
-     "t0": 6.326,
-     "t1": 7.56,
+     "t0": 5.986,
+     "t1": 7.22,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_dedo.png"
     },
     {
-     "t0": 7.56,
-     "t1": 8.779,
+     "t0": 7.22,
+     "t1": 8.439,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_carpeta.png"
     }
    ]
   },
   {
-   "t0": 8.779,
+   "t0": 8.439,
    "fondo": "img/br_factura.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -150,13 +150,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 10.23,
+     "t": 9.89,
      "fondo": "img/br_factura_b.jpg"
     }
    ]
   },
   {
-   "t0": 11.225999999999999,
+   "t0": 10.886,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.15,
    "cx": 0.5,
@@ -187,21 +187,21 @@
    },
    "gestos": [
     {
-     "t0": 11.225999999999999,
-     "t1": 11.737,
+     "t0": 10.886,
+     "t1": 11.397,
      "quien": "ROSA",
      "img": "img/cv_r_asiente.png"
     },
     {
-     "t0": 11.737,
-     "t1": 13.573,
+     "t0": 11.397,
+     "t1": 13.233,
      "quien": "ROSA",
      "img": "img/cv_r_dedo.png"
     }
    ]
   },
   {
-   "t0": 13.573,
+   "t0": 13.233,
    "fondo": "img/es_pp.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -217,7 +217,7 @@
    },
    "rotulos": [
     {
-     "t0": 13.699,
+     "t0": 13.359,
      "vel": 0.02,
      "texto": "12 €",
      "x": 540,
@@ -227,12 +227,12 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 14.933
+     "t1": 14.593
     }
    ]
   },
   {
-   "t0": 17.141000000000002,
+   "t0": 16.801000000000002,
    "fondo": "img/br_billete.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -241,13 +241,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 19.090000000000003,
+     "t": 18.75,
      "fondo": "img/br_billete_b.jpg"
     }
    ],
    "rotulos": [
     {
-     "t0": 17.141000000000002,
+     "t0": 16.801000000000002,
      "vel": 0.02,
      "texto": "50 €",
      "x": 540,
@@ -257,12 +257,12 @@
      "centro": true,
      "fijo": true,
      "caja": true,
-     "t1": 19.090000000000003
+     "t1": 18.75
     }
    ]
   },
   {
-   "t0": 21.866000000000003,
+   "t0": 21.526000000000003,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.15,
    "cx": 0.5,
@@ -293,21 +293,21 @@
    },
    "gestos": [
     {
-     "t0": 21.866000000000003,
-     "t1": 22.465000000000003,
+     "t0": 21.526000000000003,
+     "t1": 22.125,
      "quien": "ROSA",
      "img": "img/cv_r_cruzado.png"
     },
     {
-     "t0": 22.465000000000003,
-     "t1": 23.454,
+     "t0": 22.125,
+     "t1": 23.114,
      "quien": "ROSA",
      "img": "img/cv_r_dedo.png"
     }
    ]
   },
   {
-   "t0": 23.454,
+   "t0": 23.114,
    "fondo": "img/br_reloj.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -316,13 +316,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 24.066000000000003,
+     "t": 23.726000000000003,
      "fondo": "img/br_reloj_b.jpg"
     }
    ]
   },
   {
-   "t0": 26.324,
+   "t0": 25.984,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.15,
    "cx": 0.5,
@@ -353,21 +353,21 @@
    },
    "gestos": [
     {
-     "t0": 26.324,
-     "t1": 28.207,
+     "t0": 25.984,
+     "t1": 27.867,
      "quien": "ROSA",
      "img": "img/cv_r_barbilla.png"
     },
     {
-     "t0": 28.207,
-     "t1": 30.486,
+     "t0": 27.867,
+     "t1": 30.146,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_hombros.png"
     }
    ]
   },
   {
-   "t0": 30.486,
+   "t0": 30.146,
    "fondo": "img/br_espera.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -376,13 +376,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 31.67,
+     "t": 31.330000000000002,
      "fondo": "img/br_espera_b.jpg"
     }
    ]
   },
   {
-   "t0": 32.607,
+   "t0": 32.267,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.15,
    "cx": 0.5,
@@ -413,21 +413,21 @@
    },
    "gestos": [
     {
-     "t0": 32.607,
-     "t1": 34.118,
+     "t0": 32.267,
+     "t1": 33.778,
      "quien": "ROSA",
      "img": "img/cv_r_dedo.png"
     },
     {
-     "t0": 34.118,
-     "t1": 36.219,
+     "t0": 33.778,
+     "t1": 35.879000000000005,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_palma.png"
     }
    ]
   },
   {
-   "t0": 36.219,
+   "t0": 35.879000000000005,
    "fondo": "img/br_jefe.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -436,13 +436,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 38.632,
+     "t": 38.292,
      "fondo": "img/br_jefe_b.jpg"
     }
    ]
   },
   {
-   "t0": 39.338,
+   "t0": 38.998000000000005,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.15,
    "cx": 0.5,
@@ -473,26 +473,26 @@
    },
    "gestos": [
     {
-     "t0": 39.338,
-     "t1": 42.126000000000005,
+     "t0": 38.998000000000005,
+     "t1": 41.786,
      "quien": "ROSA",
      "img": "img/cv_r_barbilla.png"
     },
     {
-     "t0": 42.126000000000005,
-     "t1": 43.219,
+     "t0": 41.786,
+     "t1": 42.879000000000005,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_presenta.png"
     },
     {
-     "t0": 43.219,
-     "t1": 47.986000000000004,
+     "t0": 42.879000000000005,
+     "t1": 47.646,
      "quien": "ENTREVISTADORA",
      "img": "img/cv_e_juntas.png"
     },
     {
-     "t0": 45.736000000000004,
-     "t1": 47.986000000000004,
+     "t0": 45.396,
+     "t1": 47.646,
      "quien": "ROSA",
      "img": "img/cv_r_camara.png"
     }

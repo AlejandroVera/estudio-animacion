@@ -51,757 +51,757 @@
 },
 {
 "texto": "todos",
-"inicio": 2.759,
-"fin": 3.015,
+"inicio": 2.748,
+"fin": 2.957,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "los",
-"inicio": 3.061,
-"fin": 3.189,
+"inicio": 3.003,
+"fin": 3.131,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "fisios",
-"inicio": 3.258,
-"fin": 3.641,
+"inicio": 3.2,
+"fin": 3.514,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "son",
-"inicio": 3.85,
-"fin": 4.071,
+"inicio": 3.537,
+"fin": 3.676,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "colaboradores.",
-"inicio": 4.164,
-"fin": 4.977,
+"inicio": 3.734,
+"fin": 4.605,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "¿Colaboradores?",
-"inicio": 5.324,
-"fin": 6.346,
+"inicio": 4.984,
+"fin": 6.006,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "Autónomos.",
-"inicio": 6.514,
-"fin": 7.396,
+"inicio": 6.174,
+"fin": 7.056,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "Te",
-"inicio": 7.64,
-"fin": 7.791,
+"inicio": 7.3,
+"fin": 7.451,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "das",
-"inicio": 7.814,
-"fin": 7.965,
+"inicio": 7.474,
+"fin": 7.625,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "de",
-"inicio": 8.023,
-"fin": 8.081,
+"inicio": 7.683,
+"fin": 7.741,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "alta",
-"inicio": 8.162,
-"fin": 8.603,
+"inicio": 7.822,
+"fin": 8.263,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "y",
-"inicio": 8.754,
-"fin": 8.801,
+"inicio": 8.414,
+"fin": 8.461,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "a",
-"inicio": 8.859,
-"fin": 8.882,
+"inicio": 8.519,
+"fin": 8.542,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "final",
-"inicio": 8.917,
-"fin": 9.161,
+"inicio": 8.577,
+"fin": 8.821,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "de",
-"inicio": 9.196,
-"fin": 9.254,
+"inicio": 8.856,
+"fin": 8.914,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "mes",
-"inicio": 9.3,
-"fin": 9.474,
+"inicio": 8.96,
+"fin": 9.134,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "nos",
-"inicio": 9.532,
-"fin": 9.66,
+"inicio": 9.192,
+"fin": 9.32,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "facturas",
-"inicio": 9.706,
-"fin": 10.113,
+"inicio": 9.366,
+"fin": 9.773,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "las",
-"inicio": 10.171,
-"fin": 10.287,
+"inicio": 9.831,
+"fin": 9.947,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "sesiones.",
-"inicio": 10.31,
-"fin": 10.925,
+"inicio": 9.97,
+"fin": 10.585,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "Ah.",
-"inicio": 11.41,
-"fin": 11.701,
+"inicio": 11.07,
+"fin": 11.361,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "¿Y",
-"inicio": 11.817,
-"fin": 12.026,
+"inicio": 11.477,
+"fin": 11.686,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "cuánto",
-"inicio": 12.107,
-"fin": 12.351,
+"inicio": 11.767,
+"fin": 12.011,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "se",
-"inicio": 12.397,
-"fin": 12.467,
+"inicio": 12.057,
+"fin": 12.127,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "paga",
-"inicio": 12.513,
-"fin": 12.676,
+"inicio": 12.173,
+"fin": 12.336,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "la",
-"inicio": 12.711,
-"fin": 12.78,
+"inicio": 12.371,
+"fin": 12.44,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "sesión?",
-"inicio": 12.827,
-"fin": 13.593,
+"inicio": 12.487,
+"fin": 13.253,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "Doce",
-"inicio": 13.759,
-"fin": 14.142,
+"inicio": 13.419,
+"fin": 13.802,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "euros.",
-"inicio": 14.177,
-"fin": 14.734,
+"inicio": 13.837,
+"fin": 14.394,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "¿Y",
-"inicio": 15.117,
-"fin": 15.338,
+"inicio": 14.777,
+"fin": 14.998,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "al",
-"inicio": 15.396,
-"fin": 15.466,
+"inicio": 15.056,
+"fin": 15.126,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "paciente",
-"inicio": 15.524,
-"fin": 15.918,
+"inicio": 15.184,
+"fin": 15.578,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "cuánto",
-"inicio": 15.965,
-"fin": 16.197,
+"inicio": 15.625,
+"fin": 15.857,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "le",
-"inicio": 16.244,
-"fin": 16.302,
+"inicio": 15.904,
+"fin": 15.962,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "cobráis?",
-"inicio": 16.336,
-"fin": 17.161,
+"inicio": 15.996,
+"fin": 16.821,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "Cincuenta.",
-"inicio": 17.324,
-"fin": 18.357,
+"inicio": 16.984,
+"fin": 18.017,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "Pero",
-"inicio": 18.485,
-"fin": 18.705,
+"inicio": 18.145,
+"fin": 18.365,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "ahí",
-"inicio": 18.729,
-"fin": 18.833,
+"inicio": 18.389,
+"fin": 18.493,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "van",
-"inicio": 18.88,
-"fin": 19.019,
+"inicio": 18.54,
+"fin": 18.679,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "la",
-"inicio": 19.054,
-"fin": 19.112,
+"inicio": 18.714,
+"fin": 18.772,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "camilla,",
-"inicio": 19.17,
-"fin": 19.634,
+"inicio": 18.83,
+"fin": 19.294,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "la",
-"inicio": 19.669,
-"fin": 19.762,
+"inicio": 19.329,
+"fin": 19.422,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "luz,",
-"inicio": 19.82,
-"fin": 20.099,
+"inicio": 19.48,
+"fin": 19.759,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "la",
-"inicio": 20.133,
-"fin": 20.215,
+"inicio": 19.793,
+"fin": 19.875,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "recepción…",
-"inicio": 20.296,
-"fin": 21.887,
+"inicio": 19.956,
+"fin": 21.547,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "Ya.",
-"inicio": 22.046,
-"fin": 22.394,
+"inicio": 21.706,
+"fin": 22.054,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "¿Y",
-"inicio": 22.545,
-"fin": 22.754,
+"inicio": 22.205,
+"fin": 22.414,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "el",
-"inicio": 22.8,
-"fin": 22.858,
+"inicio": 22.46,
+"fin": 22.518,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "horario?",
-"inicio": 22.893,
-"fin": 23.474,
+"inicio": 22.553,
+"fin": 23.134,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "De",
-"inicio": 23.635,
-"fin": 23.751,
+"inicio": 23.295,
+"fin": 23.411,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "nueve",
-"inicio": 23.798,
-"fin": 24.053,
+"inicio": 23.458,
+"fin": 23.713,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "a",
-"inicio": 24.076,
-"fin": 24.1,
+"inicio": 23.736,
+"fin": 23.76,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "nueve,",
-"inicio": 24.146,
-"fin": 24.471,
+"inicio": 23.806,
+"fin": 24.131,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "con",
-"inicio": 24.494,
-"fin": 24.61,
+"inicio": 24.154,
+"fin": 24.27,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "los",
-"inicio": 24.634,
-"fin": 24.738,
+"inicio": 24.294,
+"fin": 24.398,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "pacientes",
-"inicio": 24.785,
-"fin": 25.214,
+"inicio": 24.445,
+"fin": 24.874,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "que",
-"inicio": 25.249,
-"fin": 25.319,
+"inicio": 24.909,
+"fin": 24.979,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "te",
-"inicio": 25.365,
-"fin": 25.423,
+"inicio": 25.025,
+"fin": 25.083,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "asignemos.",
-"inicio": 25.446,
-"fin": 26.131,
+"inicio": 25.106,
+"fin": 25.791,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "¿Y",
-"inicio": 26.508,
-"fin": 26.752,
+"inicio": 26.168,
+"fin": 26.412,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "si",
-"inicio": 26.845,
-"fin": 26.915,
+"inicio": 26.505,
+"fin": 26.575,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "un",
-"inicio": 26.973,
-"fin": 27.019,
+"inicio": 26.633,
+"fin": 26.679,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "paciente",
-"inicio": 27.066,
-"fin": 27.414,
+"inicio": 26.726,
+"fin": 27.074,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "cancela?",
-"inicio": 27.449,
-"fin": 28.227,
+"inicio": 27.109,
+"fin": 27.887,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "Esa",
-"inicio": 28.395,
-"fin": 28.662,
+"inicio": 28.055,
+"fin": 28.322,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "sesión",
-"inicio": 28.72,
-"fin": 29.138,
+"inicio": 28.38,
+"fin": 28.798,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "no",
-"inicio": 29.231,
-"fin": 29.347,
+"inicio": 28.891,
+"fin": 29.007,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "se",
-"inicio": 29.405,
-"fin": 29.486,
+"inicio": 29.065,
+"fin": 29.146,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "factura.",
-"inicio": 29.544,
-"fin": 30.241,
+"inicio": 29.204,
+"fin": 29.901,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "Pero",
-"inicio": 30.566,
-"fin": 30.786,
+"inicio": 30.226,
+"fin": 30.446,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "te",
-"inicio": 30.844,
-"fin": 30.914,
+"inicio": 30.504,
+"fin": 30.574,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "quedas,",
-"inicio": 30.949,
-"fin": 31.227,
+"inicio": 30.609,
+"fin": 30.887,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "por",
-"inicio": 31.251,
-"fin": 31.367,
+"inicio": 30.911,
+"fin": 31.027,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "si",
-"inicio": 31.402,
-"fin": 31.483,
+"inicio": 31.062,
+"fin": 31.143,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "entra",
-"inicio": 31.529,
-"fin": 31.727,
+"inicio": 31.189,
+"fin": 31.387,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "alguno.",
-"inicio": 31.75,
-"fin": 32.377,
+"inicio": 31.41,
+"fin": 32.037,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "¿Y",
-"inicio": 32.791,
-"fin": 32.966,
+"inicio": 32.451,
+"fin": 32.626,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "la",
-"inicio": 33.047,
-"fin": 33.105,
+"inicio": 32.707,
+"fin": 32.765,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "cuota",
-"inicio": 33.151,
-"fin": 33.349,
+"inicio": 32.811,
+"fin": 33.009,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "de",
-"inicio": 33.395,
-"fin": 33.442,
+"inicio": 33.055,
+"fin": 33.102,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "autónomos?",
-"inicio": 33.465,
-"fin": 34.138,
+"inicio": 33.125,
+"fin": 33.798,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "Eso",
-"inicio": 34.302,
-"fin": 34.651,
+"inicio": 33.962,
+"fin": 34.311,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "ya",
-"inicio": 34.709,
-"fin": 34.802,
+"inicio": 34.369,
+"fin": 34.462,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "lo",
-"inicio": 34.848,
-"fin": 34.941,
+"inicio": 34.508,
+"fin": 34.601,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "gestionas",
-"inicio": 34.987,
-"fin": 35.487,
+"inicio": 34.647,
+"fin": 35.147,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "tú.",
-"inicio": 35.556,
-"fin": 35.858,
+"inicio": 35.216,
+"fin": 35.518,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "Aquí",
-"inicio": 36.299,
-"fin": 36.694,
+"inicio": 35.959,
+"fin": 36.354,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "cada",
-"inicio": 36.775,
-"fin": 37.031,
+"inicio": 36.435,
+"fin": 36.691,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "uno",
-"inicio": 37.147,
-"fin": 37.391,
+"inicio": 36.807,
+"fin": 37.051,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "es",
-"inicio": 37.507,
-"fin": 37.658,
+"inicio": 37.167,
+"fin": 37.318,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "su",
-"inicio": 37.704,
-"fin": 37.901,
+"inicio": 37.364,
+"fin": 37.561,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "propio",
-"inicio": 37.971,
-"fin": 38.366,
+"inicio": 37.631,
+"fin": 38.026,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "jefe.",
-"inicio": 38.412,
-"fin": 38.923,
+"inicio": 38.072,
+"fin": 38.583,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "¿Y",
-"inicio": 40.102,
-"fin": 40.311,
+"inicio": 39.762,
+"fin": 39.971,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "puedo",
-"inicio": 40.393,
-"fin": 40.567,
+"inicio": 40.053,
+"fin": 40.227,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "atender",
-"inicio": 40.59,
-"fin": 40.903,
+"inicio": 40.25,
+"fin": 40.563,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "pacientes",
-"inicio": 40.962,
-"fin": 41.333,
+"inicio": 40.622,
+"fin": 40.993,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "por",
-"inicio": 41.379,
-"fin": 41.472,
+"inicio": 41.039,
+"fin": 41.132,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "mi",
-"inicio": 41.53,
-"fin": 41.6,
+"inicio": 41.19,
+"fin": 41.26,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "cuenta?",
-"inicio": 41.623,
-"fin": 42.146,
+"inicio": 41.283,
+"fin": 41.806,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "Claro",
-"inicio": 42.312,
-"fin": 42.66,
+"inicio": 41.972,
+"fin": 42.32,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "que",
-"inicio": 42.707,
-"fin": 42.788,
+"inicio": 42.367,
+"fin": 42.448,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "sí.",
-"inicio": 42.834,
-"fin": 43.183,
+"inicio": 42.494,
+"fin": 42.843,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "Esos",
-"inicio": 43.299,
-"fin": 43.659,
+"inicio": 42.959,
+"fin": 43.319,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "te",
-"inicio": 43.74,
-"fin": 43.821,
+"inicio": 43.4,
+"fin": 43.481,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "llevarías",
-"inicio": 43.845,
-"fin": 44.286,
+"inicio": 43.505,
+"fin": 43.946,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "quince",
-"inicio": 44.355,
-"fin": 44.692,
+"inicio": 44.015,
+"fin": 44.352,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 },
 {
 "texto": "euros.",
-"inicio": 44.715,
-"fin": 45.168,
+"inicio": 44.375,
+"fin": 44.828,
 "tipo": "word",
 "quien": "ENTREVISTADORA"
 }
@@ -817,91 +817,91 @@
 "quien": "ENTREVISTADORA",
 "texto": "Aquí todos los fisios son colaboradores.",
 "inicio": 2.26,
-"fin": 5.16
+"fin": 4.82
 },
 {
 "quien": "ROSA",
 "texto": "¿Colaboradores?",
-"inicio": 5.22,
-"fin": 6.346
+"inicio": 4.88,
+"fin": 6.006
 },
 {
 "quien": "ENTREVISTADORA",
 "texto": "Autónomos. Te das de alta y a final de mes nos facturas las sesiones.",
-"inicio": 6.406,
-"fin": 11.246
+"inicio": 6.066,
+"fin": 10.906
 },
 {
 "quien": "ROSA",
 "texto": "Ah. ¿Y cuánto se paga la sesión?",
-"inicio": 11.306,
-"fin": 13.593
+"inicio": 10.966,
+"fin": 13.253
 },
 {
 "quien": "ENTREVISTADORA",
 "texto": "Doce euros.",
-"inicio": 13.653,
-"fin": 14.953
+"inicio": 13.313,
+"fin": 14.613
 },
 {
 "quien": "ROSA",
 "texto": "¿Y al paciente cuánto le cobráis?",
-"inicio": 15.013,
-"fin": 17.161
+"inicio": 14.673,
+"fin": 16.821
 },
 {
 "quien": "ENTREVISTADORA",
 "texto": "Cincuenta. Pero ahí van la camilla, la luz, la recepción…",
-"inicio": 17.221,
-"fin": 21.886
+"inicio": 16.881,
+"fin": 21.546
 },
 {
 "quien": "ROSA",
 "texto": "Ya. ¿Y el horario?",
-"inicio": 21.946,
-"fin": 23.474
+"inicio": 21.606,
+"fin": 23.134
 },
 {
 "quien": "ENTREVISTADORA",
 "texto": "De nueve a nueve, con los pacientes que te asignemos.",
-"inicio": 23.534,
-"fin": 26.344
+"inicio": 23.194,
+"fin": 26.004
 },
 {
 "quien": "ROSA",
 "texto": "¿Y si un paciente cancela?",
-"inicio": 26.404,
-"fin": 28.227
+"inicio": 26.064,
+"fin": 27.887
 },
 {
 "quien": "ENTREVISTADORA",
 "texto": "Esa sesión no se factura. Pero te quedas, por si entra alguno.",
-"inicio": 28.287,
-"fin": 32.627
+"inicio": 27.947,
+"fin": 32.287
 },
 {
 "quien": "ROSA",
 "texto": "¿Y la cuota de autónomos?",
-"inicio": 32.687,
-"fin": 34.138
+"inicio": 32.347,
+"fin": 33.798
 },
 {
 "quien": "ENTREVISTADORA",
 "texto": "Eso ya lo gestionas tú. Aquí cada uno es su propio jefe.",
-"inicio": 34.198,
-"fin": 39.138
+"inicio": 33.858,
+"fin": 38.798
 },
 {
 "quien": "ROSA",
 "texto": "¿Y puedo atender pacientes por mi cuenta?",
-"inicio": 39.998,
-"fin": 42.146
+"inicio": 39.658,
+"fin": 41.806
 },
 {
 "quien": "ENTREVISTADORA",
 "texto": "Claro que sí. Esos te llevarías quince euros.",
-"inicio": 42.206,
-"fin": 45.386
+"inicio": 41.866,
+"fin": 45.046
 }
 ]
 }
