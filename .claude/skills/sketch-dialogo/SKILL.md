@@ -220,3 +220,10 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   pixel for pixel… nothing new behind them below shoulder height»), alinearlo y pegar la decoración nueva sobre el plano
   viejo (los personajes quedan al píxel): todas las capas `cv_*` sirven tal cual. Borrar a mano los restos del sitio viejo
   que queden entre las cabezas (ventana).
+- «Sigue fallando» (Colaboradores v3): ElevenLabs entrega a menudo el audio empezando YA en la primera sílaba (se comía
+  «Ci-» de «Cincuenta», el «Ah», la «D» de «Doce»). `dialogo.py --previo` pide cada frase con `<break time="0.4s" />`
+  delante (con «...» delante la voz metía muletillas: «Mmm», «Eh», «Pues…»), y el final ya no se alarga hasta un golpe o
+  respiración suelta posterior (dejaba un chasquido). `fisio/elegir.py` rehace cada frase hasta 5 tomas y se queda la que
+  dice el texto exacto, empieza y acaba limpia y tiene el tono correcto. Usar SIEMPRE:
+  `dialogo.py guion.txt voz/x --hueco 0.06 --cola 0.25 --previo` y revisar por frase: energía en los 30 ms del principio y
+  del final (≈0 %), transcripción de cada tramo del montaje y golpes sueltos.

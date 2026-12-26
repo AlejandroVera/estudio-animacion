@@ -26,6 +26,7 @@ PREGUNTAS = int(opcion('--preguntas', '0'))  # tomas por cada pregunta: se queda
 TEMPO = {k: float(v) for k, v in (x.split('=') for x in (opcion('--tempo', '') or '').split(',') if x)}
 # pausa extra tras una frase (para que respire un gag), p. ej. --pausa 11=0.6
 PAUSA = {int(k): float(v) for k, v in (x.split('=') for x in (opcion('--pausa', '') or '').split(',') if x)}
+PREVIO = '--previo' in sys.argv
 COLA = float(opcion('--cola', '0.12'))  # margen tras la última palabra (la «s» final es floja y se cortaba: «colaboradore-»)
 rehacer = opcion('--rehacer')
 rehacer = {int(x) for x in rehacer.split(',')} if rehacer else set()
@@ -36,8 +37,11 @@ def voz_entera(texto, voz, antes, despues):
     t = texto.rstrip()
     if not t.endswith(('...', '…', '?')):   # a las preguntas los puntos les quitan la subida final
         t += '...'
+    pre = '<break time="0.4s" /> ' if PREVIO else ''   # sin nada delante, ElevenLabs a veces empieza ya en la vocal y se come la primera consonante («-incuenta»)
     for _ in range(6 if t.endswith('?') else 3):
-        mp3, al = api_voz(t, voz, antes, despues)
+        mp3, al = api_voz(pre + t, voz, antes, despues)
+        if pre:
+            al = {k: v[len(pre):] for k, v in al.items()}
         open('/tmp/_voz_entera.mp3', 'wb').write(mp3)
         x = leer('/tmp/_voz_entera.mp3')
         W = int(0.01 * SR)
@@ -116,7 +120,12 @@ for i, (quien, texto) in enumerate(frases):
     k = min(len(env) - 1, int(pal[-1]['fin'] * 100))
     while k < len(env) - 1 and env[k:k + 8].max() > umbral:
         k += 1
-    b = min(len(x) / SR, max(pal[-1]['fin'] + COLA, k / 100 + 0.06))
+    b = max(pal[-1]['fin'] + 0.12, k / 100 + 0.06)
+    # alargar hasta COLA (la «s» floja), pero sin llegar a un golpe o respiración suelta que venga después
+    j = int(b * 100)
+    while j < min(len(env), int((pal[-1]['fin'] + COLA) * 100)) and env[j] < env.max() * 0.05:
+        j += 1
+    b = min(len(x) / SR, max(b, j / 100 - 0.03))
     seg = x[int(a * SR):int(b * SR)].copy()
     F = int(0.015 * SR)
     seg[:F] *= np.linspace(0, 1, F); seg[-F:] *= np.linspace(1, 0, F)
