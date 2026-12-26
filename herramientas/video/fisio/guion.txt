@@ -1,0 +1,18 @@
+# voz ENTREVISTADORA h2cd3gvcqTp3m65Dysk7
+# voz ROSA t9LRTh3y1ioN00e9wsNh
+ROSA: Venía por la oferta de fisioterapeuta.
+ENTREVISTADORA: Aquí todos los fisios son colaboradores.
+ROSA: ¿Colaboradores?
+ENTREVISTADORA: Autónomos. Te das de alta y a final de mes nos facturas las sesiones.
+ROSA: Ah. ¿Y cuánto se paga la sesión?
+ENTREVISTADORA: Doce euros.
+ROSA: ¿Y al paciente cuánto le cobráis?
+ENTREVISTADORA: Cincuenta. Pero ahí van la camilla, la luz, la recepción…
+ROSA: Ya. ¿Y el horario?
+ENTREVISTADORA: De nueve a nueve, con los pacientes que te asignemos.
+ROSA: ¿Y si un paciente cancela?
+ENTREVISTADORA: Esa sesión no se factura. Pero te quedas, por si entra alguno.
+ROSA: ¿Y la cuota de autónomos?
+ENTREVISTADORA: Eso ya lo gestionas tú. Aquí cada uno es su propio jefe.
+ROSA: ¿Y puedo atender pacientes por mi cuenta?
+ENTREVISTADORA: Claro que sí. Esos te llevarías quince euros.
