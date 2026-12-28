@@ -471,3 +471,9 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   falta pedir una boca por plano. La elipse de la capa tiene que tapar entera la sonrisa vieja (+60 px a lo ancho): si no, queda un punto
   negro junto a la boca abierta. Dos rótulos seguidos en el mismo sitio: el primero se quita 0,1 s antes de que empiece el segundo (si no,
   se pisan a medio escribir: «GR STILINA»).
+- «Tránsito», «bacterias buenas que… está mal locutada»: la voz alargaba el «queeee» (0,4 s; en la alineación se ve una palabra corta
+  que dura demasiado). Se rehízo la frase con `voz.py rehacer` sobre `x_v1` (3 tomas, comas «que, a algunas personas,» para que no lo
+  arrastre) eligiendo la de palabras con duración normal, y luego atempo + `voces_citas.py` de nuevo. OJO: tras rehacer, la alineación
+  puede quedar desplazada en la frase de DESPUÉS («mejor» de 0,9 s y el «No» siguiente marcado 0,2 s tarde) y el recorte de pausas se
+  come la palabra real («Hace milagros»). Transcribir siempre el tramo rehecho y el siguiente; si falta una palabra, medir la energía y
+  corregir `inicio`/`fin` en el json antes del recorte.
