@@ -1,0 +1,931 @@
+{
+ "alineacion": "voz/tr.json",
+ "audio": "voz/tr.mp3",
+ "vel_letra": 0.03,
+ "sin_recolor": [
+  "es_",
+  "br_"
+ ],
+ "subtitulos": {
+  "y": 230,
+  "tam": 80,
+  "max": 4,
+  "contorno": 14,
+  "mayusculas": true,
+  "cola": 0.2,
+  "cambiar": {
+   "EME TREiNTA": "M-30",
+   "eme treinta": "M-30"
+  }
+ },
+ "duracion": 69.65,
+ "planos": [
+  {
+   "t0": 0,
+   "fondo": "img/es_susurro.jpg",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_susurro.jpg": [
+      "img/es_susurro_boca.png"
+     ],
+     "img/es_susurro_b.jpg": [
+      "img/es_susurro_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 2.503,
+     "fondo": "img/es_susurro_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 2.403,
+     "vel": 0.007,
+     "texto": "3 DÍAS",
+     "x": 540,
+     "y": 300,
+     "color": "rojo",
+     "tam": 160,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 3.946,
+   "fondo": "img/br_delito.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 5.699000000000001,
+     "fondo": "img/br_delito_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 5.699000000000001,
+   "fondo": "img/br_delito_b.jpg",
+   "zoom": 1.45,
+   "cx": 0.22,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": false,
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 6.365,
+   "fondo": "img/es_tripa.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_tripa.jpg": [
+      "img/es_tripa_boca.png"
+     ],
+     "img/es_tripa_b.jpg": [
+      "img/es_tripa_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 7.942000000000001,
+     "fondo": "img/es_tripa_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 8.695,
+   "fondo": "img/anat_agua.jpg",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 11.349,
+     "fondo": "img/anat_agua_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 11.249,
+     "vel": 0.007,
+     "texto": "LE QUiTA AGUA",
+     "x": 540,
+     "y": 1720,
+     "color": "azul",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 12.232999999999999,
+   "fondo": "img/anat_seca.jpg",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.62,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/anat_seca.jpg",
+     "img/anat_seca_b.jpg"
+    ],
+    "cada": 0.3,
+    "desde": 13.607,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 12.769,
+     "vel": 0.007,
+     "texto": "SECA",
+     "x": 540,
+     "y": 300,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 12.232999999999999,
+     "vel": 0.0005,
+     "texto": "LE QUiTA AGUA",
+     "x": 540,
+     "y": 1720,
+     "color": "azul",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 12.74,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 14.613,
+   "fondo": "img/br_plastilina.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_plastilina.jpg",
+     "img/br_plastilina_c.jpg"
+    ],
+    "cada": 0.35,
+    "desde": 0,
+    "hasta": 16.327
+   },
+   "cambios": [
+    {
+     "t": 16.327,
+     "fondo": "img/br_plastilina_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 14.831,
+     "vel": 0.007,
+     "texto": "PLASTiLiNA",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 16.207
+    },
+    {
+     "t0": 16.227,
+     "vel": 0.007,
+     "texto": "GRAViLLA",
+     "x": 540,
+     "y": 300,
+     "color": "rojo",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 17.605,
+   "fondo": "img/es_frutas.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_frutas.jpg": [
+      "img/es_frutas_boca.png"
+     ],
+     "img/es_frutas_b.jpg": [
+      "img/es_frutas_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 19.761000000000003,
+   "fondo": "img/es_guayaba.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_guayaba.jpg": [
+      "img/es_guayaba_boca.png"
+     ],
+     "img/es_guayaba_b.jpg": [
+      "img/es_guayaba_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 20.733,
+     "fondo": "img/es_guayaba_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 19.661,
+     "vel": 0.007,
+     "texto": "GUAYABA",
+     "x": 540,
+     "y": 1720,
+     "color": "verde",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 21.555
+    },
+    {
+     "t0": 21.575,
+     "vel": 0.007,
+     "texto": "1/3 DE FiBRA",
+     "x": 540,
+     "y": 1720,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 23.118000000000002,
+   "fondo": "img/anat_empuja.jpg",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.6,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/anat_empuja.jpg",
+     "img/anat_empuja_b.jpg"
+    ],
+    "cada": 0.4,
+    "desde": 24.738,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 24.637999999999998,
+     "vel": 0.007,
+     "texto": "EMPUJA",
+     "x": 540,
+     "y": 300,
+     "color": "verde",
+     "tam": 160,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 25.84,
+   "fondo": "img/es_papaya.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_papaya.jpg": [
+      "img/es_papaya_boca.png"
+     ],
+     "img/es_papaya_b.jpg": [
+      "img/es_papaya_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 27.962,
+     "fondo": "img/es_papaya_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 25.36,
+     "vel": 0.007,
+     "texto": "PAPAYA",
+     "x": 540,
+     "y": 1720,
+     "color": "verde",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 27.842
+    },
+    {
+     "t0": 27.862,
+     "vel": 0.007,
+     "texto": "2x1",
+     "x": 540,
+     "y": 1720,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 29.915000000000003,
+   "fondo": "img/es_higos.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_higos.jpg": [
+      "img/es_higos_boca.png"
+     ],
+     "img/es_higos_b.jpg": [
+      "img/es_higos_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 33.162,
+     "fondo": "img/es_higos_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 29.815,
+     "vel": 0.007,
+     "texto": "HiGOS",
+     "x": 540,
+     "y": 1720,
+     "color": "verde",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 33.041999999999994
+    },
+    {
+     "t0": 33.062,
+     "vel": 0.007,
+     "texto": "SOLO 3",
+     "x": 540,
+     "y": 1720,
+     "color": "negro",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 34.674,
+   "fondo": "img/br_higos.jpg",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_higos.jpg",
+     "img/br_higos_b.jpg"
+    ],
+    "cada": 0.35,
+    "desde": 0,
+    "hasta": 999
+   }
+  },
+  {
+   "t0": 35.757999999999996,
+   "fondo": "img/br_higos_v.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 35.657999999999994,
+     "vel": 0.007,
+     "texto": "CANCELA PLANES",
+     "x": 540,
+     "y": 300,
+     "color": "rojo",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 36.946999999999996,
+   "fondo": "img/br_chia.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 38.582,
+     "fondo": "img/br_chia_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 36.696999999999996,
+     "vel": 0.007,
+     "texto": "CHÍA",
+     "x": 540,
+     "y": 1720,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 37.54599999999999
+    },
+    {
+     "t0": 37.565999999999995,
+     "vel": 0.007,
+     "texto": "EN REMOJO",
+     "x": 540,
+     "y": 1720,
+     "color": "azul",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 40.271,
+   "fondo": "img/es_higos_b.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_higos_b.jpg": [
+      "img/es_higos_boca.png"
+     ]
+    }
+   },
+   "rotulos": [
+    {
+     "t0": 40.367999999999995,
+     "vel": 0.007,
+     "texto": "EN REMOJO",
+     "x": 540,
+     "y": 1720,
+     "color": "azul",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 41.823,
+   "fondo": "img/es_chia.jpg",
+   "zoom": 1.1,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_chia.jpg": [
+      "img/es_chia_boca.png"
+     ],
+     "img/es_chia_b.jpg": [
+      "img/es_chia_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 44.489999999999995,
+     "fondo": "img/es_chia_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 44.69,
+   "fondo": "img/es_chia_b.jpg",
+   "zoom": 1.4,
+   "cx": 0.3,
+   "cy": 0.42,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_chia.jpg": [
+      "img/es_chia_boca.png"
+     ],
+     "img/es_chia_b.jpg": [
+      "img/es_chia_boca.png"
+     ]
+    }
+   },
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 45.571999999999996,
+   "fondo": "img/es_kefir.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_kefir.jpg": [
+      "img/es_kefir_boca.png"
+     ],
+     "img/es_kefir_b.jpg": [
+      "img/es_kefir_boca.png"
+     ]
+    }
+   },
+   "rotulos": [
+    {
+     "t0": 45.471999999999994,
+     "vel": 0.007,
+     "texto": "KÉFiR",
+     "x": 540,
+     "y": 1720,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 46.25
+    }
+   ]
+  },
+  {
+   "t0": 46.26,
+   "fondo": "img/anat_kefir.jpg",
+   "zoom": 1.15,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/anat_kefir.jpg",
+     "img/anat_kefir_b.jpg"
+    ],
+    "cada": 0.45,
+    "desde": 0,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 46.422999999999995,
+     "vel": 0.007,
+     "texto": "BACTERiAS BUENAS",
+     "x": 540,
+     "y": 1720,
+     "color": "verde",
+     "tam": 100,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 49.714999999999996,
+   "fondo": "img/es_kefir_b.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_kefir_b.jpg": [
+      "img/es_kefir_boca.png"
+     ]
+    }
+   },
+   "rotulos": [
+    {
+     "t0": 49.94799999999999,
+     "vel": 0.007,
+     "texto": "NO HACE MiLAGROS",
+     "x": 540,
+     "y": 1720,
+     "color": "negro",
+     "tam": 95,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 51.321999999999996,
+   "fondo": "img/es_agua.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_agua.jpg": [
+      "img/es_agua_boca.png"
+     ],
+     "img/es_agua_b.jpg": [
+      "img/es_agua_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 52.207,
+     "fondo": "img/es_agua_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 51.221999999999994,
+     "vel": 0.007,
+     "texto": "AGUA",
+     "x": 540,
+     "y": 1720,
+     "color": "azul",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 54.16,
+   "fondo": "img/anat_atasco.jpg",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/anat_atasco.jpg",
+     "img/anat_atasco_b.jpg"
+    ],
+    "cada": 0.3,
+    "desde": 56.038,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 2.863,
+     "vel": 0.007,
+     "texto": "SiN AGUA",
+     "x": 540,
+     "y": 300,
+     "color": "negro",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 55.91799999999999
+    },
+    {
+     "t0": 55.937999999999995,
+     "vel": 0.007,
+     "texto": "ATASCA",
+     "x": 540,
+     "y": 300,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 57.165,
+   "fondo": "img/br_m30.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 57.36,
+     "fondo": "img/br_m30_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 58.157999999999994,
+     "vel": 0.007,
+     "texto": "M-30",
+     "x": 540,
+     "y": 1720,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 59.939,
+   "fondo": "img/br_m30_b.jpg",
+   "zoom": 1.3,
+   "cx": 0.5,
+   "cy": 0.75,
+   "bocas": {},
+   "habla": false,
+   "cambios": [],
+   "rotulos": [
+    {
+     "t0": 58.157999999999994,
+     "vel": 0.007,
+     "texto": "M-30",
+     "x": 540,
+     "y": 1720,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 60.605,
+   "fondo": "img/es_frutas.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_frutas.jpg": [
+      "img/es_frutas_boca.png"
+     ],
+     "img/es_frutas_b.jpg": [
+      "img/es_frutas_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 62.534,
+     "fondo": "img/es_frutas_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 61.214,
+     "vel": 0.007,
+     "texto": "FiBRA POCO A POCO",
+     "x": 540,
+     "y": 300,
+     "color": "verde",
+     "tam": 95,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 62.434,
+     "vel": 0.007,
+     "texto": "AGUA TODO EL DÍA",
+     "x": 540,
+     "y": 410,
+     "color": "azul",
+     "tam": 95,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 63.705,
+   "fondo": "img/br_ganas.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 64.892,
+     "fondo": "img/br_ganas_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 65.448,
+   "fondo": "img/es_movil.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_movil.jpg": [
+      "img/es_movil_boca.png"
+     ],
+     "img/es_movil_b.jpg": [
+      "img/es_movil_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 66.434,
+     "fondo": "img/es_movil_b.jpg"
+    }
+   ]
+  }
+ ]
+}

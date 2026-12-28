@@ -466,3 +466,8 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   (dos dibujos alternando 0,2 s), el órgano con carita agobiada en «mal», el agua saliendo por la pared (alternando 0,45 s),
   un despertador en «no le da tiempo». No alternar un dibujo con cara/objeto con otro sin él (parpadea). Y un gag que se
   repite (el juicio) repite su golpe en CADA ocasión: un dibujo de mazo abajo por acusado, en la palabra, con su sonido.
+- «Tránsito» (nutri, estreñimiento): los planos de Ana de cerca con un alimento en la mano se hacen EDITANDO un mismo primer plano suyo
+  (`es_ninguna` de nutri_regla) y todos comparten su boca abierta (`BOCAS` con la misma fuente y una caja alrededor de la boca): no hace
+  falta pedir una boca por plano. La elipse de la capa tiene que tapar entera la sonrisa vieja (+60 px a lo ancho): si no, queda un punto
+  negro junto a la boca abierta. Dos rótulos seguidos en el mismo sitio: el primero se quita 0,1 s antes de que empiece el segundo (si no,
+  se pisan a medio escribir: «GR STILINA»).
