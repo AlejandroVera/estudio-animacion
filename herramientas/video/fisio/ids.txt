@@ -13,3 +13,6 @@ br_reloj_b u5o0k6dQLD
 br_espera_b XmY6vgVBfo
 br_jefe_b TdRJBxeVNR
 br_factura_b MB2y8soDCm
+portada_a rguLzwgxtc
+portada_b 9Zgi8YBNYZ
+portada_c BhcIsHUoQR
