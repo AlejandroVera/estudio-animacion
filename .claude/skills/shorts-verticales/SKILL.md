@@ -477,3 +477,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   puede quedar desplazada en la frase de DESPUÉS («mejor» de 0,9 s y el «No» siguiente marcado 0,2 s tarde) y el recorte de pausas se
   come la palabra real («Hace milagros»). Transcribir siempre el tramo rehecho y el siguiente; si falta una palabra, medir la energía y
   corregir `inicio`/`fin` en el json antes del recorte.
+- Segunda vuelta del kéfir («locuta mal "a algunas personas" y "no hace milagros"»): las comas metidas para que no arrastrara el «que»
+  sonaban raras. Lo que funcionó: rehacer JUNTAS las dos frases seguidas con el texto original (sin tocar la puntuación), 4 tomas,
+  pasarlas por el mismo proceso (atempo + `voces_citas.py`) y mandar las muestras a Alejandro para que elija (eligió la D). No cambiar
+  la puntuación del guion para «arreglar» la entonación.
