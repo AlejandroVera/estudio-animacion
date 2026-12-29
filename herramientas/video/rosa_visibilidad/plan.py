@@ -86,8 +86,7 @@ P = [
     esc('br_tarta_b', H('le'), yo('br_tarta'), cambios=[ch(H('firmamos'), 'br_tarta')]),
     # «…y pregunté quién venía en su lugar. Y me dijeron que de momento íbamos a ver cómo nos apañábamos.»
     esc('br_pregunta', Hd('y', T('tarjeta')), yo('br_pregunta')),
-    # «Ese «nos» era yo.»
-    esc('br_nos', H('ese'), alterna=alt(['br_nos', 'br_nos_b'], 0.2), rotulos=[dict(R(H('nos', 1), 'NOS = YO', 1720, 'rojo', 130), solo=True)]),
+    esc('br_nos', H('cómo'), alterna=alt(['br_nos', 'br_nos_b'], 0.2)),
     # «Total, que entro a la reunión, cierra la puerta y me pregunta qué tal estoy.»
     esc('br_puerta', H('total'), yo('br_puerta', 'br_puerta_b', capa='br_puerta'), cambios=[ch(H('pregunta'), 'br_puerta_b')]),
     # «En seis años es la primera vez que le importa saberlo.»
@@ -104,7 +103,7 @@ P = [
     # «Que me van a ver más, dice.»
     esc('br_foco', Hd('que', T('visibilidad')), cambios=[ch(Hd('ver', T('visibilidad')), 'br_foco_b')]),
     # «Yo llevo seis años intentando justo lo contrario.»
-    esc('br_esconde', H('yo', 1), cambios=[ch(H('contrario'), 'br_esconde_b')], rotulos=[R(H('seis', 1), '6 AÑOS', 1720, 'negro', 130)]),
+    esc('br_esconde', H('yo'), cambios=[ch(H('contrario'), 'br_esconde_b')], rotulos=[R(H('seis', 1), '6 AÑOS', 1720, 'negro', 130)]),
     # «Y nuevas, lo que se dice nuevas, no son. Son las de Lucía. Están usadas.»
     esc('br_usadas', Hd('y', T('contrario')), yo('br_usadas'), cambios=[ch(H('usadas'), 'br_usadas_b')],
         rotulos=[R(H('nuevas', 1), '¿NUEVAS?', 300, 'negro', 120, H('son', 1)), dict(R(H('están'), 'USADAS', 300, 'rojo', 130), solo=True)]),
@@ -184,7 +183,7 @@ for i, p in enumerate(P):
             EF.append([r['t0'], 'pop', -14])
     prev = p['fondo']
 EF += [[H('jefa'), 'notificacion', -16], [H('carita'), 'ding', -16], [H('nunca'), 'sting', -16], [H('tarta'), 'aplauso', -20, 1.4],
-       [H('firmamos'), 'boli', -16], [H('ese'), 'tecleo', -16, 1.4], [H('cierra'), 'puerta', -14], [H('asusté'), 'golpe', -16],
+       [H('firmamos'), 'boli', -16], [H('cómo'), 'tecleo', -16, 1.4], [H('cierra'), 'puerta', -14], [H('asusté'), 'golpe', -16],
        [H('visibilidad'), 'brillo', -14], [Hd('ver', T('visibilidad')), 'flash', -14], [H('contrario'), 'zoom', -18],
        [H('usadas'), 'telarana', -16], [H('excel'), 'clic', -16], [H('urgente'), 'alarma', -18, 1.0], [Hd('y', T('lucía', 2)), 'pasos', -14, 1.2],
        [H('escrito'), 'impresora', -18, 1.2], [Hd('carita', T('reunión', 1)), 'ding', -16], [H('presupuesto'), 'error', -16],
