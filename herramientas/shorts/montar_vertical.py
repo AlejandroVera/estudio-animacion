@@ -292,16 +292,19 @@ def _envolvente():
     for w in palabras:
         dentro[max(0, int((w['inicio'] - 0.03) * FPS)):int((w['fin'] + 0.03) * FPS) + 1] = True
     abierta &= dentro[:n] if len(dentro) >= n else np.pad(dentro, (0, n - len(dentro)))
-    # tramos abiertos de más de 5 fotogramas: se cierra uno en el valle más hondo
+    # tramos abiertos largos (más de «boca_max» fotogramas, 5 por defecto): se cierran en el valle más hondo
+    MAXA = plan.get('boca_max', 5)
     i = 0
     while i < n:
         if abierta[i]:
             j = i
             while j < n and abierta[j]:
                 j += 1
-            if j - i > 5:
+            if j - i > max(MAXA, 4):        # se cierra en el valle más hondo y se vuelve a mirar el primer trozo
                 k = i + 2 + int(np.argmin(v[i + 2:j - 2]))
                 abierta[k] = False
+                if 'boca_max' in plan:
+                    continue
             i = j
         else:
             i += 1

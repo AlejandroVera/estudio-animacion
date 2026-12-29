@@ -189,7 +189,7 @@ EF += [[H('jefa'), 'notificacion', -16], [H('carita'), 'ding', -16], [H('nunca')
        [H('escrito'), 'impresora', -18, 1.2], [Hd('carita', T('reunión', 1)), 'ding', -16], [H('presupuesto'), 'error', -16],
        [H('encantado'), 'aplauso', -20, 1.0], [H('peticiones'), 'papel', -14], [H('departamento') + 0.4, 'trombon', -16, 1.4]]
 json.dump({'nivel': -24, 'efectos': [[round(e[0], 2)] + e[1:] for e in sorted(EF)]}, open('efectos/efectos.json', 'w'))
-json.dump({'alineacion': 'voz/vi.json', 'audio': 'voz/vi.mp3', 'vel_letra': VEL, 'sin_recolor': ['es_', 'br_'],
+json.dump({'boca_max': 3, 'alineacion': 'voz/vi.json', 'audio': 'voz/vi.mp3', 'vel_letra': VEL, 'sin_recolor': ['es_', 'br_'],
            'subtitulos': {'y': 230, 'tam': 80, 'max': 4, 'contorno': 14, 'mayusculas': True, 'cola': 0.2,
                           'colores': {'JEFA': [255, 226, 40]}},
            'duracion': round(FIN, 2), 'planos': P}, open('plan.json', 'w'), indent=1, ensure_ascii=False)

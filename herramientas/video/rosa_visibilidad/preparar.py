@@ -20,6 +20,7 @@ SOLO_DERECHA = {}
 BOCAS = {n: (n, n + '_w', None) for n in ['br_mesa', 'br_tarta', 'br_pregunta', 'br_nos', 'br_folios', 'br_usadas', 'br_puerta', 'es_asusta']}
 BOCAS['br_mesa_b'] = ('br_mesa_b', 'br_mesa_b_w', None)
 BOCAS['es_ppjefa_w'] = ('es_ppjefa', 'es_ppjefa_w', 'auto')
+MAS = {'es_ppjefa_w': (70, 18)}   # la sonrisa cerrada es más ancha que la boca abierta: si no, asomaban sus comisuras
 
 def carga(n, tam=None):
     im = Image.open(f'crudo/{n}.png').convert('RGB')
@@ -139,6 +140,7 @@ for capa, (base, fuente, caja) in BOCAS.items():
     ys, xs = np.nonzero((lab == k) & d)
     mx, my = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2
     rx, ry = (xs.max() - xs.min()) / 2 + 10, (ys.max() - ys.min()) / 2 + 10
+    rx, ry = rx + MAS.get(capa, (0, 0))[0], ry + MAS.get(capa, (0, 0))[1]
     yy, xx = np.ogrid[:H, :W]
     m = ((xx - mx) / rx) ** 2 + ((yy - my) / ry) ** 2 <= 1
     # la capa nunca sale del interior de la cabeza magenta (si no, pisa el contorno, la almohada o la ventana)

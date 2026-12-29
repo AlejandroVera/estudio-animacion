@@ -481,3 +481,12 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   sonaban raras. Lo que funcionó: rehacer JUNTAS las dos frases seguidas con el texto original (sin tocar la puntuación), 4 tomas,
   pasarlas por el mismo proceso (atempo + `voces_citas.py`) y mandar las muestras a Alejandro para que elija (eligió la D). No cambiar
   la puntuación del guion para «arreglar» la entonación.
+- «Visibilidad» (chico rosa narrador + la jefa con la voz de la entrevistadora, 2026-12-29): 1) «la boca de la jefa falla»:
+  su sonrisa cerrada era más ancha que la boca abierta de la edición y al hablar asomaban las comisuras viejas a los lados
+  (`MAS` en `rosa_visibilidad/preparar.py`: elipse +70/+18 px para esa capa); y con una voz suave y seguida (Carolina) la
+  energía casi no baja entre sílabas y la boca se quedaba abierta toda la frase: `"boca_max": 3` en el plan
+  (`montar_vertical.py` corta en el valle más hondo todo tramo abierto de más de 4 fotogramas, repetidamente).
+  2) Cambios de guion sobre la voz aprobada: frase cambiada con `voz.py rehacer` (la frase vieja tal cual está en la
+  alineación, con «» y ¿?), frase quitada con `cortar.py` (recorta audio y json después de `voces_citas.py`). Tras cada
+  rehacer, medir el arranque real de las palabras siguientes por energía: la alineación salía 0,14 s tarde y el recorte de
+  pausas se comía «Me», «Le», «La», «A»; se corrige el json antes de `voces_citas.py`.
