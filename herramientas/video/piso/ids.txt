@@ -40,3 +40,9 @@ puerta_b0 fHXV2mcCDY
 puerta_c cp3PgtV0eP
 puerta_d xSQvBZRjfW
 puerta_e IfVn3lJtvE
+ancho_a rguhCj6xtc
+gag_lab_w O6j5r9Lynm
+ancho_b O6j5xCpynm
+ancho_b_m w41H1US7EI
+ancho_b_c gO5uK7PSXO
+ancho_b_r IfVnMC8tvE

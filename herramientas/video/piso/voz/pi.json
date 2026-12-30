@@ -232,170 +232,170 @@
 "quien": "MARTA"
 },
 {
-"texto": "Chicas,",
+"texto": "Chicos,",
 "inicio": 16.621,
-"fin": 17.213,
+"fin": 17.178,
 "tipo": "word",
 "quien": "CHAVAL"
 },
 {
 "texto": "que",
-"inicio": 17.26,
-"fin": 17.364,
+"inicio": 17.213,
+"fin": 17.318,
 "tipo": "word",
 "quien": "CHAVAL"
 },
 {
 "texto": "es",
-"inicio": 17.422,
-"fin": 17.503,
+"inicio": 17.376,
+"fin": 17.457,
 "tipo": "word",
 "quien": "CHAVAL"
 },
 {
 "texto": "día",
-"inicio": 17.561,
-"fin": 17.794,
+"inicio": 17.515,
+"fin": 17.747,
 "tipo": "word",
 "quien": "CHAVAL"
 },
 {
 "texto": "uno.",
-"inicio": 17.921,
-"fin": 18.351,
+"inicio": 17.875,
+"fin": 18.339,
 "tipo": "word",
 "quien": "CHAVAL"
 },
 {
 "texto": "El",
-"inicio": 18.606,
-"fin": 18.792,
+"inicio": 18.595,
+"fin": 18.769,
 "tipo": "word",
 "quien": "CHAVAL"
 },
 {
 "texto": "Bizum.",
-"inicio": 18.862,
-"fin": 19.512,
+"inicio": 18.839,
+"fin": 19.593,
 "tipo": "word",
 "quien": "CHAVAL"
 },
 {
 "texto": "¿Y",
-"inicio": 19.891,
-"fin": 20.088,
+"inicio": 19.971,
+"fin": 20.168,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "este",
-"inicio": 20.146,
-"fin": 20.321,
+"inicio": 20.226,
+"fin": 20.401,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "quién",
-"inicio": 20.367,
-"fin": 20.518,
+"inicio": 20.447,
+"fin": 20.598,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "es?",
-"inicio": 20.576,
-"fin": 20.913,
+"inicio": 20.656,
+"fin": 20.993,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "El",
-"inicio": 21.073,
-"fin": 21.282,
+"inicio": 21.153,
+"fin": 21.362,
 "tipo": "word",
 "quien": "MARTA"
 },
 {
 "texto": "hijo",
-"inicio": 21.317,
-"fin": 21.526,
+"inicio": 21.397,
+"fin": 21.606,
 "tipo": "word",
 "quien": "MARTA"
 },
 {
 "texto": "del",
-"inicio": 21.561,
-"fin": 21.677,
+"inicio": 21.641,
+"fin": 21.757,
 "tipo": "word",
 "quien": "MARTA"
 },
 {
 "texto": "casero.",
-"inicio": 21.735,
-"fin": 22.385,
+"inicio": 21.815,
+"fin": 22.465,
 "tipo": "word",
 "quien": "MARTA"
 },
 {
 "texto": "Diecinueve",
-"inicio": 22.896,
-"fin": 23.534,
+"inicio": 22.976,
+"fin": 23.614,
 "tipo": "word",
 "quien": "MARTA"
 },
 {
 "texto": "años.",
-"inicio": 23.581,
-"fin": 24.173,
+"inicio": 23.661,
+"fin": 24.253,
 "tipo": "word",
 "quien": "MARTA"
 },
 {
 "texto": "¿Y",
-"inicio": 24.553,
-"fin": 24.762,
+"inicio": 24.633,
+"fin": 24.842,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "a",
-"inicio": 24.82,
-"fin": 24.843,
+"inicio": 24.9,
+"fin": 24.923,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "qué",
-"inicio": 24.89,
-"fin": 24.959,
+"inicio": 24.97,
+"fin": 25.039,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "se",
-"inicio": 25.006,
-"fin": 25.087,
+"inicio": 25.086,
+"fin": 25.167,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "dedica?",
-"inicio": 25.133,
-"fin": 25.714,
+"inicio": 25.213,
+"fin": 25.794,
 "tipo": "word",
 "quien": "ROSA"
 },
 {
 "texto": "A",
-"inicio": 26.174,
-"fin": 26.29,
+"inicio": 26.254,
+"fin": 26.37,
 "tipo": "word",
 "quien": "MARTA"
 },
 {
 "texto": "cobrarnos.",
-"inicio": 26.371,
-"fin": 27.091,
+"inicio": 26.451,
+"fin": 27.171,
 "tipo": "word",
 "quien": "MARTA"
 }
@@ -439,33 +439,33 @@
 },
 {
 "quien": "CHAVAL",
-"texto": "Chicas, que es día uno. El Bizum.",
+"texto": "Chicos, que es día uno. El Bizum.",
 "inicio": 16.621,
-"fin": 19.731
+"fin": 19.811
 },
 {
 "quien": "ROSA",
 "texto": "¿Y este quién es?",
-"inicio": 19.891,
-"fin": 20.913
+"inicio": 19.971,
+"fin": 20.993
 },
 {
 "quien": "MARTA",
 "texto": "El hijo del casero. Diecinueve años.",
-"inicio": 21.073,
-"fin": 24.393
+"inicio": 21.153,
+"fin": 24.473
 },
 {
 "quien": "ROSA",
 "texto": "¿Y a qué se dedica?",
-"inicio": 24.553,
-"fin": 25.714
+"inicio": 24.633,
+"fin": 25.794
 },
 {
 "quien": "MARTA",
 "texto": "A cobrarnos.",
-"inicio": 26.174,
-"fin": 27.254
+"inicio": 26.254,
+"fin": 27.334
 }
 ]
 }

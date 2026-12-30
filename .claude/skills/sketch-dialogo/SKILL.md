@@ -242,3 +242,13 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   plano propio desde el sofá hacia la puerta, los dos de espaldas (pedir el sofá «seen FROM BEHIND, only its back»: la IA
   lo dibujó de frente con ellos de espaldas), puerta cerrada → cambio a puerta abierta con él en el marco mirando el
   móvil, con sonido de puerta y pasos y 1,4 s de pausa en la voz para que se vea. Nada de que aparezca de golpe junto al sofá.
+- v3 («a veces habla la chica y no mueve la boca; al aparecer el chico desaparecen ellos; dice chicas y es chicos»):
+  1) Comprobación AUTOMÁTICA antes de montar (está en la revisión de `piso`): por cada palabra, el dibujo que se ve en ese
+     instante debe tener `hablan` para quien la dice; si no, o el plano no enseña su cara (detalle, pantalla) o se le hace
+     boca. Cuenta también el cambio de dibujo dentro del plano (el bostezo del laboratorio caía en «doctorado») y los planos
+     de recuerdo con ella dentro (la foto): se quitan o se les pone boca. Con 3 personas en un dibujo, la capa de boca se
+     busca contra el dibujo del que se editó (`REF` en preparar.py), si no, sale la boca de otro.
+  2) La ENTRADA de un tercero: plano ancho de frente con los dos en el sofá y la puerta del piso AL FONDO entre ellos; puerta
+     cerrada → abierta con él en el marco, los dos giran la cabeza, y él dice su primera palabra ahí (con boca). Desde
+     detrás del sofá se veían solo dos cogotes («desaparecen ellos»).
+  3) Leer el guion con atención a quién se dirige cada frase: «Chicas» a un chico y una chica = «Chicos» (`--rehacer`).
