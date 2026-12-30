@@ -62,3 +62,6 @@ es_bano_k 9ZgU5sENYZ
 es_papel_k 1lEQoE0r4r
 pp_flex2 P3sSf0H42C
 pp_flex3 p8zWwHTehw
+portada_a MBAYkZHDCm
+portada_b cp3AqZV0eP
+portada_c KLfQ25Dkqp
