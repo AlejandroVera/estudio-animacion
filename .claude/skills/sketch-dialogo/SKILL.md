@@ -227,3 +227,13 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   dice el texto exacto, empieza y acaba limpia y tiene el tono correcto. Usar SIEMPRE:
   `dialogo.py guion.txt voz/x --hueco 0.06 --cola 0.25 --previo` y revisar por frase: energía en los 30 ms del principio y
   del final (≈0 %), transcripción de cada tramo del montaje y golpes sueltos.
+
+## «El hijo del casero» (2026-12-30, `herramientas/video/piso/`)
+- Personajes nuevos en 3 pasos baratos: 4 propuestas de cuerpo entero con la referencia de la entrevistadora (mismo trazo),
+  elige Alejandro, y la elegida es la referencia de todos los planos (`public/personajes/marta`, `public/personajes/hijo_casero`).
+  Voces: 4 muestras por personaje con sus frases reales (Marta = Sara Martín, chaval = David Martín).
+- Un tercero que ENTRA en el plano fijo: pedirlo «in the FOREGROUND… BIG, his head higher than the seated people» (la
+  primera vez salió diminuto al fondo de la cocina). Aun así tapa a uno de los sentados: después de su entrada, el resto
+  del diálogo va en primeros planos (plano/contraplano) y el plano con él solo para enseñarle («Diecinueve años»).
+- «(en voz baja)»: la frase se baja 6 dB en `voz/pi.mp3` tras `dialogo.py` (multilingual v2 no susurra).
+- Coste: 37 imágenes de Magnific (≈2.400 créditos) para 31 s, con los dos personajes nuevos incluidos.

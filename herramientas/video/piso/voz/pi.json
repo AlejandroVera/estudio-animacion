@@ -1,0 +1,471 @@
+{
+"palabras": [
+{
+"texto": "¿Tú",
+"inicio": 0.0,
+"fin": 0.163,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "de",
+"inicio": 0.209,
+"fin": 0.267,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "qué",
+"inicio": 0.302,
+"fin": 0.372,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "trabajas?",
+"inicio": 0.395,
+"fin": 1.022,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Investigo.",
+"inicio": 1.182,
+"fin": 2.122,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "Estoy",
+"inicio": 2.389,
+"fin": 2.738,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "haciendo",
+"inicio": 2.784,
+"fin": 3.086,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "un",
+"inicio": 3.109,
+"fin": 3.156,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "doctorado.",
+"inicio": 3.191,
+"fin": 3.899,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "¿Y",
+"inicio": 4.131,
+"fin": 4.386,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "tú?",
+"inicio": 4.479,
+"fin": 5.315,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "Soy",
+"inicio": 5.475,
+"fin": 5.696,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "ingeniero",
+"inicio": 5.742,
+"fin": 6.125,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "de",
+"inicio": 6.16,
+"fin": 6.218,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "caminos.",
+"inicio": 6.253,
+"fin": 6.775,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "¿Y",
+"inicio": 7.085,
+"fin": 7.387,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "cuánto",
+"inicio": 7.515,
+"fin": 7.874,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "llevas",
+"inicio": 7.898,
+"fin": 8.188,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "compartiendo",
+"inicio": 8.246,
+"fin": 8.838,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "piso?",
+"inicio": 8.885,
+"fin": 9.779,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "Quince",
+"inicio": 9.938,
+"fin": 10.31,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "años.",
+"inicio": 10.344,
+"fin": 10.751,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Este",
+"inicio": 10.82,
+"fin": 11.087,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "es",
+"inicio": 11.111,
+"fin": 11.157,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "mi",
+"inicio": 11.215,
+"fin": 11.285,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "octavo",
+"inicio": 11.32,
+"fin": 11.598,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "piso.",
+"inicio": 11.633,
+"fin": 11.97,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "¿Y",
+"inicio": 12.039,
+"fin": 12.214,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "tú?",
+"inicio": 12.295,
+"fin": 12.957,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "Doce.",
+"inicio": 13.117,
+"fin": 13.779,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "Desde",
+"inicio": 14.255,
+"fin": 14.591,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "la",
+"inicio": 14.65,
+"fin": 14.742,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "carrera.",
+"inicio": 14.824,
+"fin": 15.602,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "Chicas,",
+"inicio": 16.877,
+"fin": 17.469,
+"tipo": "word",
+"quien": "CHAVAL"
+},
+{
+"texto": "que",
+"inicio": 17.516,
+"fin": 17.62,
+"tipo": "word",
+"quien": "CHAVAL"
+},
+{
+"texto": "es",
+"inicio": 17.678,
+"fin": 17.759,
+"tipo": "word",
+"quien": "CHAVAL"
+},
+{
+"texto": "día",
+"inicio": 17.817,
+"fin": 18.05,
+"tipo": "word",
+"quien": "CHAVAL"
+},
+{
+"texto": "uno.",
+"inicio": 18.177,
+"fin": 18.607,
+"tipo": "word",
+"quien": "CHAVAL"
+},
+{
+"texto": "El",
+"inicio": 18.862,
+"fin": 19.048,
+"tipo": "word",
+"quien": "CHAVAL"
+},
+{
+"texto": "Bizum.",
+"inicio": 19.118,
+"fin": 19.768,
+"tipo": "word",
+"quien": "CHAVAL"
+},
+{
+"texto": "¿Y",
+"inicio": 20.147,
+"fin": 20.344,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "este",
+"inicio": 20.402,
+"fin": 20.577,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "quién",
+"inicio": 20.623,
+"fin": 20.774,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "es?",
+"inicio": 20.832,
+"fin": 21.169,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "El",
+"inicio": 21.329,
+"fin": 21.596,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "hijo",
+"inicio": 21.642,
+"fin": 21.863,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "del",
+"inicio": 21.909,
+"fin": 22.014,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "casero.",
+"inicio": 22.06,
+"fin": 22.711,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "Diecinueve",
+"inicio": 23.059,
+"fin": 23.988,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "años.",
+"inicio": 24.034,
+"fin": 24.649,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "¿Y",
+"inicio": 25.029,
+"fin": 25.238,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "a",
+"inicio": 25.296,
+"fin": 25.319,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "qué",
+"inicio": 25.366,
+"fin": 25.435,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "se",
+"inicio": 25.482,
+"fin": 25.563,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "dedica?",
+"inicio": 25.609,
+"fin": 26.19,
+"tipo": "word",
+"quien": "ROSA"
+},
+{
+"texto": "A",
+"inicio": 26.65,
+"fin": 26.778,
+"tipo": "word",
+"quien": "MARTA"
+},
+{
+"texto": "cobrarnos.",
+"inicio": 26.94,
+"fin": 28.078,
+"tipo": "word",
+"quien": "MARTA"
+}
+],
+"frases": [
+{
+"quien": "ROSA",
+"texto": "¿Tú de qué trabajas?",
+"inicio": 0.0,
+"fin": 1.022
+},
+{
+"quien": "MARTA",
+"texto": "Investigo. Estoy haciendo un doctorado. ¿Y tú?",
+"inicio": 1.182,
+"fin": 5.315
+},
+{
+"quien": "ROSA",
+"texto": "Soy ingeniero de caminos.",
+"inicio": 5.475,
+"fin": 6.925
+},
+{
+"quien": "MARTA",
+"texto": "¿Y cuánto llevas compartiendo piso?",
+"inicio": 7.085,
+"fin": 9.778
+},
+{
+"quien": "ROSA",
+"texto": "Quince años. Este es mi octavo piso. ¿Y tú?",
+"inicio": 9.938,
+"fin": 12.957
+},
+{
+"quien": "MARTA",
+"texto": "Doce. Desde la carrera.",
+"inicio": 13.117,
+"fin": 15.817
+},
+{
+"quien": "CHAVAL",
+"texto": "Chicas, que es día uno. El Bizum.",
+"inicio": 16.877,
+"fin": 19.987
+},
+{
+"quien": "ROSA",
+"texto": "¿Y este quién es?",
+"inicio": 20.147,
+"fin": 21.169
+},
+{
+"quien": "MARTA",
+"texto": "El hijo del casero. Diecinueve años.",
+"inicio": 21.329,
+"fin": 24.869
+},
+{
+"quien": "ROSA",
+"texto": "¿Y a qué se dedica?",
+"inicio": 25.029,
+"fin": 26.19
+},
+{
+"quien": "MARTA",
+"texto": "A cobrarnos.",
+"inicio": 26.65,
+"fin": 28.29
+}
+]
+}

@@ -1,0 +1,37 @@
+generada 0 ROSA ¿Tú de qué trabajas?
+   pregunta: subida final 2.0 semitonos
+generada 1 MARTA Investigo. Estoy haciendo un doctorado. ¿Y tú?
+   pregunta: subida final -1.1 semitonos
+generada 2 ROSA Soy ingeniero de caminos.
+generada 3 MARTA ¿Y cuánto llevas compartiendo piso?
+   pregunta: subida final -0.3 semitonos
+generada 4 ROSA Quince años. Este es mi octavo piso. ¿Y tú?
+   la frase sale cortada, otra toma
+   la frase sale cortada, otra toma
+   la frase sale cortada, otra toma
+   la frase sale cortada, otra toma
+   la frase sale cortada, otra toma
+   la frase sale cortada, otra toma
+   la frase sale cortada, otra toma
+   la frase sale cortada, otra toma
+   pregunta: subida final -0.1 semitonos
+generada 5 MARTA Doce. Desde la carrera.
+generada 6 CHAVAL Chicas, que es día uno. El Bizum.
+generada 7 ROSA ¿Y este quién es?
+   pregunta: subida final 6.6 semitonos
+generada 8 MARTA El hijo del casero. Diecinueve años.
+generada 9 ROSA ¿Y a qué se dedica?
+   pregunta: subida final 6.0 semitonos
+generada 10 MARTA A cobrarnos.
+voz/pi dura 27.25 s, 11 frases
+0 0.0 ROSA ¿Tú de qué trabajas?
+1 1.182 MARTA Investigo. Estoy haciendo un doctorado. ¿Y tú?
+2 5.475 ROSA Soy ingeniero de caminos.
+3 7.085 MARTA ¿Y cuánto llevas compartiendo piso?
+4 9.938 ROSA Quince años. Este es mi octavo piso. ¿Y tú?
+5 13.117 MARTA Doce. Desde la carrera.
+6 15.977 CHAVAL Chicas, que es día uno. El Bizum.
+7 19.247 ROSA ¿Y este quién es?
+8 20.429 MARTA El hijo del casero. Diecinueve años.
+9 24.129 ROSA ¿Y a qué se dedica?
+10 25.45 MARTA A cobrarnos.
