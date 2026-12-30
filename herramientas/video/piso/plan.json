@@ -33,7 +33,7 @@
    ]
   }
  },
- "duracion": 30.89,
+ "duracion": 29.85,
  "planos": [
   {
    "t0": 0,
@@ -84,13 +84,13 @@
    "habla": false,
    "cambios": [
     {
-     "t": 3.1109999999999998,
+     "t": 3.1799999999999997,
      "fondo": "img/br_lab_b.jpg"
     }
    ]
   },
   {
-   "t0": 4.051,
+   "t0": 4.004,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.25,
    "cx": 0.5,
@@ -121,21 +121,21 @@
    },
    "gestos": [
     {
-     "t0": 4.051,
-     "t1": 5.395,
+     "t0": 4.004,
+     "t1": 5.209,
      "quien": "MARTA",
      "img": "img/cv_m_encoge.png"
     },
     {
-     "t0": 5.395,
-     "t1": 5.662,
+     "t0": 5.209,
+     "t1": 5.476,
      "quien": "ROSA",
      "img": "img/cv_r_pecho.png"
     }
    ]
   },
   {
-   "t0": 5.662,
+   "t0": 5.476,
    "fondo": "img/br_puente.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -151,13 +151,13 @@
    },
    "cambios": [
     {
-     "t": 6.7749999999999995,
+     "t": 6.5889999999999995,
      "fondo": "img/br_puente_b.jpg"
     }
    ]
   },
   {
-   "t0": 7.005,
+   "t0": 6.819,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.25,
    "cx": 0.5,
@@ -188,21 +188,21 @@
    },
    "gestos": [
     {
-     "t0": 7.005,
-     "t1": 9.858,
+     "t0": 6.819,
+     "t1": 9.673,
      "quien": "MARTA",
      "img": "img/cv_m_dedo.png"
     },
     {
-     "t0": 9.858,
-     "t1": 10.74,
+     "t0": 9.673,
+     "t1": 10.555,
      "quien": "ROSA",
      "img": "img/cv_r_encoge.png"
     }
    ]
   },
   {
-   "t0": 10.74,
+   "t0": 10.555,
    "fondo": "img/br_llaves.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -218,7 +218,7 @@
    }
   },
   {
-   "t0": 11.959,
+   "t0": 11.774,
    "fondo": "img/es_charla.jpg",
    "zoom": 1.25,
    "cx": 0.5,
@@ -249,15 +249,15 @@
    },
    "gestos": [
     {
-     "t0": 13.037,
-     "t1": 14.175,
+     "t0": 12.850999999999999,
+     "t1": 13.815,
      "quien": "MARTA",
      "img": "img/cv_m_encoge.png"
     }
    ]
   },
   {
-   "t0": 14.175,
+   "t0": 13.815,
    "fondo": "img/br_foto.jpg",
    "zoom": 1.08,
    "cx": 0.5,
@@ -266,16 +266,22 @@
    "habla": false
   },
   {
-   "t0": 16.067,
-   "fondo": "img/br_entra.jpg",
-   "zoom": 1.02,
+   "t0": 15.181,
+   "fondo": "img/br_puerta.jpg",
+   "zoom": 1.12,
    "cx": 0.5,
-   "cy": 0.5,
+   "cy": 0.42,
    "bocas": {},
-   "habla": false
+   "habla": false,
+   "cambios": [
+    {
+     "t": 15.511,
+     "fondo": "img/br_puerta_b.jpg"
+    }
+   ]
   },
   {
-   "t0": 16.797,
+   "t0": 16.541,
    "fondo": "img/pp_chaval.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -291,7 +297,7 @@
    }
   },
   {
-   "t0": 20.067,
+   "t0": 19.811,
    "fondo": "img/pp_rosa.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -307,7 +313,7 @@
    }
   },
   {
-   "t0": 21.249000000000002,
+   "t0": 20.993000000000002,
    "fondo": "img/pp_marta.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -323,16 +329,16 @@
    }
   },
   {
-   "t0": 22.979000000000003,
+   "t0": 22.816000000000003,
    "fondo": "img/br_entra.jpg",
-   "zoom": 1.02,
-   "cx": 0.5,
+   "zoom": 1.12,
+   "cx": 0.62,
    "cy": 0.5,
    "bocas": {},
    "habla": false
   },
   {
-   "t0": 24.949,
+   "t0": 24.473000000000003,
    "fondo": "img/pp_rosa.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -348,7 +354,7 @@
    }
   },
   {
-   "t0": 26.57,
+   "t0": 26.094,
    "fondo": "img/pp_marta.jpg",
    "zoom": 1.02,
    "cx": 0.5,
@@ -364,7 +370,7 @@
    }
   },
   {
-   "t0": 28.64,
+   "t0": 27.604000000000003,
    "fondo": "img/pp_chaval_b.jpg",
    "zoom": 1.02,
    "cx": 0.5,

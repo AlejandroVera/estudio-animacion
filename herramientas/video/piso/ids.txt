@@ -34,3 +34,9 @@ pp_chaval_w w41H2Of7EI
 pp_chaval_b lJbEiJNgv9
 cv_r_parpadeo 79rqA6rJAL
 cv_m_parpadeo nVNJod5YQD
+puerta_a 1lEmMzlr4r
+ch_base3 hupci4JvqL
+puerta_b0 fHXV2mcCDY
+puerta_c cp3PgtV0eP
+puerta_d xSQvBZRjfW
+puerta_e IfVn3lJtvE

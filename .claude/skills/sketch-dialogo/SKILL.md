@@ -237,3 +237,8 @@ Rafa `Zb72NBThGN2Rv3y1RSTT`), nutri, Alejandro (Daniel - Podcast). Si falta el o
   del diálogo va en primeros planos (plano/contraplano) y el plano con él solo para enseñarle («Diecinueve años»).
 - «(en voz baja)»: la frase se baja 6 dB en `voz/pi.mp3` tras `dialogo.py` (multilingual v2 no susurra).
 - Coste: 37 imágenes de Magnific (≈2.400 créditos) para 31 s, con los dos personajes nuevos incluidos.
+- v2 («la voz de ella demasiado enérgica y poco conversacional; la entrada del chico no me convence»): voz de Marta = Silvia
+  Anguera (adulta, limpia, de conversación), elegida entre 5 muestras de voces «calm/relaxed». ENTRADA de un personaje: un
+  plano propio desde el sofá hacia la puerta, los dos de espaldas (pedir el sofá «seen FROM BEHIND, only its back»: la IA
+  lo dibujó de frente con ellos de espaldas), puerta cerrada → cambio a puerta abierta con él en el marco mirando el
+  móvil, con sonido de puerta y pasos y 1,4 s de pausa en la voz para que se vea. Nada de que aparezca de golpe junto al sofá.

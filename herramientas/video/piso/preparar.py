@@ -6,9 +6,9 @@ from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
 
 BASES = {'br_lab': 'gag_lab', 'br_puente': 'gag_puente', 'br_llaves': 'gag_llaves', 'br_foto': 'gag_foto',
-         'br_entra': 'ch_base2', 'pp_rosa': 'pp_rosa', 'pp_marta': 'pp_marta', 'pp_chaval': 'pp_chaval'}
+         'br_entra': 'ch_base3', 'br_puerta': 'puerta_c', 'pp_rosa': 'pp_rosa', 'pp_marta': 'pp_marta', 'pp_chaval': 'pp_chaval'}
 VARIANTES = {'br_lab_b': ('br_lab', 'gag_lab_b'), 'br_puente_b': ('br_puente', 'gag_puente_b'),
-             'pp_chaval_b': ('pp_chaval', 'pp_chaval_b')}
+             'pp_chaval_b': ('pp_chaval', 'pp_chaval_b'), 'br_puerta_b': ('br_puerta', 'puerta_d')}
 BOCAS = {'br_puente': 'gag_puente_w', 'br_llaves': 'gag_llaves_w', 'pp_rosa': 'pp_rosa_w', 'pp_marta': 'pp_marta_w',
          'pp_chaval': 'pp_chaval_w'}
 

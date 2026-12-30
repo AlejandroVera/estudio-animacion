@@ -61,11 +61,11 @@ P = [
     esc('br_llaves', TT('este', 4), {R: {'br_llaves': 'br_llaves'}}),                 # «Este es mi octavo piso.»
     charla(TT('y', 4), [G(TT('doce', 5), TT('desde', 5), M, 'm_encoge')]),          # «¿Y tú?» «Doce.»
     esc('br_foto', TT('desde', 5), zoom=1.08),                          # «Desde la carrera.»
-    esc('br_entra', FN[5] + 0.25),                                                     # entra el hijo del casero
+    esc('br_puerta', FN[5] + 0.12, zoom=1.12, cy=0.42, cambios=[ch(FN[5] + 0.45, 'br_puerta_b')]),  # se abre la puerta: el hijo del casero, con el móvil
     esc('pp_chaval', L[6] - c, {CH: {'pp_chaval': 'pp_chaval'}}),                     # «Chicas, que es día uno. El Bizum.»
     esc('pp_rosa', L[7] - c, {R: {'pp_rosa': 'pp_rosa'}}),                            # (en voz baja) «¿Y este quién es?»
     esc('pp_marta', L[8] - c, {M: {'pp_marta': 'pp_marta'}}),                         # «El hijo del casero.»
-    esc('br_entra', TT('diecinueve', 8)),                                             # «Diecinueve años.» (se le ve)
+    esc('br_entra', TT('diecinueve', 8), zoom=1.12, cx=0.62),                                           # «Diecinueve años.» (se le ve)
     esc('pp_rosa', L[9] - c, {R: {'pp_rosa': 'pp_rosa'}}),                            # «¿Y a qué se dedica?»
     esc('pp_marta', L[10] - c, {M: {'pp_marta': 'pp_marta'}}),                        # «A cobrarnos.»
     esc('pp_chaval_b', FN[10] + 0.35, zoom=1.02),                                     # el Bizum cobrado, él tan contento
@@ -74,7 +74,7 @@ FIN = FN[-1] + 2.6
 EF = [[TT('estoy', 1) - 0.12, 'whoosh', -18], [TT('estoy', 1), 'tictac', -16, 1.6], [TT('doctorado', 1), 'bostezo', -18, 1.0],
       [TT('ingeniero', 2) - 0.12, 'whoosh2', -18], [TT('ingeniero', 2), 'obra', -20, 1.5],
       [TT('este', 4) - 0.12, 'whoosh', -18], [TT('este', 4) + 0.05, 'llaves', -14, 1.2],
-      [TT('desde', 5) - 0.12, 'whoosh2', -18], [FN[5] + 0.05, 'puerta', -16, 0.8], [FN[5] + 0.3, 'pasos', -16, 0.9],
+      [TT('desde', 5) - 0.12, 'whoosh2', -18], [FN[5] + 0.12, 'whoosh2', -20], [FN[5] + 0.35, 'puerta', -14, 0.8], [FN[5] + 0.55, 'pasos', -16, 0.7],
       [L[6] - 0.12, 'whoosh', -20], [L[10] + 0.05, 'sting', -18], [FN[10] + 0.35, 'monedas', -14, 1.2],
       [FN[10] + 0.4, 'notificacion', -16]]
 json.dump({'nivel': -24, 'efectos': [[round(e[0], 2)] + e[1:] for e in sorted(EF)]}, open('efectos/efectos.json', 'w'))
