@@ -490,3 +490,14 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   alineación, con «» y ¿?), frase quitada con `cortar.py` (recorta audio y json después de `voces_citas.py`). Tras cada
   rehacer, medir el arranque real de las palabras siguientes por energía: la alineación salía 0,14 s tarde y el recorte de
   pausas se comía «Me», «Le», «La», «A»; se corrige el json antes de `voces_citas.py`.
+- «Ocho cosas» (nutri, 2026-12-30, 66 s, ~49 imágenes de Magnific Nano Banana 2.1): lista de 8 nutrientes contada con un
+  contador en rótulos («1. PROTEÍNA» verde si lo tiene, «NO» rojo si no) y un gag literal por nutriente (órgano o
+  alimento con carita) alternando con el paciente. 1) En los planos ANCHOS de la consulta la cabeza de Ana se mueve unos
+  píxeles en cada edición: una boca de otro dibujo cae fuera de sitio. Pedir una boca por dibujo ancho donde ella habla
+  (`es_*_k`) y buscarla en una caja solo alrededor de su cabeza. 2) Un dibujo del paciente con otra postura de brazos
+  NO se mezcla como variante de otro (queda un brazo fantasma): va como base propia con su boca. 3) Pedir «hold a raw
+  chicken while reading» le puso TRES manos (dos en el papel y una con el pollo): decir qué hace cada mano y «one hand
+  on the paper, one hand on the chicken». 4) Los «NO» rojos no se arrastran al plano siguiente (`sigue=True`): en otro
+  dibujo parecen decir otra cosa («5. CALCiO» + «NO»). 5) Objetos que aparecen uno a uno (cereal, legumbre, verdura,
+  yogur): un solo dibujo con los cuatro + el mismo con la mesa vacía, y los intermedios por código separando la
+  diferencia en componentes por columnas (sin gastar imágenes).

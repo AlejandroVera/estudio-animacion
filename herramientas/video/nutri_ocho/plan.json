@@ -1,0 +1,1128 @@
+{
+ "alineacion": "voz/oc.json",
+ "audio": "voz/oc.mp3",
+ "vel_letra": 0.03,
+ "sin_recolor": [
+  "es_",
+  "br_"
+ ],
+ "boca_max": 3,
+ "subtitulos": {
+  "colores": {
+   "PACIENTE": [
+    255,
+    170,
+    60
+   ]
+  },
+  "y": 230,
+  "tam": 80,
+  "max": 4,
+  "contorno": 14,
+  "mayusculas": true,
+  "cola": 0.2
+ },
+ "duracion": 67.86,
+ "planos": [
+  {
+   "t0": 0,
+   "fondo": "img/es_plato.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_plato.jpg": [
+      "img/es_plato_boca.png"
+     ],
+     "img/es_plato_b.jpg": [
+      "img/es_plato_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 2.94,
+     "fondo": "img/es_plato_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 0.8370000000000001,
+     "vel": 0.007,
+     "texto": "8 COSAS",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 2.82
+    },
+    {
+     "t0": 2.84,
+     "vel": 0.007,
+     "texto": "SOLO 1",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 3.397,
+   "fondo": "img/br_batido.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.45,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_batido.jpg",
+     "img/br_batido_b.jpg"
+    ],
+    "cada": 0.4,
+    "desde": 0,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 3.4379999999999997,
+     "vel": 0.007,
+     "texto": "PROTEÍNA",
+     "x": 540,
+     "y": 330,
+     "color": "rojo",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    },
+    {
+     "t0": 3.397,
+     "vel": 0.0005,
+     "texto": "SOLO 1",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 4.282,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 4.347,
+   "fondo": "img/es_cuatro0.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_cuatro0.jpg": [
+      "img/es_cuatro0_boca.png"
+     ],
+     "img/es_contar.jpg": [
+      "img/es_contar_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 5.229,
+     "fondo": "img/es_contar.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 4.347,
+     "vel": 0.0005,
+     "texto": "PROTEÍNA",
+     "x": 540,
+     "y": 330,
+     "color": "rojo",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 4.894,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 6.0120000000000005,
+   "fondo": "img/br_espera.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 7.085000000000001,
+     "vel": 0.007,
+     "texto": "LAS OTRAS 7",
+     "x": 540,
+     "y": 1700,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 7.1850000000000005,
+   "fondo": "img/br_espera.jpg",
+   "zoom": 1.5,
+   "cx": 0.5,
+   "cy": 0.62,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 7.085000000000001,
+     "vel": 0.007,
+     "texto": "LAS OTRAS 7",
+     "x": 540,
+     "y": 1700,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 8.036,
+   "fondo": "img/es_consulta.jpg",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_consulta.jpg": [
+      "img/es_consulta_boca.png"
+     ],
+     "img/es_foto.jpg": [
+      "img/es_foto_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 9.055,
+     "fondo": "img/es_foto.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 8.036,
+     "vel": 0.0005,
+     "texto": "LAS OTRAS 7",
+     "x": 540,
+     "y": 1700,
+     "color": "negro",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 8.562000000000001,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 10.783,
+   "fondo": "img/br_plato.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 10.683,
+     "vel": 0.007,
+     "texto": "PECHUGA",
+     "x": 540,
+     "y": 1700,
+     "color": "negro",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 11.843
+    },
+    {
+     "t0": 11.863,
+     "vel": 0.007,
+     "texto": "SOLA",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 11.963,
+   "fondo": "img/br_plato.jpg",
+   "zoom": 1.7,
+   "cx": 0.5,
+   "cy": 0.42,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 10.683,
+     "vel": 0.007,
+     "texto": "PECHUGA",
+     "x": 540,
+     "y": 1700,
+     "color": "negro",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 11.843
+    },
+    {
+     "t0": 11.863,
+     "vel": 0.007,
+     "texto": "SOLA",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ],
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 12.584999999999999,
+   "fondo": "img/br_enorme.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 13.110999999999999,
+     "fondo": "img/br_enorme_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 12.584999999999999,
+     "vel": 0.0005,
+     "texto": "SOLA",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 13.291,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 13.636999999999999,
+   "fondo": "img/pp_voy.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "PACIENTE": {
+     "img/pp_voy.jpg": [
+      "img/pp_voy_boca.png"
+     ],
+     "img/pp_flex.jpg": [
+      "img/pp_voy_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 14.793999999999999,
+     "fondo": "img/pp_flex.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 15.77,
+   "fondo": "img/es_contar.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_contar.jpg": [
+      "img/es_contar_boca.png"
+     ],
+     "img/es_contar_b.jpg": [
+      "img/es_contar_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 16.263,
+     "fondo": "img/es_contar_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 16.862000000000002,
+   "fondo": "img/br_musculo.jpg",
+   "zoom": 1.02,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_musculo.jpg",
+     "img/br_musculo_b.jpg"
+    ],
+    "cada": 0.35,
+    "desde": 0,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 16.762,
+     "vel": 0.007,
+     "texto": "1. PROTEÍNA",
+     "x": 540,
+     "y": 330,
+     "color": "verde",
+     "tam": 120,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 19.054000000000002,
+   "fondo": "img/pp_flex.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "PACIENTE": {
+     "img/pp_flex.jpg": [
+      "img/pp_voy_boca.png"
+     ]
+    }
+   },
+   "rotulos": [
+    {
+     "t0": 19.326999999999998,
+     "vel": 0.007,
+     "texto": "SÍ",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 190,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 20.059,
+   "fondo": "img/br_vecino.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 21.461000000000002,
+     "fondo": "img/br_vecino_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 20.059,
+     "vel": 0.0005,
+     "texto": "SÍ",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 190,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 20.740999999999996,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 22.083000000000002,
+   "fondo": "img/br_cerebro.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 24.566000000000003,
+     "fondo": "img/br_cerebro_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 21.983,
+     "vel": 0.007,
+     "texto": "2. CARBOHiDRATOS",
+     "x": 540,
+     "y": 330,
+     "color": "negro",
+     "tam": 90,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 24.446
+    },
+    {
+     "t0": 24.466,
+     "vel": 0.007,
+     "texto": "NO",
+     "x": 540,
+     "y": 330,
+     "color": "rojo",
+     "tam": 190,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 25.145,
+   "fondo": "img/br_marzo.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 25.145,
+     "vel": 0.0005,
+     "texto": "NO",
+     "x": 540,
+     "y": 330,
+     "color": "rojo",
+     "tam": 190,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 25.88,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 26.293000000000003,
+   "fondo": "img/br_aceite.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 26.193,
+     "vel": 0.007,
+     "texto": "3. GRASA",
+     "x": 540,
+     "y": 330,
+     "color": "negro",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 27.861
+    },
+    {
+     "t0": 27.881,
+     "vel": 0.007,
+     "texto": "NO",
+     "x": 540,
+     "y": 330,
+     "color": "rojo",
+     "tam": 190,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 28.812,
+   "fondo": "img/es_aceite.jpg",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_aceite.jpg": [
+      "img/es_aceite_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 30.639000000000003,
+   "fondo": "img/br_aceite_b.jpg",
+   "zoom": 1.08,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": false,
+   "rotulos": [
+    {
+     "t0": 30.79,
+     "vel": 0.007,
+     "texto": "ACEiTE, NO VENENO",
+     "x": 540,
+     "y": 330,
+     "color": "rojo",
+     "tam": 85,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 32.229,
+   "fondo": "img/br_intestino.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "alterna": {
+    "imgs": [
+     "img/br_intestino.jpg",
+     "img/br_intestino_b.jpg"
+    ],
+    "cada": 0.35,
+    "desde": 0,
+    "hasta": 999
+   },
+   "rotulos": [
+    {
+     "t0": 32.129,
+     "vel": 0.007,
+     "texto": "4. FiBRA",
+     "x": 540,
+     "y": 330,
+     "color": "negro",
+     "tam": 140,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 33.885999999999996,
+   "fondo": "img/es_consulta.jpg",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_consulta.jpg": [
+      "img/es_consulta_boca.png"
+     ],
+     "img/es_bano.jpg": [
+      "img/es_bano_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 35.623,
+     "fondo": "img/es_bano.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 35.522999999999996,
+     "vel": 0.007,
+     "texto": "NO",
+     "x": 540,
+     "y": 330,
+     "color": "rojo",
+     "tam": 190,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 36.550999999999995,
+   "fondo": "img/br_huesos.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 38.376999999999995,
+     "fondo": "img/br_huesos_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 36.45099999999999,
+     "vel": 0.007,
+     "texto": "5. CALCiO",
+     "x": 540,
+     "y": 330,
+     "color": "negro",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 38.25699999999999
+    },
+    {
+     "t0": 38.276999999999994,
+     "vel": 0.007,
+     "texto": "6. ViTAMiNA D",
+     "x": 540,
+     "y": 330,
+     "color": "negro",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 40.73,
+   "fondo": "img/br_sol.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 42.809,
+     "fondo": "img/br_sol_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 41.806999999999995,
+     "vel": 0.007,
+     "texto": "GRATiS",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 42.68899999999999
+    },
+    {
+     "t0": 42.708999999999996,
+     "vel": 0.007,
+     "texto": "NO",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 190,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 41.907,
+   "fondo": "img/br_sol.jpg",
+   "zoom": 1.6,
+   "cx": 0.78,
+   "cy": 0.2,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 42.809,
+     "fondo": "img/br_sol_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 41.806999999999995,
+     "vel": 0.007,
+     "texto": "GRATiS",
+     "x": 540,
+     "y": 1700,
+     "color": "verde",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 42.68899999999999
+    },
+    {
+     "t0": 42.708999999999996,
+     "vel": 0.007,
+     "texto": "NO",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 190,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "sigue": true
+    }
+   ],
+   "golpe": true
+  },
+  {
+   "t0": 43.507999999999996,
+   "fondo": "img/br_sangre.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 46.216,
+     "fondo": "img/br_sangre_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 43.407999999999994,
+     "vel": 0.007,
+     "texto": "7. HiERRO",
+     "x": 540,
+     "y": 330,
+     "color": "negro",
+     "tam": 130,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 46.096
+    },
+    {
+     "t0": 46.116,
+     "vel": 0.007,
+     "texto": "8. ViTAMiNA C",
+     "x": 540,
+     "y": 330,
+     "color": "negro",
+     "tam": 110,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 48.605,
+   "fondo": "img/es_lentejas.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_lentejas.jpg": [
+      "img/es_lentejas_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 51.043,
+   "fondo": "img/br_madre.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 52.418,
+     "fondo": "img/br_madre_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 53.369,
+   "fondo": "img/es_plato_b.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_plato_b.jpg": [
+      "img/es_plato_boca.png"
+     ]
+    }
+   },
+   "rotulos": [
+    {
+     "t0": 53.766,
+     "vel": 0.007,
+     "texto": "1 DE 8",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true
+    }
+   ]
+  },
+  {
+   "t0": 54.784,
+   "fondo": "img/br_colegio.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false,
+   "cambios": [
+    {
+     "t": 55.781,
+     "fondo": "img/br_colegio_b.jpg"
+    }
+   ],
+   "rotulos": [
+    {
+     "t0": 54.968999999999994,
+     "vel": 0.007,
+     "texto": "REPiTES",
+     "x": 540,
+     "y": 330,
+     "color": "rojo",
+     "tam": 150,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "sigue": true
+    },
+    {
+     "t0": 54.784,
+     "vel": 0.0005,
+     "texto": "1 DE 8",
+     "x": 540,
+     "y": 1700,
+     "color": "rojo",
+     "tam": 170,
+     "centro": true,
+     "fijo": true,
+     "caja": true,
+     "t1": 55.208,
+     "sigue": true
+    }
+   ]
+  },
+  {
+   "t0": 56.589,
+   "fondo": "img/es_master.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_master.jpg": [
+      "img/es_master_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 57.971999999999994,
+   "fondo": "img/es_cuatro0.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_cuatro0.jpg": [
+      "img/es_cuatro0_boca.png"
+     ],
+     "img/es_cuatro_1.jpg": [
+      "img/es_cuatro0_boca.png"
+     ],
+     "img/es_cuatro_2.jpg": [
+      "img/es_cuatro0_boca.png"
+     ],
+     "img/es_cuatro_3.jpg": [
+      "img/es_cuatro0_boca.png"
+     ],
+     "img/es_cuatro.jpg": [
+      "img/es_cuatro0_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 58.02199999999999,
+     "fondo": "img/es_cuatro_1.jpg"
+    },
+    {
+     "t": 58.677,
+     "fondo": "img/es_cuatro_2.jpg"
+    },
+    {
+     "t": 59.257,
+     "fondo": "img/es_cuatro_3.jpg"
+    },
+    {
+     "t": 60.007,
+     "fondo": "img/es_cuatro.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 60.629,
+   "fondo": "img/es_papel.jpg",
+   "zoom": 1.12,
+   "cx": 0.5,
+   "cy": 0.55,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "ANA": {
+     "img/es_papel.jpg": [
+      "img/es_papel_boca.png"
+     ],
+     "img/es_papel_b.jpg": [
+      "img/es_papel_boca.png"
+     ]
+    }
+   },
+   "cambios": [
+    {
+     "t": 61.342,
+     "fondo": "img/es_papel_b.jpg"
+    }
+   ]
+  },
+  {
+   "t0": 61.927,
+   "fondo": "img/pp_lee.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false
+  },
+  {
+   "t0": 63.071,
+   "fondo": "img/pp_lee.jpg",
+   "zoom": 1.35,
+   "cx": 0.5,
+   "cy": 0.38,
+   "bocas": {},
+   "habla": false,
+   "cambios": [],
+   "golpe": true
+  },
+  {
+   "t0": 63.891,
+   "fondo": "img/pp_pollo.jpg",
+   "zoom": 1.0,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": true,
+   "hablan": {
+    "PACIENTE": {
+     "img/pp_pollo.jpg": [
+      "img/pp_pollo_boca.png"
+     ]
+    }
+   }
+  },
+  {
+   "t0": 65.91499999999999,
+   "fondo": "img/es_palma.jpg",
+   "zoom": 1.05,
+   "cx": 0.5,
+   "cy": 0.5,
+   "bocas": {},
+   "habla": false
+  }
+ ]
+}
