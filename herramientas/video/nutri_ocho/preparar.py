@@ -4,13 +4,13 @@ import os, shutil
 import numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as ndi
-BASES = {n: n for n in ['es_plato', 'br_batido', 'br_espera', 'es_foto', 'br_plato', 'br_enorme', 'pp_voy', 'es_contar', 'br_musculo',
+BASES = {n: n for n in ['es_plato', 'br_batido', 'br_espera', 'es_foto', 'br_plato', 'br_enorme', 'pp_voy', 'pp_flex', 'es_contar', 'br_musculo',
     'br_vecino', 'br_cerebro', 'br_marzo', 'br_aceite', 'es_aceite', 'br_intestino', 'es_bano', 'br_huesos', 'br_sol', 'br_sangre',
     'es_lentejas', 'br_madre', 'br_colegio', 'es_master', 'es_cuatro0', 'es_papel', 'pp_lee', 'pp_pollo', 'es_consulta']}
-CRUDO = {'es_consulta': 'm_a', 'pp_pollo': 'pp_pollo2', 'br_espera': 'br_espera2', 'br_marzo': 'br_marzo2', 'es_master': 'es_master2', 'es_cuatro': 'es_cuatro2'}
+CRUDO = {'pp_flex': 'pp_flex3', 'es_consulta': 'm_a', 'pp_pollo': 'pp_pollo2', 'br_espera': 'br_espera2', 'br_marzo': 'br_marzo2', 'es_master': 'es_master2', 'es_cuatro': 'es_cuatro2'}
 VARIANTES = {n + '_b': n for n in ['es_plato', 'br_batido', 'es_foto', 'br_enorme', 'es_contar', 'br_musculo', 'br_vecino', 'br_cerebro',
     'br_aceite', 'br_intestino', 'es_bano', 'br_huesos', 'br_sol', 'br_sangre', 'br_madre', 'br_colegio', 'es_papel']}
-VARIANTES.update({'pp_flex': 'pp_voy', 'es_palma': 'es_lentejas', 'es_cuatro': 'es_cuatro0'})
+VARIANTES.update({'es_palma': 'es_lentejas', 'es_cuatro': 'es_cuatro0'})
 ANA = {}; HASTA_Y = {}; DENTRO = {}; DESDE_Y = {}; DESDE_X = {}
 ENTERA = {'br_cerebro_b', 'br_musculo_b', 'br_intestino_b', 'br_huesos_b', 'br_sangre_b'}
 CAJA_ANA = (0.40, 0.62, 0.40, 0.52)

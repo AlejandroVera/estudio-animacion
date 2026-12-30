@@ -495,7 +495,7 @@ Ejemplo completo: `herramientas/shorts/domingo/` (3 shorts del vídeo «domingo�
   alimento con carita) alternando con el paciente. 1) En los planos ANCHOS de la consulta la cabeza de Ana se mueve unos
   píxeles en cada edición: una boca de otro dibujo cae fuera de sitio. Pedir una boca por dibujo ancho donde ella habla
   (`es_*_k`) y buscarla en una caja solo alrededor de su cabeza. 2) Un dibujo del paciente con otra postura de brazos
-  NO se mezcla como variante de otro (queda un brazo fantasma): va como base propia con su boca. 3) Pedir «hold a raw
+  NO se mezcla como variante de otro (queda un brazo fantasma): va como base propia con su boca. 3) El gesto de sacar bíceps («¿voy bien?») salió con el brazo de la mesa todavía puesto (tres brazos): pedir «his LEFT arm LEAVES the table… the table is EMPTY» y usarlo como dibujo propio, no como variante. Pedir «hold a raw
   chicken while reading» le puso TRES manos (dos en el papel y una con el pollo): decir qué hace cada mano y «one hand
   on the paper, one hand on the chicken». 4) Los «NO» rojos no se arrastran al plano siguiente (`sigue=True`): en otro
   dibujo parecen decir otra cosa («5. CALCiO» + «NO»). 5) Objetos que aparecen uno a uno (cereal, legumbre, verdura,
